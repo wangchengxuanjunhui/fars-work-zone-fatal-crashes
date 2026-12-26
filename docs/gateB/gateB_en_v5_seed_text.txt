@@ -1,0 +1,21 @@
+## Status of the v5 abstract clarification  
+FIXED. The v5 abstract sentence explicitly anchors all trends to work-zone crashes: "The 2000–2024 trend in work-zone crashes was not significant ... the 2000–2019 trend was negative ... and the 2010–2024 work-zone crash trend was positive ... faster than the trend for all fatal crashes." Numbers (e.g., +3.753% per year for 2010–2024, slope difference 0.017, t=3.63, p=0.001) match the main text and prior versions.
+
+
+## Problems (P0 / P1 / P2)  
+No P0 remains. All prior P0/P1/P2 were resolved in v4, and v5 only modified the abstract to address the single remaining clarification (anchoring trends to work-zone crashes). The low-unknown state definition ("2020–2024 share <10% and ≥20 work-zone crashes") remains accurate without the historical-stability note, as it relies solely on the 2020–2024 period (the data provided for AL, IA, NM refer to earlier periods and do not conflict with the 2020–2024 definition). No new inconsistencies or substantive issues are introduced.
+
+
+## Four gate questions (brief)  
+1. **Contribution supported**: Yes. The study provides a rare 25-year national census of work-zone fatal crashes, quantifies the rise of type-unknown coding, and corrects person-level counting of vulnerable road users—directly addressing gaps in prior state-level/short-term studies.  
+2. **Strength vs simplest benchmark**: Strong. It uses the gold-standard FARS dataset, includes sensitivity analyses (16 specifications), external validation (11 totals matched), and transparent trend modeling—exceeding the benchmark of descriptive epidemiology.  
+3. **Conclusions within evidence**: Yes. Conclusions (e.g., 2010–2024 work-zone crash growth faster than all crashes, coding affecting type shares, need to report type-unknown shares) are directly supported by statistical results (slope-difference p=0.001, state-year jumps, person-level vs. accident-level PEDS comparison).  
+4. **Journal scope/format fit**: Excellent. The work focuses on fatal work-zone crash burden, measurement, and epidemiology—core topics for *Traffic Injury Prevention*—and adheres to format rules (word count, references, STROBE compliance).
+
+
+## Verdict  
+Accept  
+
+
+## Top 3 fixes  
+No further mandatory fix needed. All critical issues were resolved in v4, and v5’s only change (abstract clarification) fully addresses the final pre-submission comment. Optional polish could include adding a parenthetical in the abstract to clarify "work-zone crashes" refers to FARS-coded crashes (1–4), but this is not mandatory.

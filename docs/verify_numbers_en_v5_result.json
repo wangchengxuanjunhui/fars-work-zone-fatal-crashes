@@ -1,14 +1,14 @@
 {
-  "script": "阶段3-B-工作区致命事故/verify_numbers_en_v3.py",
-  "manuscript": "Manuscript_en_v3_TrafficInjuryPrevention.md",
-  "appendix": "Appendix_en_v3_TrafficInjuryPrevention.md",
+  "script": "阶段3-B-工作区致命事故/verify_numbers_en_v5.py",
+  "manuscript": "Manuscript_en_v5_TrafficInjuryPrevention.md",
+  "appendix": "Appendix_en_v5_TrafficInjuryPrevention.md",
   "manuscript_lines": 266,
-  "manuscript_chars": 52319,
-  "manuscript_bytes": 52732,
-  "appendix_lines": 152,
-  "appendix_chars": 11003,
-  "appendix_bytes": 11291,
-  "generated": "2026-12-27 01:49:18",
+  "manuscript_chars": 52396,
+  "manuscript_bytes": 52809,
+  "appendix_lines": 158,
+  "appendix_chars": 12143,
+  "appendix_bytes": 12442,
+  "generated": "2026-12-27 02:15:16",
   "inputs": {
     "results_stage2.json": 60007,
     "external_validation.json": 1047,
@@ -22,8 +22,8 @@
     "supp_analysis_stage3.json": 10853
   },
   "summary": {
-    "total": 613,
-    "passed": 613,
+    "total": 623,
+    "passed": 623,
     "failed": 0,
     "warnings": 2,
     "uncovered_tokens": 0
@@ -43,6 +43,10 @@
     },
     "abs": {
       "total": 18,
+      "failed": 0
+    },
+    "v5": {
+      "total": 3,
       "failed": 0
     },
     "meth": {
@@ -127,6 +131,10 @@
     },
     "coverage": {
       "total": 1,
+      "failed": 0
+    },
+    "v4": {
+      "total": 7,
       "failed": 0
     }
   },
@@ -1129,6 +1137,21 @@
     },
     {
       "id": "abs_all_crash_trend",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v5_abs_trend_subject",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v5_abs_1024_subject",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v5_abs_comparison_subject",
       "pass": true,
       "detail": ""
     },
@@ -3199,6 +3222,41 @@
     },
     {
       "id": "coverage_unclassified_tokens",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_methods_cluster_robust_wald",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_res_single_share_trend",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_ta4_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_ta4_wald_df",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_ta5_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_ta6_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "v4_ta7_note",
       "pass": true,
       "detail": ""
     }

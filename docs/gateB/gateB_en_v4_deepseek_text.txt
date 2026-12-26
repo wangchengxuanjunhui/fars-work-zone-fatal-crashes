@@ -1,0 +1,31 @@
+## Status of v3 review items
+
+- **Qwen P1-1: FIXED.** The Results now states a “2000–2024 share trend of −0.413% per year,” while Table A5 note explicitly says single-vehicle rows are crash counts and the share trend is reported in Results; the count trend −1.168% is not confused with the share trend.
+- **Qwen P1-2: FIXED.** The main text reports chi-square df 9 and 8, and Table A7 note states the tests used 10 ungrouped functional-class codes and 9 ungrouped lighting codes before residual grouping; df = categories − 1, and rural-urban df 4 matches five displayed categories.
+- **Qwen P1-3: FIXED.** Table A4 note explicitly documents the F(24, 36) as a cluster-robust Wald test with 24 year-indicator numerator df and denominator df = 37 state clusters minus one; the main text reports F(24, 36)=2.44 with the same 37-state panel.
+- **Seed P1-1: FIXED.** Table A4 note now states the linear-year coefficient is the average within-state annual change in the state-year type-unknown share after adjusting for time-invariant state differences, and that R² refers to that outcome.
+
+All four items are verifiable from the supplied v4 text. I did not recompute the raw FARS regressions, but the internal df logic and reported numbers are consistent.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.** No remaining P0/P1/P2 identified.
+
+The audited numbers reconcile: single-vehicle count trend −1.168% vs share trend −0.413%; chi-square df 9/8 vs 10/9 ungrouped categories; F(24, 36) basis explicitly documented; Table A6 contains 16 rows and the type-unknown share outcome is labeled supplementary, not prespecified. No placeholders were found in the supplied main text or Appendix.
+
+I also concur with the non-adoption of the Seed-OSS low-unknown historical-stability statement; the text avoids a false claim.
+
+## Four gate questions (brief)
+
+1. **Contribution supported:** Yes. The v4 manuscript provides a national 25-year work-zone fatal-crash census, audits type-unknown coding discontinuities, and compares person-level vs accident-level pedestrian counts, with external validation and sensitivity checks.
+2. **Strength vs simplest benchmark:** Yes. It reports multiple windows, benchmarks work-zone trends against all fatal crashes with slope-difference tests, checks external totals, and includes 16 prespecified sensitivity specifications.
+3. **Conclusions within evidence:** Yes. Conclusions are descriptive and appropriately bounded; coding-change interpretation is stated as hypothesis, not mechanism, and the flat 2000–2024 trend is not hidden alongside the positive 2010–2024 trend.
+4. **Journal scope/format fit:** Yes. The topic fits Traffic Injury Prevention’s crash/injury epidemiology and traffic-safety scope. Format parameters are within limits: 5,985 words, 419-word abstract, 6 keywords, 12 display items, 22 references.
+
+## Verdict
+
+**Accept.**
+
+## Top 3 fixes
+
+No further mandatory fix is needed. Optional non-blocking polish only: (1) add the single-vehicle share trend with CI to Table A5 for standalone readability; (2) label the supplementary type-unknown share outcome as “supplementary” in the Results sensitivity paragraph itself; (3) state in Methods exactly how share trends were computed if the team wants maximal transparency. None is required for acceptance.

@@ -1,0 +1,53 @@
+
+
+## Answers to four gate questions
+
+1. **Contribution.** The contribution is a 25-year FARS census of fatal work-zone crashes plus a measurement audit of the rising type-unknown code and person-level pedestrian counting. It is supported by the reported counts, window-specific trends, state-year patterns, and the 11/11 external validations. The central measurement claim is directly supported by the known-type denominator result (construction share 88.98% in 2000 to 86.91% in 2024, −0.021%/yr, p=0.762) and the PEDS versus person-level difference (4,019 vs 3,105).
+
+2. **Strength versus benchmark.** It is stronger than a plain FARS count table because it prespecifies four windows, compares work-zone with all fatal crashes using a formal slope-difference test, separates all-work-zone from known-type denominators, locates state-year jumps, and corrects pedestrian counting. The main analysis contains the appropriate comparisons: all fatal crashes/fatalities in Table A5, known-type construction share, low-unknown versus remaining states, and 2015–2024 roadway distributions. The 2010–2024 “faster than all fatal crashes” claim is tied to a reported interaction test (0.0170 log units/yr, t=3.63, p=0.001).
+
+3. **Do conclusions exceed evidence?** Mostly no. The coding interpretation is framed as a hypothesis, “faster” is tied to the slope-difference test, PEDS is called a definitional difference, fixed-effects labels are corrected, and the 2000–2019 and 2010–2024 windows are presented separately. However, two reported statistics are not adequately supported by the displayed tables: the single-vehicle 2000–2024 trend (−0.413%/yr) and the chi-square degrees of freedom for functional class and lighting relative to Table A7 categories. These do not overturn the main conclusions but must be corrected.
+
+4. **Fit and compliance.** The manuscript fits *Traffic Injury Prevention* scope: crash and injury epidemiology, road infrastructure, pedestrian safety, and monitoring/reporting evaluation. Compliance is largely met: reported 5,982 words ≤6,000, 6 keywords, 12 display items, 22 references ≤50, 9 Traffic Injury Prevention references, and CSE author-year style. The exact abstract count of 419 words is not independently verifiable from the pasted text, but the abstract appears under 450 words. Reviewers would likely demand the statistical clarifications below and would accept the descriptive, non-exposure-based framing.
+
+## Status of Gate B v1 findings
+
+- **P0-1 FIXED.** v3 labels +1.540 percentage points/yr as a “state fixed-effects model with a linear year trend” and reports the two-way fixed-effects model separately as a joint test of year indicators, F(24, 36)=2.44, p=0.007.
+- **P0-2 FIXED in manuscript text.** The Data availability statement now contains the real URL `https://github.com/wangchengxuanjunhui/fars-work-zone-fatal-crashes`; external public status and file-level read-back are not independently verifiable from the pasted text.
+- **P1-1 FIXED.** Results and Table A6 report the 13 low-unknown states 2010–2024 trend (123 to 172, +3.661%/yr) and the 25-state comparator (376 to 574, +3.869%/yr).
+- **P1-2 FIXED.** Results states “The direction of the trend depended on the window, and all windows are reported,” and presents 2000–2019 and 2010–2024 as separate windows.
+- **P1-3 FIXED.** The pooled slope-difference test is reported for 2010–2024: crashes 0.0170 log units/yr, t=3.63, p=0.001; fatalities 0.0165, t=3.55, p=0.001.
+- **P1-4 FIXED.** The title uses “state-year discontinuities in work-zone type coding,” and the Discussion says the coding interpretation is “a hypothesis for follow-up rather than a demonstrated mechanism.”
+- **P1-5 FIXED.** PEDS is described as “a definitional difference of 914” and “29.4% higher because the units differ,” and the text states PEDS counts nonmotorist forms, not deaths.
+- **P1-6 FIXED.** The rural-urban total now includes all five categories: 4,681 + 2,887 + 8 + 1 + 1 = 7,578, and 2024 counts are 471 urban, 290 rural, 1 not reported, 1 unknown.
+- **P1-7 FIXED.** The title block states “3 figures and 2 tables (main text), plus appendix tables A1–A7 (12 display items in total).”
+- **P1-8 FIXED.** Methods states code 8 is not one of the four defined categories and the 2010–2011 guides could not be retrieved; Table A6 and Results report excluding 2010–2011. A minor P2 remains because the type-unknown share sensitivity (+8.673%/yr) is in text but not Table A6.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+### P1
+
+1. **Single-vehicle trend is ambiguous/unsupported by displayed tables.** Results says single-vehicle share was 50.33% in 2000 and 48.23% in 2024, “with a 2000–2024 trend of −0.413% per year (95% CI −0.634 to −0.191).” Table A5 reports the single-vehicle crash count trend as −1.168% (−2.253 to −0.070). If −0.413 is a share trend, it is not shown in Table A5 and is not obvious from the endpoints; if it is a count trend, it conflicts with Table A5. Correct the number or explicitly label and tabulate the share trend.
+
+2. **Chi-square df do not match displayed Table A7 categories.** Table A7 shows 8 functional-class rows and 7 lighting rows, but the text and Table A7 note report functional-class chi-square df=9 and lighting df=8. Those df imply 10 and 9 categories, respectively. Either show the ungrouped categories used for the tests or recompute the tests on the displayed grouped categories.
+
+3. **Two-way fixed-effects joint test df needs clarification.** The manuscript reports F(24, 36)=2.44, p=0.007 for 529 state-year cells and 37 states. A conventional OLS two-way fixed-effects model with state and year dummies would not have denominator df=36. If this is a cluster-robust Wald test with 37 clusters, state that explicitly; otherwise correct the test statistic.
+
+### P2
+
+- The type-unknown share sensitivity excluding 2010–2011 (+8.673%/yr, 95% CI 7.546 to 9.813) is reported in Results but absent from Table A6; reconcile with the “sixteen sensitivity specifications” claim or add the row.
+- Some references lack PMIDs (e.g., Daniel 2000, Rathnasiri 2024, Shita 2025, Ullman 2018); add PMIDs where available or ensure this matches journal style.
+- The abstract word count of 419 is not independently verifiable from the pasted text; confirm in the final file that it is ≤450.
+- The fatality slope-difference t-value is slightly inconsistent with the rounded SE: 0.0165/0.0047 ≈ 3.51, not 3.55; check rounding.
+
+## Verdict
+
+**Minor revision** before submission. No P0 remains, but the P1 items are concrete reporting/analysis inconsistencies that should be fixed to avoid reviewer objections.
+
+## Top 3 fixes
+
+1. Correct or clarify the single-vehicle 2000–2024 trend (−0.413%/yr) and align it with Table A5 or add the corresponding share-trend row.
+2. Reconcile the functional-class and lighting chi-square df (9 and 8) with the categories displayed in Table A7, either by showing ungrouped categories or recomputing on displayed categories.
+3. Specify the clustering/df basis for the two-way fixed-effects joint test F(24, 36), or correct the reported test statistic.

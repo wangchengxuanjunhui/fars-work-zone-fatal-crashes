@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
-"""Full-text number reconciliation for Manuscript_en_v3_TrafficInjuryPrevention.md
-and the standalone Appendix_en_v3_TrafficInjuryPrevention.md.
+"""Full-text number reconciliation for Manuscript_en_v5_TrafficInjuryPrevention.md
+and the standalone Appendix_en_v5_TrafficInjuryPrevention.md.
 
 Independent of analysis_stage2.py: the only inputs are the manuscript, the
 stage-2 outputs (results_stage2.json, derived panels, external_validation.json,
@@ -26,9 +26,9 @@ HERE = Path(__file__).resolve().parent
 PIPE = HERE.parent
 S2 = PIPE / "阶段2-B-工作区致命事故"
 S1 = PIPE / "阶段1-B-工作区致命事故"
-MS = HERE / "Manuscript_en_v3_TrafficInjuryPrevention.md"
-APP = HERE / "Appendix_en_v3_TrafficInjuryPrevention.md"
-RESULT_PATH = HERE / "verify_numbers_en_v3_result.json"
+MS = HERE / "Manuscript_en_v5_TrafficInjuryPrevention.md"
+APP = HERE / "Appendix_en_v5_TrafficInjuryPrevention.md"
+RESULT_PATH = HERE / "verify_numbers_en_v5_result.json"
 
 
 def canon(s: str) -> str:
@@ -193,9 +193,9 @@ main_sec = T_RAW[intro_start:ack_start]
 
 wc_abstract = len(abstract_sec.split())
 wc_main = len(main_sec.split())
-ck(wc_main == 5982, "meta_word_count_main", f"computed {wc_main} != 5982")
-ck(wc_abstract == 435, "meta_word_count_abstract", f"computed {wc_abstract} != 435")
-expect("**Word count:** 5,982 words", "meta_word_count_claim")
+ck(wc_main == 5985, "meta_word_count_main", f"computed {wc_main} != 5985")
+ck(wc_abstract == 443, "meta_word_count_abstract", f"computed {wc_abstract} != 443")
+expect("**Word count:** 5,985 words", "meta_word_count_claim")
 expect("**Number of figures and tables:** 3 figures and 2 tables (main text), plus appendix tables A1–A7 (12 display items in total)", "meta_fig_tab_claim")
 kw_line = next((ln for ln in LINES if ln.startswith("**Keywords:**")), "")
 keywords = [k.strip() for k in kw_line.replace("**Keywords:**", "").split(";") if k.strip()]
@@ -216,7 +216,7 @@ for tab in [f"### Table A{i}." for i in range(1, 8)]:
 # manuscript points to the file without duplicating the tables.
 ck(APP.exists() and APP.stat().st_size > 5000, "meta_appendix_file", f"missing/small {APP}")
 ck("### Table A" not in T_RAW, "meta_appendix_not_in_manuscript", "appendix table heading still in manuscript")
-ck("Appendix Tables A1–A7 are provided in the separate file Appendix_en_v3_TrafficInjuryPrevention.md." in T_RAW,
+ck("Appendix Tables A1–A7 are provided in the separate file Appendix_en_v5_TrafficInjuryPrevention.md." in T_RAW,
    "meta_appendix_pointer", "manuscript missing appendix pointer sentence")
 app_positions = [A_RAW.index(f"### Table A{i}.") for i in range(1, 8)]
 ck(app_positions == sorted(app_positions), "meta_appendix_table_order", "appendix tables out of order")
@@ -366,6 +366,9 @@ expect(f"({fnum(nb['trends_loglin']['wz_crashes']['2000_2024']['annual_pct'], 3)
 expect(f"({fnum(nb['trends_loglin']['wz_crashes']['2000_2019']['annual_pct'], 3)}% per year, 95% CI {fci(nb['trends_loglin']['wz_crashes']['2000_2019'])}", "abs_trend_0019")
 expect(f"(+{fnum(nb['trends_loglin']['wz_crashes']['2010_2024']['annual_pct'], 3)}% per year, 95% CI {fci(nb['trends_loglin']['wz_crashes']['2010_2024'])}", "abs_trend_1024")
 expect(f"all fatal crashes (+{fnum(nb['trends_loglin']['all_crashes']['2010_2024']['annual_pct'], 3)}% per year, slope difference 0.017 log units per year, t=3.63, p=0.001)", "abs_all_crash_trend")
+expect("The 2000–2024 trend in work-zone crashes was not significant", "v5_abs_trend_subject")
+expect("the 2010–2024 work-zone crash trend was positive", "v5_abs_1024_subject")
+expect("faster than the trend for all fatal crashes", "v5_abs_comparison_subject")
 t4_0004 = tc["five_year"]["2000_2004"]["shares_pct"]["type4"]
 t4_2024 = tc["five_year"]["2020_2024"]["shares_pct"]["type4"]
 expect(f"rose from {fnum(tc['changes_2000_2024']['type4_share_pct'][0], 2)}% to {fnum(tc['changes_2000_2024']['type4_share_pct'][1], 2)}% (+{fnum(tc['trends_loglin']['type4_share_crashes_pct']['2000_2024']['annual_pct'], 3)}% per year, 95% CI {fci(tc['trends_loglin']['type4_share_crashes_pct']['2000_2024'])}", "abs_type4_share")
@@ -454,7 +457,7 @@ expect(f"rose from {fnum(s2010c, 2)}% in 2010 to {fnum(s2024c, 2)}% in 2024, an 
 expect(f"the share of fatalities rose from {fnum(s2010f, 2)}% to {fnum(s2024f, 2)}% (+{fnum(ll['wz_share_fatalities_pct']['2010_2024']['annual_pct'], 3)}% per year, 95% CI {fci(ll['wz_share_fatalities_pct']['2010_2024'])})", "res_share_fat")
 sv = pc["single_vehicle"]
 expect(f"Single-vehicle work-zone crashes totaled {fint(di['single_vehicle_total'])} ({fnum(di['single_vehicle_share_pct'], 2)}%) over 25 years", "res_single_total")
-expect(f"Their share was {fnum(sv['y2000_share_pct'], 2)}% in 2000 and {fnum(sv['y2024_share_pct'], 2)}% in 2024, with a 2000–2024 trend of {fnum(sv['trend_loglin_share']['annual_pct'], 3)}% per year (95% CI {fci(sv['trend_loglin_share'])})", "res_single_share")
+expect(f"Their share was {fnum(sv['y2000_share_pct'], 2)}% in 2000 and {fnum(sv['y2024_share_pct'], 2)}% in 2024, with a 2000–2024 share trend of {fnum(sv['trend_loglin_share']['annual_pct'], 3)}% per year (95% CI {fci(sv['trend_loglin_share'])})", "res_single_share")
 expect(f"The 2010–2024 trend of single-vehicle crashes was +{fnum(ll['wz_single_vehicle']['2010_2024']['annual_pct'], 3)}% per year (95% CI {fci(ll['wz_single_vehicle']['2010_2024'])})", "res_single_1024")
 
 # 5.3 Type composition
@@ -1046,6 +1049,18 @@ ck(not uncovered_unique, "coverage_unclassified_tokens",
 
 
 # ---------------------------------------------------------------------------
+# 9. v4 clarification checks (Gate B v3 re-review)
+# ---------------------------------------------------------------------------
+expect("A second, two-way fixed-effects specification replaced the linear year term with year indicators and reported their joint cluster-robust Wald test.", "v4_methods_cluster_robust_wald")
+expect("with a 2000–2024 share trend of −0.413% per year", "v4_res_single_share_trend")
+ck("Note: In the state fixed-effects model with a linear year trend, R² refers to explained variance in the state-year type-unknown share outcome, and the linear-year coefficient is the average within-state annual change in the type-unknown share after adjusting for time-invariant state differences." in A_RAW, "v4_ta4_note", "missing Table A4 note")
+ck("cluster-robust Wald F test with 24 numerator degrees of freedom (24 year indicators) and 36 denominator degrees of freedom (37 state clusters minus one)" in A_RAW, "v4_ta4_wald_df", "missing Wald df note")
+ck("Single-vehicle rows refer to crash counts." in A_RAW, "v4_ta5_note", "missing Table A5 note")
+ck("not one of the sixteen prespecified specifications listed above." in A_RAW, "v4_ta6_note", "missing Table A6 note")
+ck("The chi-square tests used the ungrouped FARS categories (10 functional-class codes and 9 lighting codes)" in A_RAW, "v4_ta7_note", "missing Table A7 chi-square source note")
+
+
+# ---------------------------------------------------------------------------
 # Result
 # ---------------------------------------------------------------------------
 section_counts: dict[str, dict] = {}
@@ -1064,7 +1079,7 @@ summary = {
     "uncovered_tokens": len(uncovered_unique),
 }
 result = {
-    "script": "阶段3-B-工作区致命事故/verify_numbers_en_v3.py",
+    "script": "阶段3-B-工作区致命事故/verify_numbers_en_v5.py",
     "manuscript": MS.name,
     "appendix": APP.name,
     "manuscript_lines": len(LINES),

@@ -2,7 +2,7 @@
 
 **Twenty-five years of fatal work-zone crashes in the United States, 2000–2024: national burden, state-year discontinuities in work-zone type coding, and person-level composition**
 
-This appendix accompanies the manuscript Manuscript_en_v3_TrafficInjuryPrevention.md and contains Tables A1–A7 referenced in the main text.
+This appendix accompanies the manuscript Manuscript_en_v5_TrafficInjuryPrevention.md and contains Tables A1–A7 referenced in the main text.
 
 ### Table A1. Annual work-zone fatal crashes, fatalities, and shares, 2000–2024
 
@@ -78,6 +78,8 @@ Note: Person-level counts from the FARS person table (INJ_SEV = 4) linked to wor
 | Two-way fixed effects with year indicators, R² and joint year test | 0.626, F(24, 36)=2.44, p=0.007 |
 | Spearman rank correlation, 2000–2004 vs 2020–2024 state shares | 0.517 (p=0.0009, n=38) |
 
+Note: In the state fixed-effects model with a linear year trend, R² refers to explained variance in the state-year type-unknown share outcome, and the linear-year coefficient is the average within-state annual change in the type-unknown share after adjusting for time-invariant state differences. The joint year test in the two-way fixed-effects model is a cluster-robust Wald F test with 24 numerator degrees of freedom (24 year indicators) and 36 denominator degrees of freedom (37 state clusters minus one).
+
 ### Table A5. Trends for comparison series and shares, 2000–2024 to 2015–2024
 
 | Series | Years | Annual change, % (95% CI) | R² | Quasi-Poisson IRR (95% CI) |
@@ -103,6 +105,8 @@ Note: Person-level counts from the FARS person table (INJ_SEV = 4) linked to wor
 | Single-vehicle work-zone crashes | 2010–2024 | 3.065 (2.279 to 3.858) | 0.848 | — |
 | Single-vehicle work-zone crashes | 2015–2024 | 2.346 (0.651 to 4.070) | 0.562 | — |
 
+Note: Single-vehicle rows refer to crash counts. The trend of the single-vehicle share over 2000–2024 (−0.413% per year, 95% CI −0.634 to −0.191) is reported in the Results.
+
 ### Table A6. Sensitivity analyses
 
 | Scenario | Annual change, % (95% CI) | R² | p |
@@ -123,6 +127,8 @@ Note: Person-level counts from the FARS person table (INJ_SEV = 4) linked to wor
 | Exclude 2010–2011, work-zone crashes, 2010–2024 | 3.638 (2.463 to 4.827) | 0.812 | <0.001 |
 | Exclude 2010–2011, work-zone fatalities, 2000–2024 | −0.966 (−1.991 to 0.071) | 0.152 | 0.066 |
 | Exclude 2010–2011, work-zone fatalities, 2010–2024 | 3.552 (2.396 to 4.721) | 0.810 | <0.001 |
+
+Note: The type-unknown share trend excluding 2010–2011 (+8.673% per year, 95% CI 7.546 to 9.813) is reported in the Results as a supplementary outcome and is not one of the sixteen prespecified specifications listed above.
 
 ### Table A7. Roadway functional class, rural-urban location, and lighting, work-zone crashes versus all fatal crashes, 2015–2024
 
@@ -149,4 +155,4 @@ Note: Person-level counts from the FARS person table (INJ_SEV = 4) linked to wor
 | Lighting: dark, unknown lighting | 45 | 0.59 | 0.91 |
 | Lighting: other, not reported, or unknown | 43 | 0.57 | 0.64 |
 
-Note: 7,578 work-zone crashes and 358,460 all fatal crashes in 2015–2024. The rural-urban rows include three small residual categories (trafficway not in state inventory 8, not reported 1, unknown 1) and the five categories sum to 7,578 (100%). Percentages may not sum to 100 due to rounding. The functional-class comparison chi-square was 5,808.44 (df 9, p<0.001), the rural-urban chi-square 79.78 (df 4, p=1.9e−16), and the lighting chi-square 57.52 (df 8, p=1.4e−9). In 2024 (763 work-zone crashes), the Interstate and other freeway or expressway counts were 289 and 56 (345, 45.22%), urban and rural were 471 and 290 with 1 not reported and 1 unknown, and daylight was 351 (46.00%) against 412 (54.00%) in non-daylight conditions (counts from the same FARS 2024 file as the 2015–2024 panel).
+Note: 7,578 work-zone crashes and 358,460 all fatal crashes in 2015–2024. The rural-urban rows include three small residual categories (trafficway not in state inventory 8, not reported 1, unknown 1) and the five categories sum to 7,578 (100%). Percentages may not sum to 100 due to rounding. The functional-class comparison chi-square was 5,808.44 (df 9, p<0.001), the rural-urban chi-square 79.78 (df 4, p=1.9e−16), and the lighting chi-square 57.52 (df 8, p=1.4e−9). The chi-square tests used the ungrouped FARS categories (10 functional-class codes and 9 lighting codes) before the small residual categories were combined in this table, while the rural-urban test used the five codes displayed. In 2024 (763 work-zone crashes), the Interstate and other freeway or expressway counts were 289 and 56 (345, 45.22%), urban and rural were 471 and 290 with 1 not reported and 1 unknown, and daylight was 351 (46.00%) against 412 (54.00%) in non-daylight conditions (counts from the same FARS 2024 file as the 2015–2024 panel).

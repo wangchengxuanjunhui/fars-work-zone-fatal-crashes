@@ -1,0 +1,46 @@
+## Status of the v5 abstract clarification
+
+**FIXED.** The v5 abstract now anchors the 2000–2024 trend explicitly to **work-zone crashes**: “The 2000–2024 trend in work-zone crashes was not significant (−0.758% per year, 95% CI −1.906 to 0.403) … and the 2010–2024 work-zone crash trend was positive (+3.753% per year, 95% CI 2.889 to 4.624), faster than the trend for all fatal crashes (+2.000% per year, slope difference 0.017 log units per year, t=3.63, p=0.001).” These numbers match the Results and Table 2 exactly. The comparison with all fatal crashes is also explicitly anchored.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains.**
+
+No P1 substantive issue remains. The four v4 clarifications remain intact in v5:
+
+- single-vehicle share trend is labeled as a share trend (−0.413% per year);
+- Appendix A7 clearly distinguishes the ungrouped chi-square categories from displayed collapsed categories;
+- Appendix A4 explains the F(24,36) cluster-robust Wald basis;
+- Appendix A4 gives the correct state fixed-effects coefficient interpretation.
+
+Optional P2-level polish, not substantive:
+
+1. The abstract person-type list omits “other or unknown” (0.68%), so the listed percentages do not sum to 100%.
+2. In the abstract, “whereas the 2000–2019 trend was negative” could be made even more explicit as “the 2000–2019 work-zone crash trend.”
+3. The abstract says “definitional difference of 914” but could state “difference in counting unit” to mirror the Results more fully.
+
+These do not affect validity or interpretation.
+
+## Four gate questions (brief)
+
+**Contribution supported:** Yes, the manuscript provides a national 25-year FARS census, type-coding audit, and person-level correction not previously combined in the cited literature.
+
+**Strength vs simplest benchmark:** Yes, the paper reports multiple trend windows and directly tests the 2010–2024 work-zone vs all-fatal-crash slope difference, avoiding reliance on a single descriptive trend.
+
+**Conclusions within evidence:** Yes, conclusions are descriptive and measurement-focused, with appropriate caveats that coding attribution is a hypothesis and FARS lacks exposure denominators.
+
+**Journal scope/format fit:** Yes, the topic, epidemiology focus, intervention-monitoring implications, STROBE reporting, length, abstract, display items, and CSE author-year references fit Traffic Injury Prevention.
+
+## Verdict
+
+**Accept.**
+
+No further mandatory fix is needed. All P0 and P1 items remain cleared in v5, and the abstract clarification is implemented correctly without changing numbers.
+
+## Top 3 fixes
+
+No mandatory fixes remain. Optional polish only:
+
+1. Add “other or unknown (0.68%)” to the abstract person-type list for completeness.
+2. Change “the 2000–2019 trend was negative” to “the 2000–2019 work-zone crash trend was negative” for absolute clarity.
+3. In the abstract, add “in counting unit” after “definitional difference of 914” to match the Results language.

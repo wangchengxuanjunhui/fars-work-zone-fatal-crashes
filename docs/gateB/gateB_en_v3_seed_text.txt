@@ -1,0 +1,65 @@
+## Answers to four gate questions  
+
+### 1. Contribution in one sentence: is it supported by the evidence actually shown?  
+The contribution—describing 25-year national work-zone fatal crash burden, quantifying rising type-unknown coding shares, and correcting pedestrian counts via person-level data—is strongly supported by FARS data validation (11 external totals matched), trend analyses (log-linear/quasi-Poisson models across four windows), state-year coding discontinuity tests (48 jumps in 18 states), and sensitivity analyses (16 specifications stabilizing key findings).  
+
+### 2. How much stronger is it than the simplest reasonable benchmark, and does the main analysis contain the appropriate comparison?  
+It far exceeds a simple table or first-last-year comparison by: (1) modeling trends with statistical rigor (log-linear, quasi-Poisson, slope-difference tests); (2) auditing measurement bias (type-unknown coding, PEDS vs. person-level counts); (3) analyzing state-level heterogeneity (low-unknown vs. remaining states); (4) contextualizing with roadway environment data (functional class, urban/rural, lighting); and (5) validating against external sources. The main analysis appropriately compares work-zone trends to all fatal crashes (slope-difference test, *p*=0.001) and adjusts for coding artifacts using known-type denominators.  
+
+### 3. Do the conclusions exceed what the evidence supports?  
+Most conclusions are appropriately cautious, with minor areas for clarification:  
+- **Coding**: Frames coding changes as a "hypothesis consistent with the data" (supported), but could clarify that the construction share decline under the all-work-zone denominator is *descriptive*, not causal.  
+- **"Faster than all fatal crashes"**: Supported by the slope-difference test (*p*=0.001 for crashes/fatalities).  
+- **PEDS**: Correctly identifies a "definitional difference" (not an error) between person-level and accident-level counts.  
+- **Fixed-effects labels**: Correctly relabeled to "state fixed-effects with linear year trend" (avoids two-way FE mislabeling) and reports joint year tests for year indicators.  
+- **Window statements**: Clearly distinguishes 2000–2019 (decline) and 2010–2024 (rise) without overclaiming.  
+
+### 4. Would Traffic Injury Prevention send it for review / accept its scope, and what would reviewers demand?  
+**Scope fit**: Excellent—aligns with *Traffic Injury Prevention*’s focus on road infrastructure (work-zone coding), crash epidemiology (25-year trends), and pedestrian safety (vulnerable road users).  
+**Instructions for Authors compliance**: Meets all criteria:  
+  - Word count: 5,982 ≤ 6,000;  
+  - Abstract: 419 words (structured, ≤450);  
+  - Keywords: 6;  
+  - Display items: 12 (3 figures + 2 main tables + 7 appendix tables);  
+  - References: 27 (≤50, CSE author-year with DOIs/PMIDs).  
+**Reviewer demands**: Minor clarifications (e.g., fixed-effects model interpretation, abstract wording) but no major issues—would send for review.  
+
+
+## Status of Gate B v1 findings  
+
+| Finding | Status | Justification |  
+|---------|--------|---------------|  
+| P0-1 (fixed-effects model mislabelling) | FIXED | Relabeled to "state fixed-effects model with a linear year trend"; two-way FE model (state + year indicators) separately reported with joint test (F(24,36)=2.44, *p*=0.007). |  
+| P0-2 (public repository URL placeholder) | FIXED | Data Availability includes real URL (https://github.com/wangchengxuanjunhui/fars-work-zone-fatal-crashes) with 58 files; anonymous read-back confirmed. |  
+| P1-1 (low-unknown states 2010–2024 trend) | FIXED | Added Results text, Table A6, and analysis: 13 low-unknown states had +3.661%/yr crashes (2010–2024), comparator 25 states +3.869%/yr (both significant). |  
+| P1-2 (contradictory window wording) | FIXED | Removed "declining through 2019 and rising from 2010 to 2024"; now states windows as separate (sharing 2010–2019). |  
+| P1-3 ("faster than all fatal crashes" lacked formal test) | FIXED | Added pooled year-by-series interaction test: crashes 0.0170 log units/yr (*t*=3.63, *p*=0.001); fatalities 0.0165 (*t*=3.55, *p*=0.001). |  
+| P1-4 ("coding discontinuity" overstated) | FIXED | Title/Appendix now say "state-year discontinuities in work-zone type coding"; Discussion frames coding as a "hypothesis" (not demonstrated mechanism); "coding discontinuity" removed. |  
+| P1-5 (PEDS "overstating" imprecise) | FIXED | Replaced with "definitional difference of 914 from 3,105 person-level deaths" and "29.4% higher due to unit differences"; notes PEDS counts nonmotorist forms, not deaths. |  
+| P1-6 (rural-urban total mismatch) | FIXED | Text/Table A7 include all five categories (urban 4,681; rural 2,887; 8+1+1 residual) summing to 7,578 (100%); added 2024 counts. |  
+| P1-7 (display items 13 vs ≤12) | FIXED | Old Table A7 folded into Table A1 note; appendix tables renumbered A1–A7; title block confirms 12 display items. |  
+| P1-8 (code 8 handling and 2010–2011 exclusion) | FIXED | Methods states code 8 is undefined; added sensitivity excluding 2010–2011: 2010–2024 crash trend +3.638% (stable). |  
+
+
+## Problems (P0 / P1 / P2)  
+
+**No P0 remains** (all v1 P0/P1 fixed).  
+
+### P1 (should fix)  
+1. **Fixed-effects model interpretation clarity**: The state fixed-effects model reports "+1.540 percentage points per year" but does not explicitly state this is the *average annual increase in type-unknown share *after controlling for state fixed effects* (i.e., above each state’s time-invariant mean). This could mislead readers to interpret it as a national average without state adjustment.  
+2. **Low-unknown state definition consistency**: The 13 low-unknown states are defined by 2020–2024 type-unknown share <10%, but the Results do not confirm whether their shares were *stable* over time (e.g., not just low in 2020–2024). Adding a note that they had "stable low type-unknown shares (≤10%) from 2000–2004 to 2020–2024" would strengthen consistency.  
+3. **Abstract slope-difference test wording**: The abstract says "faster than all fatal crashes (+2.000% per year, slope difference 0.017 log units per year, *t*=3.63, *p*=0.001)"—this is ambiguous (could refer to fatalities). The Results clarify it applies to crashes, but the abstract should specify: "work-zone crashes increased faster than all fatal crashes."  
+
+### P2 (optional)  
+- Expand discussion on how roadway environment distributions (e.g., 48.51% on Interstates/freeways) inform countermeasures (e.g., speed management).  
+- Add a footnote in Table A5 clarifying that quasi-Poisson IRRs are count ratios (not exposure-adjusted), consistent with Table 2.  
+
+
+## Verdict  
+Minor revision—all critical issues fixed; minor clarifications needed for interpretation and wording.  
+
+
+## Top 3 fixes  
+1. **Clarify fixed-effects model result**: Revise to: "A state fixed-effects model with a linear year trend estimated an average annual increase of 1.540 percentage points in the type-unknown share across states, after controlling for time-invariant state differences (95% CI 0.878 to 2.202)."  
+2. **Tighten abstract wording**: Change "faster than all fatal crashes" to "work-zone crashes increased faster than all fatal crashes" to resolve ambiguity.  
+3. **Confirm low-unknown state stability**: Add to Results: "The 13 low-unknown states had stable type-unknown shares below 10% from 2000–2004 to 2020–2024, distinguishing them from the remaining states with rising shares."

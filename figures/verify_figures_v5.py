@@ -1,6 +1,6 @@
 # -*- coding: utf-8 -*-
 """Independent verification of the Figure 1-3 set for
-Manuscript_en_v3_TrafficInjuryPrevention.md (stage 3, B lane).
+Manuscript_en_v5_TrafficInjuryPrevention.md (stage 3, B lane).
 
 Checks:
   A. 6 image files exist, RGB, 600 dpi, PNG/TIFF same pixel size, TIFF LZW,
@@ -28,7 +28,7 @@ BASE = Path(r"C:\Users\ThinkBook\Desktop\MyAIWork\论文流水线")
 S2 = BASE / "阶段2-B-工作区致命事故"
 S3 = BASE / "阶段3-B-工作区致命事故"
 FIG = S3 / "figures"
-MS = S3 / "Manuscript_en_v3_TrafficInjuryPrevention.md"
+MS = S3 / "Manuscript_en_v5_TrafficInjuryPrevention.md"
 RES = S2 / "results_stage2.json"
 NAT = S2 / "national_year_panel.csv"
 STATE = S2 / "state_year_panel.csv"
@@ -208,7 +208,7 @@ out = {
     "image_info": img_info,
     "checks": checks,
 }
-(FIG / "verify_figures_v3.json").write_text(
+(FIG / "verify_figures_v5.json").write_text(
     json.dumps(out, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
 print(json.dumps({"n_checks": len(checks), "n_failed": len(failed),
                   "failed": [c["msg"] for c in failed]}, ensure_ascii=False))

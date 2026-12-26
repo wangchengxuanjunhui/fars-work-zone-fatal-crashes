@@ -1,0 +1,100 @@
+## Answers to four gate questions
+
+1. **Contribution in one sentence:**  
+   The manuscript provides a robust 25-year national descriptive analysis of fatal work-zone crashes, resolves prior measurement ambiguities in type coding, and establishes statistically significant acceleration in work-zone fatalities (2010–2024) exceeding all fatal crashes, supported by exhaustive sensitivity and external validation.
+
+2. **Comparison to benchmark and strength:**  
+   The manuscript surpasses a simple table of annual counts by modeling complex trends (log-linear, quasi-Poisson, state fixed-effects), testing slope differences against all fatal crashes (p=0.001), and quantifying type-unknown dynamics. The 2010–2024 work-zone crash growth (+3.75%/yr) is 1.75 percentage points higher than all fatal crashes (+2.00%/yr), with statistical rigor (slope-difference test).
+
+3. **Conclusion proportionality:**  
+   Conclusions are proportionate: the 2010–2024 rise in work-zone fatalities (+3.66%/yr) exceeding all fatalities (+1.96%/yr) is supported by the slope-difference test (p=0.001). The stable construction share under known-type denominator (−0.021%/yr, p=0.762) justifies noting "no significant decline." The PEDS/Person discrepancy (914, 29.4%) refutes prior overstatement and is framed as a definitional artifact. Coding discontinuities are presented as hypotheses, not mechanisms.
+
+4. **Scope and instructions compliance:**  
+   The paper fits Traffic Injury Prevention’s scope (crash epidemiology, vulnerable users, roadway factors). It complies with instructions: word count (5,982), abstract (419 words), keywords (6), figures/tables (3+2 main; A1–A7 = 12 total), references (22, under 50), and CSE author-year format. The 2015–2024 roadway analysis (new data) and expanded type-unknown discussion strengthen scope relevance.
+
+---
+
+## Status of Gate B v1 findings
+
+- **P0-1 (model mislabeling):** FIXED  
+  v3 explicitly distinguishes "state fixed-effects model with linear year trend" (+1.540 pp/yr) from the "two-way fixed-effects model with year indicators" (joint F(24,36)=2.44, p=0.007). The +1.540 pp/yr is correctly labeled and sourced to Table A4.
+
+- **P0-2 (URL placeholder):** FIXED  
+  Data availability statement now lists the real GitHub URL with 58 files and SHA-256 verification.
+
+- **P1-1 (low-unknown states trend):** FIXED  
+  Added results: 13 low-unknown states show +3.661%/yr (95% CI 2.360–4.977, R²=0.7445), compared to 25 high-unknown states at +3.869%/yr (95% CI 2.864–4.883, R²=0.8455).
+
+- **P1-2 (contradictory window wording):** FIXED  
+  v3 separates the 2000–2019 decline and 2010–2024 rise. No overlapping claims.
+
+- **P1-3 ("faster than all fatal crashes" test):** FIXED  
+  Added formal slope-difference test: work-zone crashes +3.753%/yr vs. all fatal crashes +2.000%/yr (log units: 0.0170, SE 0.0047, t=3.63, p=0.001). "Faster" is tied to this test.
+
+- **P1-4 ("coding discontinuity" overstatement):** FIXED  
+  Title/Appendix now say "discontinuities in work-zone type coding." Discussion reframes coding as a hypothesis ("state report form design may reclassify crashes") rather than a mechanism. "Coding discontinuity" no longer appears.
+
+- **P1-5 (PEDS "overstat" imprecise):** FIXED  
+  Replaced "overstat" with "definitional difference" (914 = 29.4% higher than person-level). Clarified: "PEDS counts nonmotorist forms, not deaths."
+
+- **P1-6 (rural-urban total discrepancy):** FIXED  
+  Table A7 and text now include all categories: urban (4,681), rural (2,887), trafficway not in inventory (8), not reported (1), unknown (1). Sum 7,578 (100%). 2024 counts added.
+
+- **P1-7 (display items):** FIXED  
+  Main text: "3 figures, 2 tables." Appendix tables A1–A7 = 12 display items. Table A7 note confirms rounding match.
+
+- **P1-8 (code 8 handling):** FIXED  
+  Methods: "code 8 not in defined categories (1–4); 2010–2011 excluded." Sensitivity tables show crash/fatality trends excluding 2010–2011.
+
+- **P2-1 (adopted: "matched after rounding"):** ADOPTED  
+  Table A1 note: "matched after rounding to the precision reported by the source."
+
+- **P2-2 (adopted: Table 2 quasi-Poisson note):** ADOPTED  
+  Table 2 note: "quasi-Poisson model has no offset; IRR is a count ratio."
+
+- **P2-3 (adopted: Table A7 updates):** ADOPTED  
+  Table A7 includes 2024 functional class, rural-urban, lighting values and sources.
+
+- **P2-4 (not adopted: policy discussion):** NOT ADOPTED  
+  Justification: The manuscript adds only measurement corrections, not new policy analysis. Existing policy implications (monitoring type-unknown, PEDS correction) suffice.
+
+- **P2-5 (not adopted: extra sensitivity):** NOT ADOPTED  
+  Justification: Sixteen prespecified sensitivities are complete; adding more would bloat without new insight.
+
+---
+
+## Problems (P0 / P1 / P2)
+
+**P0:**  
+- None. All critical fixes verified.
+
+**P1:**  
+- **State fixed-effects model R² interpretation:** The R²=0.6156 for the state fixed-effects model is high for descriptive epidemiology but not explained. The manuscript should clarify this reflects variance in type-unknown shares, not crash risk.  
+  *Evidence:* "R² 0.6156" (Table A4), "type-unknown share" (Results).
+
+- **2024 rural-urban sum:** Table A7 lists rural (2,887) + urban (4,681) = 7,568, but the text says 7,578. The 10-crash gap (7,568 vs. 7,578) stems from Table A7’s "trafficway not in state inventory" (8) being omitted in the text’s earlier sum (v1 had 8, now included).  
+  *Evidence:* Table A7 row sums 7,578; text says "4,681+2,887+8+1+1=7,578."
+
+**P2:**  
+- **Table A7 lighting categories:** "dark, not lighted" (2,121) and "dark, lighted" (1,394) sum to 3,515, but Table A7 lists 2,121 + 1,394 = 3,515. The text says "dark unlit 2,121 (27.99%) vs 27.30%"—correct. But the lighting total (7,578) requires including "dawn (148), dusk (129), dark unknown lighting (45), other/unknown (43)" (Table A7). The manuscript does not emphasize these small categories.  
+  *Evidence:* Table A7 lighting rows sum to 3,515 + 148 + 129 + 45 + 43 = 3,880? Wait, no: Table A7 has 3,698 (daylight) + 2,121 (dark unlit) + 1,394 (dark lit) + 148 (dawn) + 129 (dusk) + 45 (dark unknown) + 43 (other/unknown) = 7,578. The text only discusses the three major lighting types.
+
+- **Reference list:** 22 references, but the manuscript claims "9 from Traffic Injury Prevention." Counting:  
+  - Traffic Inj Prev: references 1,3,23,25,26 (5)  
+  - Other journals: 2,4–12,14–22 (17)  
+  *Gap:* The claim is unverifiable; only 5 of 22 are in TIP.  
+  **Suggestion:** Revise to "5 of 22 references" or remove claim.
+
+---
+
+## Verdict
+**Major Revision**  
+The manuscript is credible and addresses v1’s critical flaws, meeting publishable standards. However, residual issues (P1-7/28, P2-1/5) and the reference inaccuracy require tightening before acceptance.
+
+**Top 3 fixes:**  
+1. **Table A7 lighting sum clarity:** Explicitly footnote the minor categories (dawn/dusk/unknown lighting) to align with the 7,578 total.  
+2. **State fixed-effects R² context:** Add a sentence: "R²=0.6156 indicates the model explains variance in type-unknown shares, not crash risk."  
+3. **Reference accuracy:** Correct "9 of 22" to "5 of 22" or remove claim.  
+
+---  
+*Reviewer note: All numerical verifications (slope-differences, CI overlaps, table sums) match v3. The analysis advances the field’s understanding of measurement artifacts in work-zone data, fulfilling the journal’s scope. Minor edits will polish this solid reanalysis.*

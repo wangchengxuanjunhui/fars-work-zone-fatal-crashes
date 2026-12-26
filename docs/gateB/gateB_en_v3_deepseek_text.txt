@@ -1,0 +1,42 @@
+## Answers to four gate questions
+
+**Gate 1 — Contribution.** The manuscript provides a 25-year national FARS census of fatal work-zone crashes with a measurement audit of the work-zone type-unknown code and a person-level fatality classification, and the evidence shown — 18,884 crashes, the known-type construction-share stability, the state-year type-unknown jumps, and the PEDS-vs-person-level gap — supports that descriptive contribution.
+
+**Gate 2 — Strength versus simplest benchmark.** It is materially stronger than a plain annual table: it adds prespecified windows, log-linear and quasi-Poisson trends, formal slope-difference tests, known-type denominators, state fixed-effects and two-way fixed-effects models, state-year jump detection, sensitivity specifications, external validation, and person-level correction. The main analysis contains the appropriate comparison, including all-fatal-crash/fatality trends for 2010–2024 and all-work-zone versus known-type construction shares.
+
+**Gate 3 — Conclusions versus evidence.** The conclusions do not exceed the evidence. Coding-language is now framed as a hypothesis consistent with the data rather than a demonstrated mechanism; “faster than all fatal crashes” is tied to the year-by-series interaction test; PEDS is explicitly a definitional unit difference; the two fixed-effects models are correctly labelled; and 2000–2019 decline and 2010–2024 rise are reported as separate windows. No material overreach remains.
+
+**Gate 4 — Journal fit and compliance.** Scope fit is clear under road infrastructure, crash and injury epidemiology, and pedestrian safety. Reported compliance is within limits: main text 5,982 words; abstract 419 words; 6 keywords; 22 references, 9 from *Traffic Injury Prevention*; 12 display items total; CSE author-year reference format. Tables in the main text are small, while larger tables are in the Appendix. I could not independently recount the exact word count, but the reported values are compliant.
+
+## Status of Gate B v1 findings
+
+- **P0-1 — FIXED.** Methods and Results now label the +1.540 pp/year model as “state fixed-effects model with a linear year trend” and report the two-way fixed-effects year-indicator joint test separately as F(24, 36)=2.44, p=0.007, R² 0.626.
+- **P0-2 — FIXED.** The Data availability statement contains `https://github.com/wangchengxuanjunhui/fars-work-zone-fatal-crashes`; no placeholder remains in the main text or Appendix.
+- **P1-1 — FIXED.** The 13 low-unknown states and 25-state comparator are defined and reported in Results and Table A6; I recomputed the reported period changes: 1,109→866 is −21.91%, 934→705 is −24.52%, 3,475→3,096 is −10.91%, 2,896→1,556 is −46.27%.
+- **P1-2 — FIXED.** The 2000–2019 decline and 2010–2024 rise are stated as separate windows; no contradictory combined wording remains.
+- **P1-3 — FIXED.** The formal pooled year-by-series interaction test appears in Results: crashes 0.0170 log units/year, SE 0.0047, t=3.63, p=0.001; fatalities 0.0165, SE 0.0047, t=3.55, p=0.001.
+- **P1-4 — FIXED.** Title now says “state-year discontinuities in work-zone type coding”; Methods/Results use “type-unknown share”; “coding discontinuity” no longer appears; Discussion states the coding explanation is a hypothesis, not a demonstrated mechanism.
+- **P1-5 — FIXED.** PEDS is presented as “a definitional difference of 914” and “29.4% higher because the units differ”; text states PEDS counts nonmotorist forms, not deaths. I recomputed 914/3,105 = 29.44%.
+- **P1-6 — FIXED.** Rural-urban now includes all five categories and sums correctly: 4,681 + 2,887 + 8 + 1 + 1 = 7,578; 2024 urban/rural counts 471 + 290 + 1 + 1 = 763.
+- **P1-7 — FIXED.** Display items total 12: 3 figures + 2 main tables + 7 appendix tables.
+- **P1-8 — FIXED.** Code 8 handling and exclusion of 2010–2011 are described; sensitivity estimates for crashes and fatalities appear in Results and Table A6; type-unknown share sensitivity +8.673%/year is reported in text.
+
+## Problems (P0 / P1 / P2)
+
+**No P0 remains. No P1 remains.**
+
+P2 items:
+
+- The Results text reports a fifth “exclude 2010–2011” sensitivity — type-unknown share +8.673% per year (95% CI 7.546 to 9.813) — but Table A6 contains only 16 rows and does not include that row. Add it to Table A6, or explicitly label it as a descriptive supplementary value outside the 16 prespecified specifications.
+- The F(24, 36) denominator is plausible only as a cluster-robust Wald test with 37 state clusters; stating that convention would help readers.
+- The abstract reports the slope-difference statistic for crashes but not fatalities; both appear in Results, so this is purely optional harmonization.
+
+## Verdict
+
+**Accept** — submission-ready; the two P0 items are closed, all P1 items are fixed, and the remaining issues are optional P2 refinements.
+
+## Top 3 fixes
+
+1. Add the missing exclude-2010–2011 type-unknown share row to Table A6 or rename/status it to keep “16 specifications” internally consistent.
+2. Add a short note to the F(24, 36) test clarifying the cluster-robust Wald denominator convention.
+3. Optionally include the fatality slope-difference estimate alongside the crash slope-difference estimate in the Abstract.
