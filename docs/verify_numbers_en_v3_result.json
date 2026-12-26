@@ -1,0 +1,3206 @@
+{
+  "script": "阶段3-B-工作区致命事故/verify_numbers_en_v3.py",
+  "manuscript": "Manuscript_en_v3_TrafficInjuryPrevention.md",
+  "appendix": "Appendix_en_v3_TrafficInjuryPrevention.md",
+  "manuscript_lines": 266,
+  "manuscript_chars": 52319,
+  "manuscript_bytes": 52732,
+  "appendix_lines": 152,
+  "appendix_chars": 11003,
+  "appendix_bytes": 11291,
+  "generated": "2026-12-27 01:49:18",
+  "inputs": {
+    "results_stage2.json": 60007,
+    "external_validation.json": 1047,
+    "verify_stage2_result.json": 25737,
+    "national_year_panel.csv": 3792,
+    "state_year_panel.csv": 48151,
+    "person_type_year_panel.csv": 4233,
+    "geography_2015_2024_panel.csv": 9753,
+    "_cache/references_metadata.json": 16262,
+    "figures/figure_sources.json": 12261,
+    "supp_analysis_stage3.json": 10853
+  },
+  "summary": {
+    "total": 613,
+    "passed": 613,
+    "failed": 0,
+    "warnings": 2,
+    "uncovered_tokens": 0
+  },
+  "sections": {
+    "meta": {
+      "total": 44,
+      "failed": 0
+    },
+    "refs": {
+      "total": 131,
+      "failed": 0
+    },
+    "lit": {
+      "total": 16,
+      "failed": 0
+    },
+    "abs": {
+      "total": 18,
+      "failed": 0
+    },
+    "meth": {
+      "total": 17,
+      "failed": 0
+    },
+    "res": {
+      "total": 107,
+      "failed": 0
+    },
+    "t1": {
+      "total": 10,
+      "failed": 0
+    },
+    "t2": {
+      "total": 17,
+      "failed": 0
+    },
+    "ta1": {
+      "total": 28,
+      "failed": 0
+    },
+    "ta2": {
+      "total": 7,
+      "failed": 0
+    },
+    "ta3": {
+      "total": 7,
+      "failed": 0
+    },
+    "ta4": {
+      "total": 14,
+      "failed": 0
+    },
+    "ta5": {
+      "total": 41,
+      "failed": 0
+    },
+    "ta6": {
+      "total": 33,
+      "failed": 0
+    },
+    "ta7": {
+      "total": 19,
+      "failed": 0
+    },
+    "ta8": {
+      "total": 24,
+      "failed": 0
+    },
+    "disc": {
+      "total": 30,
+      "failed": 0
+    },
+    "derived": {
+      "total": 15,
+      "failed": 0
+    },
+    "conc": {
+      "total": 4,
+      "failed": 0
+    },
+    "forbid": {
+      "total": 8,
+      "failed": 0
+    },
+    "supp": {
+      "total": 1,
+      "failed": 0
+    },
+    "panel": {
+      "total": 13,
+      "failed": 0
+    },
+    "build": {
+      "total": 1,
+      "failed": 0
+    },
+    "fig": {
+      "total": 7,
+      "failed": 0
+    },
+    "coverage": {
+      "total": 1,
+      "failed": 0
+    }
+  },
+  "warnings": [
+    "refs_22: cited year 2015 = Crossref year 2014+1 (issue year vs online-first); volume/issue/pages match metadata",
+    "Literature-cited numbers in Introduction/Discussion are verified against reference metadata/abstract records on file (not against results_stage2.json): 16 fragments."
+  ],
+  "uncovered_tokens": [],
+  "failures": [],
+  "checks": [
+    {
+      "id": "meta_word_count_main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_word_count_abstract",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_word_count_claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_tab_claim",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_keywords_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_caption_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_caption_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_caption_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_results_cites_figure_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_results_cites_figure_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_results_cites_figure_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_table_heading_Table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_appendix_file",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_appendix_not_in_manuscript",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_appendix_pointer",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_appendix_table_order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_appendix_title",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_section_order",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_1_png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_1_tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figsource_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_2_png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_2_tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figsource_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_3_png",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figfile_3_tif",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_figsource_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_verify_result",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_fig_caption_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_caption_verbatim_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_caption_verbatim_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_caption_verbatim_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_t1_cols_le8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_t1_rows_le10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_t2_cols_le8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meta_t2_rows_le10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_count_22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_meta_count_22",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_vol",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_01_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_02_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_vol",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_03_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_04_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_04_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_04_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_04_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_04_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_05_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_05_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_05_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_05_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_05_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_06_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_06_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_06_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_06_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_06_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_07_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_08_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_09_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_10_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_10_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_10_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_10_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_10_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_vol",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_11_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_12_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_13_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_13_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_13_vol",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_13_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_13_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_14_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_14_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_14_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_14_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_14_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_15_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_16_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_16_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_16_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_17_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_17_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_17_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_17_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_17_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_18_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_19_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_19_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_19_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_19_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_19_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_20_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_21_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_doi_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_year",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_vol_issue",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_pages",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_pmid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_22_cited_in_body",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_unique_dois",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_doi_set_complete",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_tip_selfcitations_9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_tip_selfcitations_ge3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_selfcite_records_8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_selfcite_verified_clear",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_selfcite_dois_in_refs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "refs_selfcite_yang2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_01",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_02",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_03",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_04",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_05",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_06",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_07",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_08",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_09",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_10",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_12",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_13",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_14",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_15",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "lit_16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_wz_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_crash_change",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_fat_change",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_trend_0024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_trend_0019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_trend_1024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_all_crash_trend",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_type4_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_jumps",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_fe",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_twfe_joint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_known_type",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_person",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_peds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_geo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_sens_sixteen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "abs_forbid_eight",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_files_bytes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_code8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_code8_split",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_code8_total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_state_panel",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_50_dc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_assertions_main",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_assertions_verify",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_assertions_main_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_assertions_verify_zero",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_sens_seven_sixteen",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_external_eleven",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_four_windows",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_five_periods",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_software",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_5",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_7",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ext_item_9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_assertions_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_burden_shares",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_crash_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_fat_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_all_crash_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_all_fat_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_peak_low",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_c_0024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_f_0024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_0019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_1024_counts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_1024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_trend_all_1024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_share_crash",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_share_fat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_single_total",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_single_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_single_1024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type_crash_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type_fatal_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_fiveyear_shifts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type4_annual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type4_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type1_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type1_share_trend",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_type2_type3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_known_type_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_combined_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_state_delta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_top_states_values",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_top3_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_top5_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_state_dist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_va_max",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_state_counters",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_high_states_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_low_states_set",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_low_states_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jumps_count",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_AR_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_VA_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_GA_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_MI_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_WI_2005",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_OH_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_MO_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_ar",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_va",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_ga",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_mi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_wi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_oh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_jump_mo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_fe_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_res_twfe_joint",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_fe_supp_reproduces",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_spearman",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_low_states_cmp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_rest_states_cmp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_low_rest_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_low_rest_groups",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_driver",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_passenger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_pedestrian",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_bicyclist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_other",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_unknown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_chi_person",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_person_period_shifts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_ped_trend",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_peds_text",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_peds_unit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_chi_fs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_chi_ru",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_chi_lc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_interstate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_other_classes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_2024_if",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_urban_rural",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_rur_resid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_rur_all",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_2024_urban",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_light",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_light_all",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_geo_light_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_excl2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_excl2009",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_excl2011",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_excl3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_lowstates",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_lowrest_2010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_known",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_sens_combined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_rows_9",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2002",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2005",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t1_row_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_rows_8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_crashes_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_crashes_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_crashes_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_crashes_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_crashes_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_crashes_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_crashes_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_crashes_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_fatalities_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_fatalities_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_fatalities_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_fatalities_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_fatalities_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_fatalities_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_r2_wz_fatalities_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "t2_row_wz_fatalities_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_rows_25",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2001",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2002",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2003",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2004",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2005",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2006",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2007",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2008",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2009",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2011",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2012",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2013",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2015",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2016",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2017",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2018",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2020",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2022",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2023",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_row_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_rows_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2000_2004",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2005_2009",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2010_2014",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2015_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2020_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta2_row_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_rows_6",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_driver",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_passenger",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_pedestrian",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_bicyclist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_other_nonmotorist",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta3_row_other_unknown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_rows_13_2cols",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_States with at least 20 work-z",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Median type-unknown share in 2",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Minimum to maximum type-unknow",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_States with type-unknown share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_States with type-unknown share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_National increase in type-unkn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_States with a positive change",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_California, Florida, Texas con",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Top three states combined / to",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Adjacent-year jumps of at leas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_State fixed effects with linea",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Two-way fixed effects with yea",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta4_Spearman rank correlation, 200",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_rows_20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_crashes_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_crashes_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_crashes_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_crashes_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_crashes_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_crashes_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_crashes_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_crashes_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_fatalities_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_fatalities_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_fatalities_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_fatalities_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_fatalities_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_fatalities_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_all_fatalities_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_all_fatalities_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_crashes_pct_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_crashes_pct_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_crashes_pct_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_crashes_pct_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_crashes_pct_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_crashes_pct_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_crashes_pct_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_crashes_pct_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_fatalities_pct_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_fatalities_pct_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_fatalities_pct_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_fatalities_pct_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_fatalities_pct_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_fatalities_pct_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_share_fatalities_pct_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_share_fatalities_pct_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_single_vehicle_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_single_vehicle_2000_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_single_vehicle_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_single_vehicle_2000_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_single_vehicle_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_single_vehicle_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_r2_wz_single_vehicle_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta5_row_wz_single_vehicle_2015_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_rows_16",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2020–2021, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2020–2021, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2020–2021, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2020–2021, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2009, work-zone ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2009, work-zone cras",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2009, work-zone ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2009, work-zone fata",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude California, Flor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude California, Florida,",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude California, Flor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude California, Florida,",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Low-unknown states only,",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Low-unknown states only, wor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Low-unknown states only,",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Low-unknown states only, con",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Construction plus mainte",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Construction plus maintenanc",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Known-type denominator, ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Known-type denominator, cons",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Low-unknown states only,",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Low-unknown states only, wor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Remaining 25 states, wor",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Remaining 25 states, work-zo",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2010–2011, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2010–2011, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2010–2011, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2010–2011, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2010–2011, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2010–2011, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_r2_Exclude 2010–2011, work-",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta6_Exclude 2010–2011, work-zone",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_external_11",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_all_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_retrieved",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_type_deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_person_deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_growth_wz",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_growth_all",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_if",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_peak",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_low",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_since2010",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_ext_since2021",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_fars_type_deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_fars_person_deaths",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_fars_peak",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_fars_low",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_note_external",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta1_note_all_match",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_rows_20",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: Interstate",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: other free",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: other prin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: minor arte",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: major coll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: minor coll",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: local",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Functional class: not in sta",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Rural-urban: urban",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Rural-urban: rural",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Rural-urban: trafficway not ",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Rural-urban: not reported",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Rural-urban: unknown",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: daylight",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: dark, not lighted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: dark, lighted",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: dawn",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: dusk",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: dark, unknown ligh",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_Lighting: other, not reporte",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_note",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_note_resid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta8_note_chi",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "ta7_note_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_principal_finding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_known_stable",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_peds_principle",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_all_denom_shift",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_known_type_unit",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_forbid_pp_units",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_ge50_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_forbid_exceeded50",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_tx_reversal",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_low_vs_rest",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_type4_wording",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_forbid_3290pp",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_ped_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_person_shifts",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_ped_p",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_peds_diff",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_thomas",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_rahman",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_road_profile",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_dark",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_peds_unit_gap",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_peds_gap_29_4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_below_peak_value",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_below_peak",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_forbid_284",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_ref_points",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_2_0_growth",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_driver_near62",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_spearman",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_53",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "conc_totals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "conc_37_38",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "conc_type4",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "conc_peds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_37_38_rounding",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_coding_discontinuity",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_overstat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_declining_through_2019",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_rising_2010_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_twfe_year_coef",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_six_sets",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_ten_specs",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "forbid_annual_manuals",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_slope_diff_test",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_slope_diff_p",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "disc_excl_2011_limitation",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "meth_code8_definition",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "res_rur_sum_table",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "supp_assertions_all_pass",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_national_25",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_sum_all_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_sum_all_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_sum_wz_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_sum_wz_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_sum_missing_code8",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_state_1198_51",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_state_sum_wz",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_state_sum_fat",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_person_years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_person_sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_geo_years",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "panel_geo_func_sum",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "build_meta_bytes_files",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_share_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_share_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_growth_2010_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_growth_2010_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_change_2021_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_known_share_2000",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_known_share_2024",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_top3_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_top5_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_interstate_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_urban_share",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "derived_construction_share_bounds",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_wz_crashes",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_wz_fatalities",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_states_n",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_state_median",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_five_year_type1",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_kv_source",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "fig_metadata_3",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "id": "coverage_unclassified_tokens",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

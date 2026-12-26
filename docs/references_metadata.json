@@ -1,0 +1,657 @@
+{
+  "10.1016/j.aap.2011.04.016": {
+    "doi": "10.1016/j.aap.2011.04.016",
+    "title": "Analysis of driver casualty risk for different work zone types",
+    "journal": "Accident Analysis &amp; Prevention",
+    "year": 2011,
+    "volume": "43",
+    "issue": "5",
+    "page": "1811-1817",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Weng",
+        "given": "Jinxian",
+        "name": ""
+      },
+      {
+        "family": "Meng",
+        "given": "Qiang",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "21658509"
+  },
+  "10.1080/19439962.2023.2246020": {
+    "doi": "10.1080/19439962.2023.2246020",
+    "title": "Analyzing the time-varying patterns of contributing factors in work zone-related crashes",
+    "journal": "Journal of Transportation Safety &amp; Security",
+    "year": 2023,
+    "volume": "16",
+    "issue": "6",
+    "page": "655-682",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Das",
+        "given": "Subasish",
+        "name": ""
+      },
+      {
+        "family": "Dutta",
+        "given": "Anandi",
+        "name": ""
+      },
+      {
+        "family": "Tamakloe",
+        "given": "Reuben",
+        "name": ""
+      },
+      {
+        "family": "Khan",
+        "given": "Md Nasim",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": ""
+  },
+  "10.3141/1897-23": {
+    "doi": "10.3141/1897-23",
+    "title": "Revisiting the Influence of Crash Report Forms on Work Zone Crash Data",
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "year": 2004,
+    "volume": "1897",
+    "issue": "1",
+    "page": "180-182",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Ullman",
+        "given": "Gerald L.",
+        "name": ""
+      },
+      {
+        "family": "Scriba",
+        "given": "Tracy A.",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": ""
+  },
+  "10.1016/j.aap.2024.107794": {
+    "doi": "10.1016/j.aap.2024.107794",
+    "title": "Enhancing work zone crash severity analysis: The role of synthetic minority oversampling technique in balancing minority categories",
+    "journal": "Accident Analysis &amp; Prevention",
+    "year": 2024,
+    "volume": "208",
+    "issue": "",
+    "page": "107794",
+    "article_number": "107794",
+    "authors": [
+      {
+        "family": "Adeel",
+        "given": "Muhammad",
+        "name": ""
+      },
+      {
+        "family": "Khattak",
+        "given": "Asad J.",
+        "name": ""
+      },
+      {
+        "family": "Mishra",
+        "given": "Sabyasachee",
+        "name": ""
+      },
+      {
+        "family": "Thapa",
+        "given": "Diwas",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "39341131"
+  },
+  "10.1016/j.aap.2026.108485": {
+    "doi": "10.1016/j.aap.2026.108485",
+    "title": "Impact assessment of contributing factors in direct-impact work zone crashes using heterogeneity and constrained-based discrete choice models",
+    "journal": "Accident Analysis &amp; Prevention",
+    "year": 2026,
+    "volume": "231",
+    "issue": "",
+    "page": "108485",
+    "article_number": "108485",
+    "authors": [
+      {
+        "family": "Chowdhury",
+        "given": "Tausif Islam",
+        "name": ""
+      },
+      {
+        "family": "Starewich",
+        "given": "Michael",
+        "name": ""
+      },
+      {
+        "family": "Barua",
+        "given": "Swastika",
+        "name": ""
+      },
+      {
+        "family": "Tusti",
+        "given": "Anannya Ghosh",
+        "name": ""
+      },
+      {
+        "family": "Das",
+        "given": "Subasish",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "41806800"
+  },
+  "10.1080/15389588.2022.2101643": {
+    "doi": "10.1080/15389588.2022.2101643",
+    "title": "An empirical analysis of driver injury severities in work-zone and non-work-zone crashes involving single-vehicle large trucks",
+    "journal": "Traffic Injury Prevention",
+    "year": 2022,
+    "volume": "23",
+    "issue": "7",
+    "page": "398-403",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Islam",
+        "given": "Mouyid",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "35896030"
+  },
+  "10.1080/15389588.2024.2321914": {
+    "doi": "10.1080/15389588.2024.2321914",
+    "title": "Assessing the effects of geometry and non-geometry related factors in work-zone crashes",
+    "journal": "Traffic Injury Prevention",
+    "year": 2024,
+    "volume": "25",
+    "issue": "3",
+    "page": "492-498",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Islam",
+        "given": "Mouyid",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "38441943"
+  },
+  "10.1016/j.aap.2017.11.026": {
+    "doi": "10.1016/j.aap.2017.11.026",
+    "title": "Analysis of passenger-car crash injury severity in different work zone configurations",
+    "journal": "Accident Analysis &amp; Prevention",
+    "year": 2018,
+    "volume": "111",
+    "issue": "",
+    "page": "161-172",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Osman",
+        "given": "Mohamed",
+        "name": ""
+      },
+      {
+        "family": "Paleti",
+        "given": "Rajesh",
+        "name": ""
+      },
+      {
+        "family": "Mishra",
+        "given": "Sabyasachee",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "29207311"
+  },
+  "10.1080/15389588.2014.948615": {
+    "doi": "10.1080/15389588.2014.948615",
+    "title": "Work Zone Safety Analysis and Modeling: A State-of-the-Art Review",
+    "journal": "Traffic Injury Prevention",
+    "year": 2014,
+    "volume": "16",
+    "issue": "4",
+    "page": "387-396",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Yang",
+        "given": "Hong",
+        "name": ""
+      },
+      {
+        "family": "Ozbay",
+        "given": "Kaan",
+        "name": ""
+      },
+      {
+        "family": "Ozturk",
+        "given": "Ozgur",
+        "name": ""
+      },
+      {
+        "family": "Xie",
+        "given": "Kun",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "25133956"
+  },
+  "10.1016/j.ijtst.2023.11.006": {
+    "doi": "10.1016/j.ijtst.2023.11.006",
+    "title": "State of the art in work zone safety: A systematic review",
+    "journal": "International Journal of Transportation Science and Technology",
+    "year": 2024,
+    "volume": "13",
+    "issue": "",
+    "page": "14-28",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Rathnasiri",
+        "given": "Nimali",
+        "name": ""
+      },
+      {
+        "family": "De Silva",
+        "given": "Nayanthara",
+        "name": ""
+      },
+      {
+        "family": "Wijesundara",
+        "given": "Janaka",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": ""
+  },
+  "10.17226/25006": {
+    "doi": "10.17226/25006",
+    "title": "Analysis of Work Zone Crash Characteristics and Countermeasures",
+    "journal": "",
+    "year": 2018,
+    "volume": "",
+    "issue": "",
+    "page": "",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Ullman",
+        "given": "Gerald L.",
+        "name": ""
+      },
+      {
+        "family": "Pratt",
+        "given": "Michael",
+        "name": ""
+      },
+      {
+        "family": "Fontaine",
+        "given": "Michael D.",
+        "name": ""
+      },
+      {
+        "family": "Porter",
+        "given": "Richard J.",
+        "name": ""
+      },
+      {
+        "family": "Medina",
+        "given": "Juan",
+        "name": ""
+      },
+      {
+        "family": "",
+        "given": "",
+        "name": "National Cooperative Highway Research Program"
+      },
+      {
+        "family": "",
+        "given": "",
+        "name": "Transportation Research Board"
+      },
+      {
+        "family": "",
+        "given": "",
+        "name": "National Academies of Sciences, Engineering, and Medicine"
+      }
+    ],
+    "type": "edited-book",
+    "pmid": ""
+  },
+  "10.1016/j.jsr.2007.04.001": {
+    "doi": "10.1016/j.jsr.2007.04.001",
+    "title": "Fatal accidents in nighttime vs. daytime highway construction work zones",
+    "journal": "Journal of Safety Research",
+    "year": 2007,
+    "volume": "38",
+    "issue": "4",
+    "page": "399-405",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Arditi",
+        "given": "David",
+        "name": ""
+      },
+      {
+        "family": "Lee",
+        "given": "Dong-Eun",
+        "name": ""
+      },
+      {
+        "family": "Polat",
+        "given": "Gul",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "17884426"
+  },
+  "10.1016/s0001-4575(00)00099-3": {
+    "doi": "10.1016/s0001-4575(00)00099-3",
+    "title": "Effects of work zone presence on injury and non-injury crashes",
+    "journal": "Accident Analysis &amp; Prevention",
+    "year": 2002,
+    "volume": "34",
+    "issue": "1",
+    "page": "19-29",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Khattak",
+        "given": "Asad J",
+        "name": ""
+      },
+      {
+        "family": "Khattak",
+        "given": "Aemal J",
+        "name": ""
+      },
+      {
+        "family": "Council",
+        "given": "Forrest M",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "11789572"
+  },
+  "10.3141/1715-03": {
+    "doi": "10.3141/1715-03",
+    "title": "Analysis of Fatal Crashes in Georgia Work Zones",
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "year": 2000,
+    "volume": "1715",
+    "issue": "1",
+    "page": "18-23",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Daniel",
+        "given": "Janice",
+        "name": ""
+      },
+      {
+        "family": "Dixon",
+        "given": "Karen",
+        "name": ""
+      },
+      {
+        "family": "Jared",
+        "given": "David",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": ""
+  },
+  "10.1080/15389588.2026.2716367": {
+    "doi": "10.1080/15389588.2026.2716367",
+    "title": "Mapping crash types across work zone functional areas: A context-aware predictive framework",
+    "journal": "Traffic Injury Prevention",
+    "year": 2026,
+    "volume": "",
+    "issue": "",
+    "page": "1-9",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Hoque",
+        "given": "Md Nayeem",
+        "name": ""
+      },
+      {
+        "family": "Bhattacharjee",
+        "given": "Kaushik",
+        "name": ""
+      },
+      {
+        "family": "Nnaji",
+        "given": "Chukwuma",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "42628108"
+  },
+  "10.1177/03611981251357938": {
+    "doi": "10.1177/03611981251357938",
+    "title": "Predicting Injury Severity of Work Zone Crashes Along Florida Freeways",
+    "journal": "Transportation Research Record: Journal of the Transportation Research Board",
+    "year": 2025,
+    "volume": "2680",
+    "issue": "1",
+    "page": "550-567",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Shita",
+        "given": "Hellen",
+        "name": ""
+      },
+      {
+        "family": "Nayem",
+        "given": "HM",
+        "name": ""
+      },
+      {
+        "family": "Alluri",
+        "given": "Priyanka",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": ""
+  },
+  "10.1080/15389588.2025.2547950": {
+    "doi": "10.1080/15389588.2025.2547950",
+    "title": "Real-time driver alerts to improve CMV safety in California work zones: a naturalistic study",
+    "journal": "Traffic Injury Prevention",
+    "year": 2025,
+    "volume": "26",
+    "issue": "sup1",
+    "page": "",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "McMillan",
+        "given": "Julia",
+        "name": ""
+      },
+      {
+        "family": "Hill",
+        "given": "Linda",
+        "name": ""
+      },
+      {
+        "family": "Moran",
+        "given": "Ryan J.",
+        "name": ""
+      },
+      {
+        "family": "Garfein",
+        "given": "Richard S.",
+        "name": ""
+      },
+      {
+        "family": "Hacker",
+        "given": "Sarah",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "40952835"
+  },
+  "10.1080/15389588.2023.2229469": {
+    "doi": "10.1080/15389588.2023.2229469",
+    "title": "Blood alcohol concentration as a measure of risk among pedestrian fatalities in the U.S., 2016–2020",
+    "journal": "Traffic Injury Prevention",
+    "year": 2023,
+    "volume": "24",
+    "issue": "7",
+    "page": "513-520",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Thomas",
+        "given": "McKinley",
+        "name": ""
+      },
+      {
+        "family": "Tillman",
+        "given": "Paula",
+        "name": ""
+      },
+      {
+        "family": "Riemann",
+        "given": "Bryan L.",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "37459210"
+  },
+  "10.1080/15389588.2022.2059474": {
+    "doi": "10.1080/15389588.2022.2059474",
+    "title": "Investigating risk factors associated with pedestrian crash occurrence and injury severity in Texas",
+    "journal": "Traffic Injury Prevention",
+    "year": 2022,
+    "volume": "23",
+    "issue": "5",
+    "page": "283-289",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Rahman",
+        "given": "Mashrur",
+        "name": ""
+      },
+      {
+        "family": "Kockelman",
+        "given": "Kara M.",
+        "name": ""
+      },
+      {
+        "family": "Perrine",
+        "given": "Kenneth A.",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "35584352"
+  },
+  "10.1080/15389588.2025.2451575": {
+    "doi": "10.1080/15389588.2025.2451575",
+    "title": "NASS-CDS national estimates of fatalities do not match FARS census",
+    "journal": "Traffic Injury Prevention",
+    "year": 2025,
+    "volume": "26",
+    "issue": "7",
+    "page": "794-797",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Viano",
+        "given": "David C.",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "40036299"
+  },
+  "10.1080/15389588.2026.2727003": {
+    "doi": "10.1080/15389588.2026.2727003",
+    "title": "Traffic fatalities in 50 U.S. States and District of Columbia from 1970-2024",
+    "journal": "Traffic Injury Prevention",
+    "year": 2026,
+    "volume": "",
+    "issue": "",
+    "page": "1-17",
+    "article_number": "",
+    "authors": [
+      {
+        "family": "Viano",
+        "given": "David C.",
+        "name": ""
+      }
+    ],
+    "type": "journal-article",
+    "pmid": "42776628"
+  },
+  "10.1016/S0140-6736(07)61602-X": {
+    "doi": "10.1016/s0140-6736(07)61602-x",
+    "title": "The Strengthening the Reporting of Observational Studies in Epidemiology (STROBE) statement: guidelines for reporting observational studies",
+    "journal": "The Lancet",
+    "year": 2007,
+    "volume": "370",
+    "issue": "9596",
+    "page": "1453-1457",
+    "authors": [
+      {
+        "family": "von Elm",
+        "given": "Erik"
+      },
+      {
+        "family": "Altman",
+        "given": "Douglas G"
+      },
+      {
+        "family": "Egger",
+        "given": "Matthias"
+      },
+      {
+        "family": "Pocock",
+        "given": "Stuart J"
+      },
+      {
+        "family": "Gøtzsche",
+        "given": "Peter C"
+      },
+      {
+        "family": "Vandenbroucke",
+        "given": "Jan P"
+      }
+    ],
+    "pmid": "17941714"
+  }
+}

@@ -1,0 +1,1969 @@
+{
+  "generated_at": "2026-12-27",
+  "n_checks": 474,
+  "n_failed": 0,
+  "failed": [],
+  "image_info": [
+    {
+      "stem": "Figure1",
+      "size": [
+        3791,
+        1485
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "png_sha256": "bbade458a3c6cf131dcee6d7a6e44abdbadaf238da88e8eef169abf9a058bb9e",
+      "tif_sha256": "7e599bb7d948e27d2eb4ab975bec5673ed450ef9d2c78e0938f97767b4e3dd12",
+      "png_bytes": 317776,
+      "tif_bytes": 492734,
+      "bbox": [
+        18,
+        18,
+        3773,
+        1455
+      ]
+    },
+    {
+      "stem": "Figure2",
+      "size": [
+        3819,
+        1732
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "png_sha256": "9ed871f3cb30adbcabf8843675d35605e0fc81a3f2d4e2728ff202253985910b",
+      "tif_sha256": "ed52eb077973c6b3f23443227a31470acc15e3e391aa1ba39ae9d5d4bf6dab2d",
+      "png_bytes": 301160,
+      "tif_bytes": 477866,
+      "bbox": [
+        18,
+        18,
+        3803,
+        1694
+      ]
+    },
+    {
+      "stem": "Figure3",
+      "size": [
+        3771,
+        2792
+      ],
+      "dpi": [
+        600.0,
+        600.0
+      ],
+      "png_sha256": "d379af085cdbdbce94b63b938470d57fe83bee991615a427be92a8cf4c37389f",
+      "tif_sha256": "33479e8c77f49e10eca389e0ff46f17de6119f840108fc606132ea962aa71913",
+      "png_bytes": 202031,
+      "tif_bytes": 536644,
+      "bbox": [
+        22,
+        18,
+        3751,
+        2773
+      ]
+    }
+  ],
+  "checks": [
+    {
+      "ok": true,
+      "msg": "Figure1: PNG and TIFF exist"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.png mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: PNG/TIFF same size (3791, 1485)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.png 600 dpi (got (599.9988, 599.9988))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif 600 dpi (got (600.0, 600.0))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1.tif LZW compression (got tiff_lzw)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: sufficient pixels (3791, 1485)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1: non-white bbox 18,18-3773,1455 inside 3791x1485 with margin"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: PNG and TIFF exist"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.png mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: PNG/TIFF same size (3819, 1732)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.png 600 dpi (got (599.9988, 599.9988))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif 600 dpi (got (600.0, 600.0))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2.tif LZW compression (got tiff_lzw)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: sufficient pixels (3819, 1732)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2: non-white bbox 18,18-3803,1694 inside 3819x1732 with margin"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3: PNG and TIFF exist"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3.png mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3.tif mode RGB (got RGB)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3: PNG/TIFF same size (3771, 2792)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3.png 600 dpi (got (599.9988, 599.9988))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3.tif 600 dpi (got (600.0, 600.0))"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3.tif LZW compression (got tiff_lzw)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3: sufficient pixels (3771, 2792)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3: non-white bbox 22,18-3751,2773 inside 3771x2792 with margin"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1_source.csv rows 25 (got 25)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 year 2000"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 0 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 year 2001"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 1 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 year 2002"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 2 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 year 2003"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 3 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 year 2004"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 4 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 year 2005"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 5 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 year 2006"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 6 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 year 2007"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 7 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 year 2008"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 8 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 year 2009"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 9 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 year 2010"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 10 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 year 2011"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 11 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 year 2012"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 12 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 year 2013"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 13 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 year 2014"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 14 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 year 2015"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 15 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 year 2016"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 16 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 year 2017"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 17 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 year 2018"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 18 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 year 2019"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 19 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 year 2020"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 20 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 year 2021"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 21 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 year 2022"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 22 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 year 2023"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 23 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 year 2024"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wz_fatalities"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 wz_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 row 24 type4_share_crashes_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wz_crashes 18884"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 total wz_fatalities 21092"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 blocks 5/25 (got 5/25)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 type1_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 type2_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 type3_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 type4_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2000_2004 shares sum to 100"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 type1_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 type2_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 type3_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 type4_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2005_2009 shares sum to 100"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 type1_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 type2_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 type3_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 type4_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2010_2014 shares sum to 100"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 type1_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 type2_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 type3_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 type4_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2015_2019 shares sum to 100"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 wz_crashes"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 type1_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 type2_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 type3_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 type4_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2A 2020_2024 shares sum to 100"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 0 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 0 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 0 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 0 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 1 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 1 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 1 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 1 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 2 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 2 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 2 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 2 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 3 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 3 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 3 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 3 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 4 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 4 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 4 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 4 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 5 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 5 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 5 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 5 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 6 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 6 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 6 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 6 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 7 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 7 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 7 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 7 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 8 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 8 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 8 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 8 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 9 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 9 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 9 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 9 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 10 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 10 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 10 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 10 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 11 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 11 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 11 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 11 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 12 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 12 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 12 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 12 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 13 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 13 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 13 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 13 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 14 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 14 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 14 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 14 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 15 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 15 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 15 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 15 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 16 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 16 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 16 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 16 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 17 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 17 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 17 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 17 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 18 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 18 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 18 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 18 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 19 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 19 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 19 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 19 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 20 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 20 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 20 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 20 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 21 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 21 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 21 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 21 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 22 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 22 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 22 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 22 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 23 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 23 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 23 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 23 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 24 year"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 24 type1_share_all_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 24 type1_share_known_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B row 24 type4_share_pct"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B 2000 known-type 88.98"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B 2024 known-type 86.91"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2B type4 4.70 -> 32.90"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3 blocks 15/38 (got 15/38)"
+    },
+    {
+      "ok": true,
+      "msg": "expected 38 states with >=20 crashes (got 38)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B VA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B VA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B VA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OH counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OH share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OH wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MD counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MD share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MD wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B FL counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B FL share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B FL wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AR counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AR share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AR wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B SC counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B SC share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B SC wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WI counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WI share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WI wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NV counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NV share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NV wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NE counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NE share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NE wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OK counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OK share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OK wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WV counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WV share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WV wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B ID counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B ID share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B ID wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MO counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MO share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MO wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B UT counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B UT share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B UT wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MI counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MI share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MI wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CT counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CT share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CT wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NY counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NY share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NY wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B LA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B LA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B LA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MN share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B MN wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AZ counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AZ share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AZ wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TX counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TX share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TX wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B GA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B GA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B GA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TN share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B TN wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NJ counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NJ share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NJ wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IL counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IL share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IL wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AL counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AL share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B AL wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NM counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NM share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NM wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B WA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NC counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NC share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B NC wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B PA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B PA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B PA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KY counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KY share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KY wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OR counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OR share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B OR wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CO counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CO share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B CO wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IA counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IA share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IA wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IN counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IN share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B IN wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KS counts"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KS share"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B KS wz>=20"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B median 22.73"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3B state count bands 12/9/13"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 rows 5"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 deaths sum 5359"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 driver share 60.78 vs 60.78"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 passenger share 25.73 vs 25.73"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 pedestrian share 11.91 vs 11.91"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 bicyclist share 0.97 vs 0.97"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2000–2004 other share 0.62 vs 0.62"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 rows 5"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 deaths sum 3055"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 driver share 62.06 vs 62.06"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 passenger share 20.13 vs 20.13"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 pedestrian share 15.88 vs 15.88"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 bicyclist share 1.08 vs 1.08"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2010–2014 other share 0.85 vs 0.85"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 rows 5"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 deaths sum 4481"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 driver share 63.24 vs 63.24"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 passenger share 17.09 vs 17.09"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 pedestrian share 17.72 vs 17.72"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 bicyclist share 1.21 vs 1.21"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A 2020–2024 other share 0.74 vs 0.74"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A driver 2000-2004 60.78"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3A pedestrian 2020-2024 17.72"
+    },
+    {
+      "ok": true,
+      "msg": "manuscript has 3 Figure legend lines (got 3)"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 legend verbatim in figure_captions.md"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 legend present in manuscript"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 1 source-data line present"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 legend verbatim in figure_captions.md"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 legend present in manuscript"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 2 source-data line present"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 3 legend verbatim in figure_captions.md"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 3 legend present in manuscript"
+    },
+    {
+      "ok": true,
+      "msg": "Figure 3 source-data line present"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 18,884"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 21,092"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 881,056"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 965,736"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 4.70%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 32.90%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 88.98%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 86.91%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 84.79%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 58.32%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 14.72%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 3,105"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 18.35%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 17.72%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 11.91%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 60.78%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 63.24%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 25.73%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 17.09%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 22.73%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 97.50%"
+    },
+    {
+      "ok": true,
+      "msg": "key value present in manuscript: 38 states"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 png sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 tif sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure1 source csv sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 png sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 tif sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure2 source csv sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3 png sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3 tif sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "Figure3 source csv sha256 in figure_sources.json"
+    },
+    {
+      "ok": true,
+      "msg": "results_stage2.json hash"
+    },
+    {
+      "ok": true,
+      "msg": "national_year_panel.csv hash"
+    },
+    {
+      "ok": true,
+      "msg": "state_year_panel.csv hash"
+    }
+  ]
+}

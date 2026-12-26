@@ -1,0 +1,49 @@
+## Answers to four gate questions
+
+1. **Contribution.** The manuscript contributes a 25-year national FARS census of fatal work-zone crashes and fatalities plus a three-part measurement audit: type-unknown coding instability, known-type denominator sensitivity, and person-level pedestrian counting. The descriptive contribution is supported by the aggregate counts, tables, sensitivity checks, and external comparisons. The interpretive contribution—that the type-unknown rise is a coding discontinuity—is only partially supported, because the manuscript did not examine crash-report forms or coding manuals directly.
+
+2. **Benchmark strength.** It is substantially stronger than a plain table of annual counts by type. The prespecified four windows, dual-denominator construction share, state-year jump detection, person-level correction, sensitivity analyses, and external validation all add real increment over subtracting 2000 from 2024. The comparison with all fatal crashes is appropriate but incomplete: the “faster than all fatal crashes” claim rests on 2010–2024, a start year chosen at the series minimum, and no formal interaction test is reported. The dual-denominator analysis is the strongest part because it directly shows the construction share decline mostly disappears after excluding type-unknown crashes.
+
+3. **Conclusion discipline.** Several conclusions exceed the evidence. The title and abstract use “coding discontinuity” as a result, but the Discussion correctly states that coding-change and activity-mix explanations “cannot be separated.” The 2010–2024 “faster than all fatal crashes” statement is descriptive but lacks a formal test. PEDS being described as “overstating” pedestrian fatalities is imprecise; PEDS is not a fatality count. The “declining through 2019 and rising from 2010 to 2024” statement is misleading because 2010–2019 is common to both windows and actually rose from 2010 to 2019.
+
+4. **Journal fit.** Traffic Injury Prevention would likely send it for review. The topic fits crash and injury epidemiology, pedestrian safety, and road infrastructure. Formatting appears compliant: main text 5,491 words, abstract 392, 6 keywords, 5 main tables/figures plus appendix tables, and 22 references. Reviewers would demand fixing the fixed-effects specification, softening causal language, adding a formal trend comparison, and clarifying the rural-urban denominator.
+
+## Problems (P0 / P1 / P2)
+
+**P0**
+
+- **The two-way fixed-effects specification is not estimable as written.** The manuscript states that the type-unknown share was regressed on year with “state and year fixed effects” and reports a year coefficient of +1.540 percentage points per year (95% CI 0.878 to 2.202). A linear year term is perfectly collinear with year fixed effects when year dummies are included, so the coefficient cannot be identified. Either the model was actually state fixed effects plus linear year, which must be stated and corrected, or the result is invalid. This is central to the coding-discontinuity argument and must be fixed before submission.
+
+**P1**
+
+- **The window logic and “faster than all fatal crashes” comparison need tightening.** The main text says work-zone crashes “declined from 2000 to 2019 and rose from 2010 to 2024.” Those windows overlap from 2010 to 2019, and the annual series actually increases from 521 in 2010 to 765 in 2019. The claim of faster increase is based on +3.753% (95% CI 2.889–4.624) versus +2.000% (95% CI 1.418–2.586), which barely avoids overlap, but no interaction or difference-in-slopes test is reported. This should be added or the language reduced to a descriptive comparison.
+
+- **Coding-discontinuity language exceeds the evidence.** The title and abstract state “work-zone type coding discontinuity” and the Discussion says the results “extend” Ullman and Scriba’s form-design evidence and “locate its footprint.” But the manuscript explicitly did not obtain state crash report forms, FARS coding manuals, or state-level reporting guidance. State-year jumps of ≥20 percentage points are real discontinuities in the type-unknown share, but they are not demonstrated coding changes. Wording should consistently say “consistent with coding changes” rather than “coding discontinuity” as an established mechanism.
+
+- **PEDS “overstatement” language is misleading.** The manuscript says PEDS “overstates pedestrian fatalities by roughly 29%” and the conclusion says the PEDS field “overstated that number by 914.” PEDS counts forms submitted for non-motorists, not fatalities, so it is a definitional difference, not an overstatement of the same quantity. The methods section partly acknowledges this, but the abstract and Discussion use causal-sounding counting-error language.
+
+- **Rural-urban table totals are not internally consistent.** Table A8 reports 7,578 work-zone crashes for 2015–2024, but urban 4,681 plus rural 2,887 equals 7,568, leaving 10 cases unexplained. The main text gives shares and 95% CIs without disclosing a missing or unknown category. This must be corrected, because the percentages do not sum to 100% and the denominator for the CIs is unclear.
+
+**P2**
+
+- **External validation “all matched” is too strong.** Several external comparisons are rounded: 46.45% vs 46%, 19.81% vs 20%, 45.22% vs 45%, 45.05% vs 45%, and −11.55% vs −12%. These are consistent with rounded sources, but the manuscript should say “matched after rounding” rather than all exact.
+
+- **Code 8 handling needs a codebook citation.** The 53 records with code 8 in 2010–2011 are treated as missing and excluded. This is probably minor nationally, but because state-year type-unknown shares are central, a short codebook justification would prevent reviewers from asking whether code 8 belongs in the unknown or missing denominator.
+
+- **“Incidence rate ratio” terminology is not ideal.** The quasi-Poisson models do not include an exposure offset, so “IRR” is a count ratio across years, not an incidence rate ratio. This does not affect results but should be reworded.
+
+- **Consistency check.** Most abstract-text-table numbers match: 18,884 crashes, 21,092 fatalities, 1,026 to 850 (−17.15%), 914 to 763 (−16.52%), 4,019 − 3,105 = 914, and 222 + 209 + 125 + 71 + 63 = 690, which is 62.16% of 1,110. The chi-square and Cramér V agree with the df structure. The main internal exception is the rural-urban table sum noted above.
+
+## Verdict
+
+**Major revision before submission.**
+
+The underlying descriptive work is useful, and the manuscript is far stronger than a raw table. But the P0 fixed-effects specification error, the overlap problem in the trend narrative, coding-causality language, and the rural-urban denominator inconsistency require material fixes.
+
+## Top 3 fixes
+
+1. **Correct and clarify the fixed-effects model.** If the intended model is state fixed effects plus a linear year term, say so and drop the claim of two-way fixed effects. If year fixed effects were truly included, the linear year coefficient cannot be estimated and must be removed or replaced. Re-report the coefficient and interpretation accordingly.
+
+2. **Rewrite the coding and trend language.** Replace “coding discontinuity” in the title and abstract with something like “state-year discontinuities in the type-unknown share.” Add a formal test for the work-zone-vs-all-fatal-crash slope difference, and revise the “decline from 2000–2019 and rise from 2010–2024” sentence to acknowledge that 2010–2019 rose. Change PEDS “overstates” language to “definitional difference.”
+
+3. **Fix the rural-urban table and audit all table totals.** Disclose all rural-urban categories, ensure sums equal 7,578, and state the denominators used for the shares and CIs. Also qualify external validation matches as rounded where appropriate.

@@ -1,0 +1,32 @@
+## Answers to four gate questions
+
+1. **Contribution:** The core contribution is supported: a 25-year national census of fatal work-zone crashes showing a V-shaped burden trend, a sharp rise in type-unknown coding that masks a stable construction share when using a known-type denominator, and a systematic overcount of pedestrians by the accident-level PEDS field. All primary numbers are internally consistent and externally validated.
+
+2. **Strength beyond benchmark:** The analysis is substantially stronger than a simple annual table. The dual-denominator construction-share analysis (all-work-zone vs. known-type) and the trend comparison against all fatal crashes (2010–2024 work-zone +3.753% vs. all fatal +2.000%) deliver real incremental insight. The state-year panel, fixed-effects model, and coding-discontinuity audit add a measurement-quality lens that raw counts cannot provide.
+
+3. **Conclusion discipline:** The conclusions are generally cautious, but two statements exceed the evidence. First, the Discussion claims the 2010–2024 increase “appears in both the low-unknown and the remaining states,” yet no 2010–2024 trend is reported for the low-unknown subgroup; the text only gives their 2000–2004 vs. 2020–2024 comparison, which shows a decrease (−21.91% crashes). Second, the Conclusions describe the trajectory as “declining through 2019 and rising from 2010 to 2024,” which is contradictory because 2010–2019 is included in both windows and counts actually rose from 2010 to 2019. Competing explanations for the type-unknown rise are handled adequately: two interpretations are offered, and the authors correctly note they cannot separate them without state crash-report forms.
+
+4. **Journal fit and reviewer demands:** The scope fits *Traffic Injury Prevention* well (road infrastructure, crash and injury epidemiology, pedestrian safety). Format compliance is strong: 5,491 words, 392-word abstract, 6 keywords, 22 references (≤50), 5 main-text tables/figures (≤12), with larger tables in the Appendix. Reviewers would demand: (a) correction of the contradictory trend phrasing in the Conclusions, (b) either a 2010–2024 trend for low-unknown states or removal of the claim that the post-2010 increase holds there, and (c) insertion of the public repository URL before submission.
+
+## Problems (P0 / P1 / P2)
+
+**P0**
+- Data Availability statement contains a placeholder repository URL (“[PUBLIC_REPOSITORY_URL_TO_BE_INSERTED_AFTER_REPOSITORY_CREATION]”); this must be replaced with a live URL and the statement re-verified before submission.
+
+**P1**
+- **Unsupported subgroup claim:** The Discussion states, “The 2010–2024 increase … appears in both the low-unknown and the remaining states.” The Results only present a 2000–2004 vs. 2020–2024 comparison for the 13 low-unknown states (−21.91% crashes, −24.52% construction), not a 2010–2024 trend. Either compute and report the 2010–2024 trend for that subgroup or remove the claim.
+- **Contradictory trend phrasing:** The Conclusions state the series was “declining through 2019 and rising from 2010 to 2024.” Because 2010–2019 is nested in both windows and counts rose from 2010 to 2019, this phrasing is incoherent. Rephrase to indicate that the decline refers to the 2000–2019 window and the rise to the 2010–2024 window.
+
+**P2**
+- **Overreach on underreporting:** The Discussion links the type-unknown rise to Ullman & Scriba’s (2004) “underreporting” finding. The manuscript actually demonstrates coding reclassification, not omission of crashes from the census. A clarifying sentence would sharpen the argument.
+- **Traceability of 2024 roadway shares:** The text cites 2024-specific functional-class shares (e.g., 45.22% on Interstates/freeways) that are not shown in any appendix table; adding a 2024-only row to Table A8 or noting the calculation source would aid verification.
+
+## Verdict
+
+Minor revision (before submission). The manuscript is analytically sound, numerically traceable, and externally validated. The remaining issues are localized interpretive misstatements and the mechanical insertion of the repository URL.
+
+## Top 3 fixes
+
+1. **Rephrase the Conclusions** to eliminate the contradictory “declining through 2019 and rising from 2010 to 2024” language; specify that the decline is estimated over the 2000–2019 window and the rise over the 2010–2024 window.
+2. **In the Discussion,** either add the 2010–2024 trend for the 13 low-unknown states or delete the unsupported claim that the post-2010 increase appears in that subgroup.
+3. **Populate the Data Availability statement** with the live public repository URL, rerun the final gate checks, and confirm the link resolves.

@@ -1,0 +1,42 @@
+{
+ "retrieved": "2026-12-27",
+ "NSC_InjuryFacts_2024": {
+  "url": "https://injuryfacts.nsc.org/motor-vehicle/motor-vehicle-safety-issues/work-zones/",
+  "deaths_total": 850,
+  "type_deaths_2024": {
+   "construction": 500,
+   "maintenance": 61,
+   "utility": 17,
+   "unknown": 272
+  },
+  "person_deaths_2024": {
+   "drivers": 523,
+   "passengers": 150,
+   "pedestrians": 156,
+   "bicyclists": 13,
+   "other": 8
+  },
+  "peak": {
+   "year": 2002,
+   "deaths": 1186
+  },
+  "low": {
+   "year": 2010,
+   "deaths": 586
+  },
+  "pct_change_since_2010": 45,
+  "pct_change_since_2021": -12
+ },
+ "ITS_JPO_2024": {
+  "url": "https://www.itskrs.its.dot.gov/decision-support/workzone-datastory",
+  "crashes_2024": 763,
+  "deaths_2024": 850,
+  "growth_2010_2024_wz_crashes_pct": 46,
+  "growth_2010_2024_all_crashes_pct": 20,
+  "interstate_freeway_expressway_share_2024_pct": 45
+ },
+ "FHWA_factsheet_2026": {
+  "url": "https://ops-dr.fhwa.dot.gov/publications/HOP-26-060_FHWA_NWZAW_Factsheet.pdf",
+  "deaths_2024": 850
+ }
+}

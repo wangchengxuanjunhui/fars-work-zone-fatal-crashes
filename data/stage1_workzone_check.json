@@ -1,0 +1,1283 @@
+{
+ "meta": {
+  "source": "NHTSA FARS National CSV 2000-2024 (round-017 cache)",
+  "work_zone_codebook": "FARS Analytical User Guide 2006 C_M_ZONE p.A-3 and 2009 WRK_ZONE p.A-72: 0 None, 1 Construction, 2 Maintenance, 3 Utility, 4 Work Zone Type Unknown; field name C_M_ZONE 1982-2008, WRK_ZONE 2009-later",
+  "person_type_codebook": "PER_TYP 1 Driver, 2 Passenger, 3 Unknown occupant, 4-4 other, 5 Pedestrian, 6 Bicyclist, 7 Other cyclist, 8 Other nonmotorist, 9 Unknown, 11-12 other non-motor vehicle",
+  "peds_field_definition": "accident.PEDS = Number of Forms Submitted for Persons Not in Motor Vehicles (not pedestrian fatalities), FARS Analytical User Guide 2010 p.67",
+  "corrected_errors": [
+   "round-017 treated C_M_ZONE/WRK_ZONE code 4 as intermittent work zone; both 2006 and 2009 FARS manuals define code 4 as Work Zone, Type Unknown.",
+   "round-017 used accident.PEDS as pedestrian deaths (4,019, 19.05%); PEDS is non-motorist forms submitted. Person-level PER_TYP=5 and INJ_SEV=4 gives 3,105 pedestrian deaths (14.72%)."
+  ],
+  "years": [
+   2000,
+   2001,
+   2002,
+   2003,
+   2004,
+   2005,
+   2006,
+   2007,
+   2008,
+   2009,
+   2010,
+   2011,
+   2012,
+   2013,
+   2014,
+   2015,
+   2016,
+   2017,
+   2018,
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ]
+ },
+ "years": {
+  "2000": {
+   "field": "C_M_ZONE",
+   "crashes": 37526,
+   "fatalities": 41945,
+   "wz_crashes": 914,
+   "wz_fatalities": 1026,
+   "wz_peds_field_sum": 233,
+   "wz_single_vehicle": 460,
+   "wz_type_crashes": {
+    "1": 775,
+    "3": 12,
+    "4": 43,
+    "2": 84
+   },
+   "wz_type_fatalities": {
+    "1": 873,
+    "3": 12,
+    "4": 49,
+    "2": 92
+   },
+   "wz_cases": 914,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2761,
+   "wz_fatal_persons_personlevel": 1026,
+   "wz_fatal_by_pertyp": {
+    "1": 613,
+    "2": 243,
+    "5": 150,
+    "6": 10,
+    "8": 7,
+    "3": 2,
+    "9": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1574,
+    "2": 951,
+    "5": 176,
+    "8": 22,
+    "3": 24,
+    "6": 10,
+    "4": 1,
+    "9": 3
+   },
+   "wz_pedestrian_deaths": 150,
+   "wz_bicyclist_deaths": 10,
+   "wz_nonmotorist_deaths": 167
+  },
+  "2001": {
+   "field": "C_M_ZONE",
+   "crashes": 37862,
+   "fatalities": 42196,
+   "wz_crashes": 877,
+   "wz_fatalities": 989,
+   "wz_peds_field_sum": 185,
+   "wz_single_vehicle": 443,
+   "wz_type_crashes": {
+    "1": 714,
+    "4": 69,
+    "2": 86,
+    "3": 8
+   },
+   "wz_type_fatalities": {
+    "1": 808,
+    "4": 77,
+    "2": 96,
+    "3": 8
+   },
+   "wz_cases": 877,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2705,
+   "wz_fatal_persons_personlevel": 989,
+   "wz_fatal_by_pertyp": {
+    "5": 128,
+    "1": 585,
+    "2": 257,
+    "8": 4,
+    "6": 10,
+    "9": 4,
+    "3": 1
+   },
+   "wz_persons_by_pertyp": {
+    "5": 151,
+    "1": 1503,
+    "2": 1009,
+    "8": 12,
+    "6": 10,
+    "9": 8,
+    "3": 12
+   },
+   "wz_pedestrian_deaths": 128,
+   "wz_bicyclist_deaths": 10,
+   "wz_nonmotorist_deaths": 142
+  },
+  "2002": {
+   "field": "C_M_ZONE",
+   "crashes": 38491,
+   "fatalities": 43005,
+   "wz_crashes": 1035,
+   "wz_fatalities": 1186,
+   "wz_peds_field_sum": 215,
+   "wz_single_vehicle": 556,
+   "wz_type_crashes": {
+    "1": 890,
+    "4": 57,
+    "2": 77,
+    "3": 11
+   },
+   "wz_type_fatalities": {
+    "1": 1028,
+    "4": 62,
+    "2": 84,
+    "3": 12
+   },
+   "wz_cases": 1035,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 3012,
+   "wz_fatal_persons_personlevel": 1186,
+   "wz_fatal_by_pertyp": {
+    "1": 694,
+    "2": 335,
+    "5": 135,
+    "6": 14,
+    "7": 1,
+    "8": 2,
+    "3": 3,
+    "9": 2
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1696,
+    "2": 1099,
+    "5": 167,
+    "8": 10,
+    "6": 14,
+    "4": 4,
+    "3": 19,
+    "7": 1,
+    "9": 2
+   },
+   "wz_pedestrian_deaths": 135,
+   "wz_bicyclist_deaths": 14,
+   "wz_nonmotorist_deaths": 152
+  },
+  "2003": {
+   "field": "C_M_ZONE",
+   "crashes": 38477,
+   "fatalities": 42884,
+   "wz_crashes": 982,
+   "wz_fatalities": 1095,
+   "wz_peds_field_sum": 172,
+   "wz_single_vehicle": 514,
+   "wz_type_crashes": {
+    "1": 824,
+    "2": 74,
+    "4": 63,
+    "3": 21
+   },
+   "wz_type_fatalities": {
+    "1": 931,
+    "2": 77,
+    "4": 66,
+    "3": 21
+   },
+   "wz_cases": 982,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2847,
+   "wz_fatal_persons_personlevel": 1095,
+   "wz_fatal_by_pertyp": {
+    "1": 703,
+    "2": 259,
+    "5": 123,
+    "6": 8,
+    "3": 2
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1646,
+    "2": 1029,
+    "5": 147,
+    "8": 8,
+    "6": 8,
+    "4": 2,
+    "3": 7
+   },
+   "wz_pedestrian_deaths": 123,
+   "wz_bicyclist_deaths": 8,
+   "wz_nonmotorist_deaths": 131
+  },
+  "2004": {
+   "field": "C_M_ZONE",
+   "crashes": 38444,
+   "fatalities": 42836,
+   "wz_crashes": 931,
+   "wz_fatalities": 1063,
+   "wz_peds_field_sum": 151,
+   "wz_single_vehicle": 446,
+   "wz_type_crashes": {
+    "1": 725,
+    "2": 92,
+    "4": 99,
+    "3": 15
+   },
+   "wz_type_fatalities": {
+    "1": 836,
+    "2": 99,
+    "4": 112,
+    "3": 16
+   },
+   "wz_cases": 931,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2898,
+   "wz_fatal_persons_personlevel": 1063,
+   "wz_fatal_by_pertyp": {
+    "1": 662,
+    "2": 285,
+    "5": 102,
+    "6": 10,
+    "9": 2,
+    "3": 1,
+    "8": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1646,
+    "2": 1095,
+    "5": 115,
+    "4": 2,
+    "3": 17,
+    "8": 7,
+    "6": 10,
+    "9": 6
+   },
+   "wz_pedestrian_deaths": 102,
+   "wz_bicyclist_deaths": 10,
+   "wz_nonmotorist_deaths": 113
+  },
+  "2005": {
+   "field": "C_M_ZONE",
+   "crashes": 39252,
+   "fatalities": 43510,
+   "wz_crashes": 937,
+   "wz_fatalities": 1058,
+   "wz_peds_field_sum": 179,
+   "wz_single_vehicle": 462,
+   "wz_type_crashes": {
+    "2": 91,
+    "1": 750,
+    "3": 12,
+    "4": 84
+   },
+   "wz_type_fatalities": {
+    "2": 97,
+    "1": 859,
+    "3": 13,
+    "4": 89
+   },
+   "wz_cases": 937,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2689,
+   "wz_fatal_persons_personlevel": 1058,
+   "wz_fatal_by_pertyp": {
+    "5": 137,
+    "2": 251,
+    "1": 650,
+    "3": 9,
+    "6": 11
+   },
+   "wz_persons_by_pertyp": {
+    "5": 167,
+    "1": 1559,
+    "2": 915,
+    "3": 36,
+    "6": 11,
+    "4": 1
+   },
+   "wz_pedestrian_deaths": 137,
+   "wz_bicyclist_deaths": 11,
+   "wz_nonmotorist_deaths": 148
+  },
+  "2006": {
+   "field": "C_M_ZONE",
+   "crashes": 38648,
+   "fatalities": 42708,
+   "wz_crashes": 895,
+   "wz_fatalities": 1004,
+   "wz_peds_field_sum": 156,
+   "wz_single_vehicle": 443,
+   "wz_type_crashes": {
+    "1": 678,
+    "3": 16,
+    "2": 92,
+    "4": 109
+   },
+   "wz_type_fatalities": {
+    "1": 764,
+    "3": 16,
+    "2": 106,
+    "4": 118
+   },
+   "wz_cases": 895,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2663,
+   "wz_fatal_persons_personlevel": 1004,
+   "wz_fatal_by_pertyp": {
+    "1": 628,
+    "2": 232,
+    "5": 119,
+    "6": 12,
+    "3": 5,
+    "9": 7,
+    "8": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1544,
+    "2": 931,
+    "5": 139,
+    "3": 22,
+    "6": 12,
+    "8": 5,
+    "9": 10
+   },
+   "wz_pedestrian_deaths": 119,
+   "wz_bicyclist_deaths": 12,
+   "wz_nonmotorist_deaths": 132
+  },
+  "2007": {
+   "field": "C_M_ZONE",
+   "crashes": 37435,
+   "fatalities": 41259,
+   "wz_crashes": 732,
+   "wz_fatalities": 831,
+   "wz_peds_field_sum": 147,
+   "wz_single_vehicle": 365,
+   "wz_type_crashes": {
+    "1": 555,
+    "4": 84,
+    "2": 84,
+    "3": 9
+   },
+   "wz_type_fatalities": {
+    "1": 639,
+    "4": 92,
+    "2": 89,
+    "3": 11
+   },
+   "wz_cases": 732,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2240,
+   "wz_fatal_persons_personlevel": 831,
+   "wz_fatal_by_pertyp": {
+    "2": 189,
+    "1": 516,
+    "5": 111,
+    "6": 8,
+    "3": 5,
+    "9": 1,
+    "8": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1336,
+    "2": 722,
+    "5": 137,
+    "3": 34,
+    "6": 8,
+    "9": 1,
+    "8": 2
+   },
+   "wz_pedestrian_deaths": 111,
+   "wz_bicyclist_deaths": 8,
+   "wz_nonmotorist_deaths": 120
+  },
+  "2008": {
+   "field": "C_M_ZONE",
+   "crashes": 34172,
+   "fatalities": 37423,
+   "wz_crashes": 662,
+   "wz_fatalities": 716,
+   "wz_peds_field_sum": 145,
+   "wz_single_vehicle": 342,
+   "wz_type_crashes": {
+    "1": 505,
+    "2": 60,
+    "4": 84,
+    "3": 13
+   },
+   "wz_type_fatalities": {
+    "1": 547,
+    "2": 68,
+    "4": 88,
+    "3": 13
+   },
+   "wz_cases": 662,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1857,
+   "wz_fatal_persons_personlevel": 716,
+   "wz_fatal_by_pertyp": {
+    "1": 445,
+    "5": 122,
+    "2": 135,
+    "6": 5,
+    "3": 9
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1118,
+    "5": 140,
+    "2": 567,
+    "6": 5,
+    "3": 27
+   },
+   "wz_pedestrian_deaths": 122,
+   "wz_bicyclist_deaths": 5,
+   "wz_nonmotorist_deaths": 127
+  },
+  "2009": {
+   "field": "WRK_ZONE",
+   "crashes": 30862,
+   "fatalities": 33883,
+   "wz_crashes": 589,
+   "wz_fatalities": 680,
+   "wz_peds_field_sum": 122,
+   "wz_single_vehicle": 300,
+   "wz_type_crashes": {
+    "3": 14,
+    "4": 72,
+    "1": 450,
+    "2": 53
+   },
+   "wz_type_fatalities": {
+    "3": 15,
+    "4": 81,
+    "1": 525,
+    "2": 59
+   },
+   "wz_cases": 589,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1708,
+   "wz_fatal_persons_personlevel": 680,
+   "wz_fatal_by_pertyp": {
+    "1": 410,
+    "2": 160,
+    "5": 98,
+    "6": 8,
+    "8": 1,
+    "3": 2,
+    "9": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 990,
+    "2": 571,
+    "5": 113,
+    "6": 8,
+    "8": 1,
+    "3": 23,
+    "9": 2
+   },
+   "wz_pedestrian_deaths": 98,
+   "wz_bicyclist_deaths": 8,
+   "wz_nonmotorist_deaths": 107
+  },
+  "2010": {
+   "field": "WRK_ZONE",
+   "crashes": 30296,
+   "fatalities": 32999,
+   "wz_crashes": 521,
+   "wz_fatalities": 586,
+   "wz_peds_field_sum": 96,
+   "wz_single_vehicle": 264,
+   "wz_type_crashes": {
+    "1": 372,
+    "2": 64,
+    "4": 79,
+    "3": 6
+   },
+   "wz_type_fatalities": {
+    "1": 418,
+    "2": 71,
+    "4": 91,
+    "3": 6
+   },
+   "wz_cases": 521,
+   "missing_wz_code": 19,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1585,
+   "wz_fatal_persons_personlevel": 586,
+   "wz_fatal_by_pertyp": {
+    "1": 369,
+    "5": 75,
+    "2": 130,
+    "6": 7,
+    "8": 1,
+    "3": 4
+   },
+   "wz_persons_by_pertyp": {
+    "1": 902,
+    "5": 88,
+    "2": 565,
+    "6": 7,
+    "3": 22,
+    "8": 1
+   },
+   "wz_pedestrian_deaths": 75,
+   "wz_bicyclist_deaths": 7,
+   "wz_nonmotorist_deaths": 83
+  },
+  "2011": {
+   "field": "WRK_ZONE",
+   "crashes": 29867,
+   "fatalities": 32479,
+   "wz_crashes": 533,
+   "wz_fatalities": 590,
+   "wz_peds_field_sum": 117,
+   "wz_single_vehicle": 283,
+   "wz_type_crashes": {
+    "1": 367,
+    "4": 104,
+    "2": 50,
+    "3": 12
+   },
+   "wz_type_fatalities": {
+    "1": 401,
+    "4": 120,
+    "2": 57,
+    "3": 12
+   },
+   "wz_cases": 533,
+   "missing_wz_code": 34,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1547,
+   "wz_fatal_persons_personlevel": 590,
+   "wz_fatal_by_pertyp": {
+    "2": 134,
+    "1": 347,
+    "5": 100,
+    "6": 7,
+    "3": 2
+   },
+   "wz_persons_by_pertyp": {
+    "1": 897,
+    "2": 508,
+    "3": 25,
+    "5": 110,
+    "6": 7
+   },
+   "wz_pedestrian_deaths": 100,
+   "wz_bicyclist_deaths": 7,
+   "wz_nonmotorist_deaths": 107
+  },
+  "2012": {
+   "field": "WRK_ZONE",
+   "crashes": 31006,
+   "fatalities": 33782,
+   "wz_crashes": 555,
+   "wz_fatalities": 617,
+   "wz_peds_field_sum": 136,
+   "wz_single_vehicle": 270,
+   "wz_type_crashes": {
+    "1": 392,
+    "4": 101,
+    "2": 47,
+    "3": 15
+   },
+   "wz_type_fatalities": {
+    "1": 439,
+    "4": 105,
+    "2": 56,
+    "3": 17
+   },
+   "wz_cases": 555,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1562,
+   "wz_fatal_persons_personlevel": 617,
+   "wz_fatal_by_pertyp": {
+    "5": 98,
+    "2": 108,
+    "1": 395,
+    "6": 6,
+    "9": 2,
+    "3": 5,
+    "8": 2,
+    "4": 1
+   },
+   "wz_persons_by_pertyp": {
+    "5": 125,
+    "1": 974,
+    "2": 418,
+    "6": 6,
+    "9": 5,
+    "3": 29,
+    "8": 2,
+    "4": 3
+   },
+   "wz_pedestrian_deaths": 98,
+   "wz_bicyclist_deaths": 6,
+   "wz_nonmotorist_deaths": 106
+  },
+  "2013": {
+   "field": "WRK_ZONE",
+   "crashes": 30202,
+   "fatalities": 32893,
+   "wz_crashes": 536,
+   "wz_fatalities": 593,
+   "wz_peds_field_sum": 121,
+   "wz_single_vehicle": 277,
+   "wz_type_crashes": {
+    "2": 65,
+    "4": 107,
+    "1": 352,
+    "3": 12
+   },
+   "wz_type_fatalities": {
+    "2": 74,
+    "4": 115,
+    "1": 392,
+    "3": 12
+   },
+   "wz_cases": 536,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1549,
+   "wz_fatal_persons_personlevel": 593,
+   "wz_fatal_by_pertyp": {
+    "1": 358,
+    "5": 103,
+    "2": 123,
+    "6": 6,
+    "9": 1,
+    "3": 2
+   },
+   "wz_persons_by_pertyp": {
+    "1": 908,
+    "5": 115,
+    "2": 491,
+    "3": 28,
+    "6": 6,
+    "9": 1
+   },
+   "wz_pedestrian_deaths": 103,
+   "wz_bicyclist_deaths": 6,
+   "wz_nonmotorist_deaths": 109
+  },
+  "2014": {
+   "field": "WRK_ZONE",
+   "crashes": 30056,
+   "fatalities": 32744,
+   "wz_crashes": 607,
+   "wz_fatalities": 669,
+   "wz_peds_field_sum": 150,
+   "wz_single_vehicle": 292,
+   "wz_type_crashes": {
+    "1": 396,
+    "2": 66,
+    "4": 138,
+    "3": 7
+   },
+   "wz_type_fatalities": {
+    "1": 431,
+    "2": 76,
+    "4": 155,
+    "3": 7
+   },
+   "wz_cases": 607,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1877,
+   "wz_fatal_persons_personlevel": 669,
+   "wz_fatal_by_pertyp": {
+    "1": 427,
+    "5": 109,
+    "2": 120,
+    "9": 1,
+    "6": 7,
+    "8": 1,
+    "3": 4
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1104,
+    "5": 141,
+    "2": 587,
+    "3": 34,
+    "9": 2,
+    "6": 8,
+    "8": 1
+   },
+   "wz_pedestrian_deaths": 109,
+   "wz_bicyclist_deaths": 7,
+   "wz_nonmotorist_deaths": 117
+  },
+  "2015": {
+   "field": "WRK_ZONE",
+   "crashes": 32538,
+   "fatalities": 35484,
+   "wz_crashes": 657,
+   "wz_fatalities": 717,
+   "wz_peds_field_sum": 130,
+   "wz_single_vehicle": 308,
+   "wz_type_crashes": {
+    "1": 455,
+    "2": 65,
+    "4": 129,
+    "3": 8
+   },
+   "wz_type_fatalities": {
+    "1": 503,
+    "2": 67,
+    "4": 139,
+    "3": 8
+   },
+   "wz_cases": 657,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1967,
+   "wz_fatal_persons_personlevel": 717,
+   "wz_fatal_by_pertyp": {
+    "5": 106,
+    "1": 484,
+    "2": 117,
+    "3": 3,
+    "6": 6,
+    "8": 1
+   },
+   "wz_persons_by_pertyp": {
+    "5": 123,
+    "1": 1224,
+    "2": 591,
+    "3": 22,
+    "6": 6,
+    "8": 1
+   },
+   "wz_pedestrian_deaths": 106,
+   "wz_bicyclist_deaths": 6,
+   "wz_nonmotorist_deaths": 113
+  },
+  "2016": {
+   "field": "WRK_ZONE",
+   "crashes": 34748,
+   "fatalities": 37806,
+   "wz_crashes": 687,
+   "wz_fatalities": 781,
+   "wz_peds_field_sum": 144,
+   "wz_single_vehicle": 331,
+   "wz_type_crashes": {
+    "1": 451,
+    "2": 50,
+    "4": 170,
+    "3": 16
+   },
+   "wz_type_fatalities": {
+    "1": 502,
+    "2": 60,
+    "4": 188,
+    "3": 31
+   },
+   "wz_cases": 687,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2023,
+   "wz_fatal_persons_personlevel": 781,
+   "wz_fatal_by_pertyp": {
+    "5": 112,
+    "1": 473,
+    "2": 171,
+    "9": 8,
+    "6": 12,
+    "3": 3,
+    "8": 1,
+    "4": 1
+   },
+   "wz_persons_by_pertyp": {
+    "5": 130,
+    "1": 1213,
+    "2": 612,
+    "3": 36,
+    "9": 18,
+    "6": 12,
+    "8": 1,
+    "4": 1
+   },
+   "wz_pedestrian_deaths": 112,
+   "wz_bicyclist_deaths": 12,
+   "wz_nonmotorist_deaths": 125
+  },
+  "2017": {
+   "field": "WRK_ZONE",
+   "crashes": 34560,
+   "fatalities": 37473,
+   "wz_crashes": 720,
+   "wz_fatalities": 809,
+   "wz_peds_field_sum": 163,
+   "wz_single_vehicle": 334,
+   "wz_type_crashes": {
+    "1": 448,
+    "2": 48,
+    "4": 213,
+    "3": 11
+   },
+   "wz_type_fatalities": {
+    "1": 506,
+    "2": 57,
+    "4": 235,
+    "3": 11
+   },
+   "wz_cases": 720,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2182,
+   "wz_fatal_persons_personlevel": 809,
+   "wz_fatal_by_pertyp": {
+    "2": 164,
+    "5": 130,
+    "1": 503,
+    "6": 7,
+    "3": 4,
+    "7": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1316,
+    "2": 646,
+    "5": 154,
+    "6": 7,
+    "3": 57,
+    "7": 1,
+    "8": 1
+   },
+   "wz_pedestrian_deaths": 130,
+   "wz_bicyclist_deaths": 7,
+   "wz_nonmotorist_deaths": 138
+  },
+  "2018": {
+   "field": "WRK_ZONE",
+   "crashes": 33919,
+   "fatalities": 36835,
+   "wz_crashes": 672,
+   "wz_fatalities": 756,
+   "wz_peds_field_sum": 147,
+   "wz_single_vehicle": 325,
+   "wz_type_crashes": {
+    "1": 433,
+    "2": 47,
+    "4": 191,
+    "3": 1
+   },
+   "wz_type_fatalities": {
+    "1": 485,
+    "2": 54,
+    "4": 216,
+    "3": 1
+   },
+   "wz_cases": 672,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 1927,
+   "wz_fatal_persons_personlevel": 756,
+   "wz_fatal_by_pertyp": {
+    "1": 474,
+    "5": 122,
+    "2": 144,
+    "6": 9,
+    "9": 2,
+    "3": 4,
+    "8": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1187,
+    "5": 137,
+    "2": 566,
+    "6": 9,
+    "3": 24,
+    "9": 3,
+    "8": 1
+   },
+   "wz_pedestrian_deaths": 122,
+   "wz_bicyclist_deaths": 9,
+   "wz_nonmotorist_deaths": 132
+  },
+  "2019": {
+   "field": "WRK_ZONE",
+   "crashes": 33487,
+   "fatalities": 36355,
+   "wz_crashes": 765,
+   "wz_fatalities": 845,
+   "wz_peds_field_sum": 163,
+   "wz_single_vehicle": 360,
+   "wz_type_crashes": {
+    "1": 433,
+    "4": 276,
+    "2": 42,
+    "3": 14
+   },
+   "wz_type_fatalities": {
+    "1": 482,
+    "4": 306,
+    "2": 43,
+    "3": 14
+   },
+   "wz_cases": 765,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2299,
+   "wz_fatal_persons_personlevel": 845,
+   "wz_fatal_by_pertyp": {
+    "1": 546,
+    "5": 131,
+    "2": 144,
+    "3": 9,
+    "6": 10,
+    "9": 2,
+    "8": 3
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1465,
+    "2": 625,
+    "5": 149,
+    "3": 41,
+    "9": 5,
+    "6": 10,
+    "8": 4
+   },
+   "wz_pedestrian_deaths": 131,
+   "wz_bicyclist_deaths": 10,
+   "wz_nonmotorist_deaths": 144
+  },
+  "2020": {
+   "field": "WRK_ZONE",
+   "crashes": 35935,
+   "fatalities": 39007,
+   "wz_crashes": 780,
+   "wz_fatalities": 863,
+   "wz_peds_field_sum": 194,
+   "wz_single_vehicle": 404,
+   "wz_type_crashes": {
+    "2": 47,
+    "1": 437,
+    "4": 288,
+    "3": 8
+   },
+   "wz_type_fatalities": {
+    "2": 57,
+    "1": 484,
+    "4": 314,
+    "3": 8
+   },
+   "wz_cases": 780,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2161,
+   "wz_fatal_persons_personlevel": 863,
+   "wz_fatal_by_pertyp": {
+    "2": 151,
+    "1": 534,
+    "5": 157,
+    "3": 3,
+    "6": 14,
+    "12": 1,
+    "9": 3
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1330,
+    "2": 585,
+    "5": 179,
+    "3": 47,
+    "6": 14,
+    "12": 1,
+    "9": 5
+   },
+   "wz_pedestrian_deaths": 157,
+   "wz_bicyclist_deaths": 14,
+   "wz_nonmotorist_deaths": 171
+  },
+  "2021": {
+   "field": "WRK_ZONE",
+   "crashes": 39785,
+   "fatalities": 43230,
+   "wz_crashes": 878,
+   "wz_fatalities": 961,
+   "wz_peds_field_sum": 187,
+   "wz_single_vehicle": 401,
+   "wz_type_crashes": {
+    "1": 432,
+    "2": 64,
+    "4": 366,
+    "3": 16
+   },
+   "wz_type_fatalities": {
+    "1": 473,
+    "2": 70,
+    "4": 401,
+    "3": 17
+   },
+   "wz_cases": 878,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2477,
+   "wz_fatal_persons_personlevel": 961,
+   "wz_fatal_by_pertyp": {
+    "1": 631,
+    "5": 163,
+    "2": 153,
+    "12": 2,
+    "6": 9,
+    "9": 2,
+    "11": 1
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1589,
+    "5": 174,
+    "2": 641,
+    "3": 56,
+    "12": 2,
+    "6": 9,
+    "9": 4,
+    "13": 1,
+    "11": 1
+   },
+   "wz_pedestrian_deaths": 163,
+   "wz_bicyclist_deaths": 9,
+   "wz_nonmotorist_deaths": 172
+  },
+  "2022": {
+   "field": "WRK_ZONE",
+   "crashes": 39422,
+   "fatalities": 42721,
+   "wz_crashes": 833,
+   "wz_fatalities": 903,
+   "wz_peds_field_sum": 171,
+   "wz_single_vehicle": 390,
+   "wz_type_crashes": {
+    "1": 487,
+    "2": 47,
+    "4": 290,
+    "3": 9
+   },
+   "wz_type_fatalities": {
+    "1": 535,
+    "2": 52,
+    "4": 307,
+    "3": 9
+   },
+   "wz_cases": 833,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2326,
+   "wz_fatal_persons_personlevel": 903,
+   "wz_fatal_by_pertyp": {
+    "1": 590,
+    "5": 140,
+    "2": 160,
+    "6": 9,
+    "3": 4
+   },
+   "wz_persons_by_pertyp": {
+    "1": 1513,
+    "2": 614,
+    "5": 162,
+    "3": 28,
+    "6": 9
+   },
+   "wz_pedestrian_deaths": 140,
+   "wz_bicyclist_deaths": 9,
+   "wz_nonmotorist_deaths": 149
+  },
+  "2023": {
+   "field": "WRK_ZONE",
+   "crashes": 37769,
+   "fatalities": 41025,
+   "wz_crashes": 823,
+   "wz_fatalities": 904,
+   "wz_peds_field_sum": 203,
+   "wz_single_vehicle": 366,
+   "wz_type_crashes": {
+    "1": 517,
+    "3": 10,
+    "2": 50,
+    "4": 246
+   },
+   "wz_type_fatalities": {
+    "1": 571,
+    "3": 10,
+    "2": 53,
+    "4": 270
+   },
+   "wz_cases": 823,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2412,
+   "wz_fatal_persons_personlevel": 904,
+   "wz_fatal_by_pertyp": {
+    "5": 178,
+    "1": 556,
+    "2": 152,
+    "6": 9,
+    "8": 2,
+    "9": 1,
+    "3": 6
+   },
+   "wz_persons_by_pertyp": {
+    "5": 192,
+    "1": 1525,
+    "2": 637,
+    "3": 43,
+    "6": 9,
+    "9": 4,
+    "8": 2
+   },
+   "wz_pedestrian_deaths": 178,
+   "wz_bicyclist_deaths": 9,
+   "wz_nonmotorist_deaths": 189
+  },
+  "2024": {
+   "field": "WRK_ZONE",
+   "crashes": 36297,
+   "fatalities": 39254,
+   "wz_crashes": 763,
+   "wz_fatalities": 850,
+   "wz_peds_field_sum": 192,
+   "wz_single_vehicle": 368,
+   "wz_type_crashes": {
+    "2": 53,
+    "1": 445,
+    "4": 251,
+    "3": 14
+   },
+   "wz_type_fatalities": {
+    "2": 61,
+    "1": 500,
+    "4": 272,
+    "3": 17
+   },
+   "wz_cases": 763,
+   "missing_wz_code": 0,
+   "total_crashes_for_state_field_check": 0,
+   "wz_persons_total": 2192,
+   "wz_fatal_persons_personlevel": 850,
+   "wz_fatal_by_pertyp": {
+    "5": 156,
+    "1": 523,
+    "2": 150,
+    "8": 2,
+    "6": 13,
+    "3": 6
+   },
+   "wz_persons_by_pertyp": {
+    "5": 177,
+    "1": 1376,
+    "2": 587,
+    "8": 2,
+    "3": 36,
+    "6": 13,
+    "9": 1
+   },
+   "wz_pedestrian_deaths": 156,
+   "wz_bicyclist_deaths": 13,
+   "wz_nonmotorist_deaths": 171
+  }
+ },
+ "totals": {
+  "crashes": 881056,
+  "fatalities": 965736,
+  "wz_crashes": 18884,
+  "wz_fatalities": 21092,
+  "wz_peds_field_sum": 4019,
+  "wz_single_vehicle": 9304,
+  "missing_wz_code": 53,
+  "wz_pedestrian_deaths": 3105,
+  "wz_bicyclist_deaths": 227,
+  "wz_nonmotorist_deaths": 3365,
+  "wz_fatal_persons_personlevel": 21092
+ },
+ "type_crashes_total": {
+  "1": 13283,
+  "3": 290,
+  "4": 3713,
+  "2": 1598
+ },
+ "type_fatalities_total": {
+  "1": 14932,
+  "3": 317,
+  "4": 4068,
+  "2": 1775
+ },
+ "fatal_by_pertyp_total": {
+  "1": 13116,
+  "2": 4467,
+  "5": 3105,
+  "6": 227,
+  "8": 31,
+  "3": 98,
+  "9": 40,
+  "7": 2,
+  "4": 2,
+  "12": 3,
+  "11": 1
+ },
+ "external_validation": {
+  "NSC_InjuryFacts_2024": {
+   "url": "https://injuryfacts.nsc.org/motor-vehicle/motor-vehicle-safety-issues/work-zones/",
+   "deaths_total": 850,
+   "type_deaths_2024": {
+    "construction": 500,
+    "unknown": 272,
+    "maintenance": 61,
+    "utility": 17
+   },
+   "person_deaths_2024": {
+    "drivers": 523,
+    "pedestrians": 156,
+    "passengers": 150,
+    "bicyclists": 13,
+    "other_unknown": 8
+   },
+   "peak_year": [
+    2002,
+    1186
+   ],
+   "low_year": [
+    2010,
+    586
+   ],
+   "since_2010_pct": 45,
+   "since_2021_pct": -12
+  },
+  "ITS_JPO_2024": {
+   "url": "https://www.itskrs.its.dot.gov/decision-support/workzone-datastory",
+   "crashes_2024": 763,
+   "fatalities_2024": 850,
+   "growth_2010_2024_workzone_pct": 46,
+   "growth_2010_2024_all_crashes_pct": 20,
+   "interstate_freeway_expressway_share_2024_pct": 45
+  },
+  "FHWA_factsheet_2026": {
+   "url": "https://ops-dr.fhwa.dot.gov/publications/HOP-26-060_FHWA_NWZAW_Factsheet.pdf",
+   "deaths_2024": 850,
+   "pedestrians_workers_2024_approx": 170,
+   "night_share_2024": "more than half"
+  }
+ }
+}

@@ -1,0 +1,29 @@
+## Answers to four gate questions
+
+1. **Contribution**: The study provides a comprehensive 25-year analysis of fatal work-zone crashes in the United States, including a detailed examination of the rise in the "type unknown" code and the person-level composition of fatalities. This is a genuine and non-trivial addition to existing literature, as it fills a gap in the national burden and trends of work-zone crashes over a long time frame.
+
+2. **Strength relative to benchmark**: The study surpasses simple benchmarks by providing a nuanced analysis that includes trend comparisons against all fatal crashes, dual-denominator construction-share analysis, and a detailed breakdown of the person-level composition. This provides a more nuanced understanding of work-zone crashes than raw counts alone.
+
+3. **Conclusions vs. evidence**: The conclusions are proportionate to the evidence presented. While the study does not overstate the findings, it does highlight the significant rise in the "type unknown" code and the importance of considering this in future analyses. The competing explanations for the type-unknown rise are handled adequately, though further investigation into the causes of coding changes is recommended.
+
+4. **Scope and acceptance**: Traffic Injury Prevention would likely send this manuscript for review and accept its scope. The study fits within the journal's focus on traffic safety, crash causation, injury prevention, and treatment. The manuscript meets the journal's requirements for word count, abstract, keywords, tables/figures limits, and references.
+
+## Problems (P0 / P1 / P2)
+
+- **P0**: No P0 remains.
+- **P1**: 
+  - The manuscript could benefit from a more detailed discussion of potential biases in the data, such as the exclusion of records with code 8 in 2010-2011.
+  - The discussion of the rise in the "type unknown" code could be expanded to include potential explanations beyond coding changes.
+- **P2**: 
+  - The manuscript could include a more comprehensive discussion of the implications of the findings for policy and practice.
+  - The sensitivity analyses could be expanded to include additional scenarios, such as excluding other years or states.
+
+## Verdict
+
+**Accept**
+
+## Top 3 fixes
+
+1. Expand the discussion of potential biases in the data, particularly the exclusion of records with code 8 in 2010-2011.
+2. Include a more detailed discussion of potential explanations for the rise in the "type unknown" code beyond coding changes.
+3. Expand the discussion of the implications of the findings for policy and practice, including recommendations for future research and data collection improvements.

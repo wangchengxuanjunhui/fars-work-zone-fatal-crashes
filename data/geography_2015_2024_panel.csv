@@ -1,0 +1,241 @@
+﻿year,dimension,code,label,wz_crashes,all_crashes
+2015,func_sys,1,Interstate,263,3947
+2015,func_sys,2,Principal Arterial - Other Freeways and Expressways,73,1918
+2015,func_sys,3,Principal Arterial - Other,163,9254
+2015,func_sys,4,Minor Arterial,89,6342
+2015,func_sys,5,Major Collector,37,4367
+2015,func_sys,6,Minor Collector,6,1119
+2015,func_sys,7,Local,24,5328
+2015,func_sys,96,Trafficway Not in State Inventory,2,150
+2015,func_sys,98,Not Reported,0,39
+2015,func_sys,99,Unknown,0,74
+2015,light_cond,1,Daylight,329,15452
+2015,light_cond,2,Dark - Not Lighted,183,9157
+2015,light_cond,3,Dark - Lighted,116,6073
+2015,light_cond,4,Dawn,13,662
+2015,light_cond,5,Dusk,10,807
+2015,light_cond,6,Dark - Unknown Lighting,4,213
+2015,light_cond,7,Other,0,12
+2015,light_cond,8,Not Reported,0,24
+2015,light_cond,9,Unknown,2,138
+2015,rur_urb,1,Rural,263,15860
+2015,rur_urb,2,Urban,392,16494
+2015,rur_urb,6,Trafficway Not in State Inventory,2,150
+2015,rur_urb,8,Not Reported,0,10
+2015,rur_urb,9,Unknown,0,24
+2016,func_sys,1,Interstate,260,4495
+2016,func_sys,2,Principal Arterial - Other Freeways and Expressways,59,1532
+2016,func_sys,3,Principal Arterial - Other,204,10581
+2016,func_sys,4,Minor Arterial,92,7057
+2016,func_sys,5,Major Collector,42,5258
+2016,func_sys,6,Minor Collector,9,1273
+2016,func_sys,7,Local,20,4383
+2016,func_sys,96,Trafficway Not in State Inventory,0,105
+2016,func_sys,98,Not Reported,1,47
+2016,func_sys,99,Unknown,0,17
+2016,light_cond,1,Daylight,360,16458
+2016,light_cond,2,Dark - Not Lighted,183,9581
+2016,light_cond,3,Dark - Lighted,108,6910
+2016,light_cond,4,Dawn,14,600
+2016,light_cond,5,Dusk,17,808
+2016,light_cond,6,Dark - Unknown Lighting,1,209
+2016,light_cond,7,Other,0,14
+2016,light_cond,8,Not Reported,1,18
+2016,light_cond,9,Unknown,3,150
+2016,rur_urb,1,Rural,296,16462
+2016,rur_urb,2,Urban,391,18166
+2016,rur_urb,6,Trafficway Not in State Inventory,0,105
+2016,rur_urb,8,Not Reported,0,2
+2016,rur_urb,9,Unknown,0,13
+2017,func_sys,1,Interstate,288,4277
+2017,func_sys,2,Principal Arterial - Other Freeways and Expressways,54,1447
+2017,func_sys,3,Principal Arterial - Other,188,10291
+2017,func_sys,4,Minor Arterial,115,7226
+2017,func_sys,5,Major Collector,52,5004
+2017,func_sys,6,Minor Collector,6,1282
+2017,func_sys,7,Local,17,4918
+2017,func_sys,96,Trafficway Not in State Inventory,0,59
+2017,func_sys,98,Not Reported,0,25
+2017,func_sys,99,Unknown,0,31
+2017,light_cond,1,Daylight,376,16451
+2017,light_cond,2,Dark - Not Lighted,200,9485
+2017,light_cond,3,Dark - Lighted,121,6754
+2017,light_cond,4,Dawn,14,658
+2017,light_cond,5,Dusk,2,802
+2017,light_cond,6,Dark - Unknown Lighting,7,250
+2017,light_cond,7,Other,0,15
+2017,light_cond,8,Not Reported,0,12
+2017,light_cond,9,Unknown,0,133
+2017,rur_urb,1,Rural,304,15745
+2017,rur_urb,2,Urban,416,18730
+2017,rur_urb,6,Trafficway Not in State Inventory,0,59
+2017,rur_urb,8,Not Reported,0,5
+2017,rur_urb,9,Unknown,0,21
+2018,func_sys,1,Interstate,286,4267
+2018,func_sys,2,Principal Arterial - Other Freeways and Expressways,59,1457
+2018,func_sys,3,Principal Arterial - Other,181,10018
+2018,func_sys,4,Minor Arterial,83,7550
+2018,func_sys,5,Major Collector,35,5198
+2018,func_sys,6,Minor Collector,5,1144
+2018,func_sys,7,Local,22,4184
+2018,func_sys,96,Trafficway Not in State Inventory,1,62
+2018,func_sys,98,Not Reported,0,11
+2018,func_sys,99,Unknown,0,28
+2018,light_cond,1,Daylight,331,15886
+2018,light_cond,2,Dark - Not Lighted,198,9312
+2018,light_cond,3,Dark - Lighted,115,6819
+2018,light_cond,4,Dawn,17,670
+2018,light_cond,5,Dusk,7,798
+2018,light_cond,6,Dark - Unknown Lighting,2,244
+2018,light_cond,7,Other,1,17
+2018,light_cond,8,Not Reported,0,39
+2018,light_cond,9,Reported as Unknown,1,134
+2018,rur_urb,1,Rural,245,14433
+2018,rur_urb,2,Urban,426,19388
+2018,rur_urb,6,Trafficway Not in State Inventory,1,62
+2018,rur_urb,8,Not Reported,0,5
+2018,rur_urb,9,Unknown,0,31
+2019,func_sys,1,Interstate,295,4186
+2019,func_sys,2,Principal Arterial - Other Freeways and Expressways,64,1380
+2019,func_sys,3,Principal Arterial - Other,213,10087
+2019,func_sys,4,Minor Arterial,113,7445
+2019,func_sys,5,Major Collector,44,4960
+2019,func_sys,6,Minor Collector,5,1226
+2019,func_sys,7,Local,30,4040
+2019,func_sys,96,Trafficway Not in State Inventory,0,76
+2019,func_sys,98,Not Reported,0,38
+2019,func_sys,99,Unknown,1,49
+2019,light_cond,1,Daylight,383,15815
+2019,light_cond,2,Dark - Not Lighted,194,9047
+2019,light_cond,3,Dark - Lighted,145,6719
+2019,light_cond,4,Dawn,15,673
+2019,light_cond,5,Dusk,16,757
+2019,light_cond,6,Dark - Unknown Lighting,4,256
+2019,light_cond,7,Other,0,14
+2019,light_cond,8,Not Reported,3,46
+2019,light_cond,9,Reported as Unknown,5,160
+2019,rur_urb,1,Rural,300,14626
+2019,rur_urb,2,Urban,465,18753
+2019,rur_urb,6,Trafficway Not in State Inventory,0,76
+2019,rur_urb,8,Not Reported,0,4
+2019,rur_urb,9,Unknown,0,28
+2020,func_sys,1,Interstate,306,4451
+2020,func_sys,2,Principal Arterial - Other Freeways and Expressways,80,1443
+2020,func_sys,3,Principal Arterial - Other,216,10633
+2020,func_sys,4,Minor Arterial,88,7945
+2020,func_sys,5,Major Collector,58,5664
+2020,func_sys,6,Minor Collector,7,1305
+2020,func_sys,7,Local,22,4289
+2020,func_sys,96,Trafficway Not in State Inventory,0,73
+2020,func_sys,98,Not Reported,2,36
+2020,func_sys,99,Unknown,1,96
+2020,light_cond,1,Daylight,365,16368
+2020,light_cond,2,Dark - Not Lighted,224,9875
+2020,light_cond,3,Dark - Lighted,145,7502
+2020,light_cond,4,Dawn,17,653
+2020,light_cond,5,Dusk,16,961
+2020,light_cond,6,Dark - Unknown Lighting,5,331
+2020,light_cond,7,Other,1,18
+2020,light_cond,8,Not Reported,2,70
+2020,light_cond,9,Reported as Unknown,5,157
+2020,rur_urb,1,Rural,287,14734
+2020,rur_urb,2,Urban,493,21047
+2020,rur_urb,6,Trafficway Not in State Inventory,0,73
+2020,rur_urb,8,Not Reported,0,6
+2020,rur_urb,9,Unknown,0,75
+2021,func_sys,1,Interstate,353,5058
+2021,func_sys,2,Principal Arterial - Other Freeways and Expressways,95,1834
+2021,func_sys,3,Principal Arterial - Other,233,11759
+2021,func_sys,4,Minor Arterial,101,8942
+2021,func_sys,5,Major Collector,71,6319
+2021,func_sys,6,Minor Collector,6,1227
+2021,func_sys,7,Local,18,4478
+2021,func_sys,96,Trafficway Not in State Inventory,0,72
+2021,func_sys,98,Not Reported,1,63
+2021,func_sys,99,Unknown,0,33
+2021,light_cond,1,Daylight,423,17986
+2021,light_cond,2,Dark - Not Lighted,241,10838
+2021,light_cond,3,Dark - Lighted,173,8592
+2021,light_cond,4,Dawn,15,696
+2021,light_cond,5,Dusk,17,940
+2021,light_cond,6,Dark - Unknown Lighting,5,422
+2021,light_cond,7,Other,0,26
+2021,light_cond,8,Not Reported,0,116
+2021,light_cond,9,Reported as Unknown,4,169
+2021,rur_urb,1,Rural,295,15548
+2021,rur_urb,2,Urban,583,24099
+2021,rur_urb,6,Trafficway Not in State Inventory,0,72
+2021,rur_urb,8,Not Reported,0,27
+2021,rur_urb,9,Unknown,0,39
+2022,func_sys,1,Interstate,328,5041
+2022,func_sys,2,Principal Arterial - Other Freeways and Expressways,74,1840
+2022,func_sys,3,Principal Arterial - Other,204,11384
+2022,func_sys,4,Minor Arterial,133,9025
+2022,func_sys,5,Major Collector,58,6522
+2022,func_sys,6,Minor Collector,3,1296
+2022,func_sys,7,Local,32,4158
+2022,func_sys,96,Trafficway Not in State Inventory,1,89
+2022,func_sys,98,Not Reported,0,40
+2022,func_sys,99,Unknown,0,27
+2022,light_cond,1,Daylight,385,17740
+2022,light_cond,2,Dark - Not Lighted,242,10678
+2022,light_cond,3,Dark - Lighted,169,8618
+2022,light_cond,4,Dawn,11,727
+2022,light_cond,5,Dusk,13,919
+2022,light_cond,6,Dark - Unknown Lighting,5,434
+2022,light_cond,7,Other,0,18
+2022,light_cond,8,Not Reported,4,58
+2022,light_cond,9,Reported as Unknown,4,230
+2022,rur_urb,1,Rural,305,15633
+2022,rur_urb,2,Urban,527,23667
+2022,rur_urb,6,Trafficway Not in State Inventory,1,89
+2022,rur_urb,8,Not Reported,0,6
+2022,rur_urb,9,Unknown,0,27
+2023,func_sys,1,Interstate,333,4692
+2023,func_sys,2,Other Freeways and Expressways,61,1504
+2023,func_sys,3,Other Principal Arterial,222,11318
+2023,func_sys,4,Minor Arterial,117,8665
+2023,func_sys,5,Major Collector,62,6200
+2023,func_sys,6,Minor Collector,5,1170
+2023,func_sys,7,Local,18,3948
+2023,func_sys,96,Trafficway Not in State Inventory,4,140
+2023,func_sys,98,Not Reported,1,118
+2023,func_sys,99,Unknown,0,14
+2023,light_cond,1,Daylight,395,16863
+2023,light_cond,2,Dark - Not Lighted,243,10255
+2023,light_cond,3,Dark - Lighted,145,8259
+2023,light_cond,4,Dawn,17,727
+2023,light_cond,5,Dusk,17,984
+2023,light_cond,6,Dark - Unknown Lighting,5,442
+2023,light_cond,7,Other,0,17
+2023,light_cond,8,Not Reported,0,86
+2023,light_cond,9,Reported as Unknown,1,136
+2023,rur_urb,1,Rural,302,15064
+2023,rur_urb,2,Urban,517,22516
+2023,rur_urb,6,Trafficway Not in State Inventory,4,140
+2023,rur_urb,8,Not Reported,0,37
+2023,rur_urb,9,Unknown,0,12
+2024,func_sys,1,Interstate,289,4395
+2024,func_sys,2,Other Freeways and Expressways,56,1442
+2024,func_sys,3,Other Principal Arterial,216,10893
+2024,func_sys,4,Minor Arterial,118,8427
+2024,func_sys,5,Major Collector,58,5821
+2024,func_sys,6,Minor Collector,5,1199
+2024,func_sys,7,Local,17,3764
+2024,func_sys,96,Trafficway Not in State Inventory,0,127
+2024,func_sys,98,Not Reported,4,213
+2024,func_sys,99,Unknown,0,16
+2024,light_cond,1,Daylight,351,16386
+2024,light_cond,2,Dark - Not Lighted,213,9623
+2024,light_cond,3,Dark - Lighted,157,7990
+2024,light_cond,4,Dawn,15,649
+2024,light_cond,5,Dusk,14,941
+2024,light_cond,6,Dark - Unknown Lighting,7,453
+2024,light_cond,7,Other,0,15
+2024,light_cond,8,Not Reported,1,95
+2024,light_cond,9,Reported as Unknown,5,145
+2024,rur_urb,1,Rural,290,14442
+2024,rur_urb,2,Urban,471,21527
+2024,rur_urb,6,Trafficway Not in State Inventory,0,127
+2024,rur_urb,8,Not Reported,1,148
+2024,rur_urb,9,Unknown,1,53

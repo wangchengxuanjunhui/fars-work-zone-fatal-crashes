@@ -1,0 +1,580 @@
+{
+  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\论文流水线\\阶段2-B-工作区致命事故\\results_stage2.json",
+  "generated_at": "2026-12-27",
+  "script": "figures/make_figures.py",
+  "inputs": {
+    "results_stage2.json": "e7723f8524271fbc4fc746c801296629c34ca194610b730e3f0e53e0b0e1b78e",
+    "national_year_panel.csv": "7333393654415120009945d018762dcef7705d77310bda7568b8f87261cd51c7",
+    "state_year_panel.csv": "02c0c8f38c10c036382bc7c1a0cf5a6ab823246a52694a76339962fd66caff98"
+  },
+  "figures": {
+    "Figure1": {
+      "png": {
+        "name": "Figure1.png",
+        "bytes": 317776,
+        "sha256": "bbade458a3c6cf131dcee6d7a6e44abdbadaf238da88e8eef169abf9a058bb9e",
+        "size_px": [
+          3791,
+          1485
+        ],
+        "mode": "RGB",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "tif": {
+        "name": "Figure1.tif",
+        "bytes": 492734,
+        "sha256": "7e599bb7d948e27d2eb4ab975bec5673ed450ef9d2c78e0938f97767b4e3dd12",
+        "size_px": [
+          3791,
+          1485
+        ],
+        "compression": "tiff_lzw",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": {
+        "name": "Figure1_source.csv",
+        "bytes": 756,
+        "sha256": "0c6c971331b7ed3aa0d9097a746e7f4088d4c30ab1d086992f320b6c6c9fd58c"
+      }
+    },
+    "Figure2": {
+      "png": {
+        "name": "Figure2.png",
+        "bytes": 301160,
+        "sha256": "9ed871f3cb30adbcabf8843675d35605e0fc81a3f2d4e2728ff202253985910b",
+        "size_px": [
+          3819,
+          1732
+        ],
+        "mode": "RGB",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "tif": {
+        "name": "Figure2.tif",
+        "bytes": 477866,
+        "sha256": "ed52eb077973c6b3f23443227a31470acc15e3e391aa1ba39ae9d5d4bf6dab2d",
+        "size_px": [
+          3819,
+          1732
+        ],
+        "compression": "tiff_lzw",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": {
+        "name": "Figure2_source.csv",
+        "bytes": 1430,
+        "sha256": "70c12e6a3d50789533bec84eaf5347d47c2c274da0848f1d0aaa0d330c59928a"
+      }
+    },
+    "Figure3": {
+      "png": {
+        "name": "Figure3.png",
+        "bytes": 202031,
+        "sha256": "d379af085cdbdbce94b63b938470d57fe83bee991615a427be92a8cf4c37389f",
+        "size_px": [
+          3771,
+          2792
+        ],
+        "mode": "RGB",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "tif": {
+        "name": "Figure3.tif",
+        "bytes": 536644,
+        "sha256": "33479e8c77f49e10eca389e0ff46f17de6119f840108fc606132ea962aa71913",
+        "size_px": [
+          3771,
+          2792
+        ],
+        "compression": "tiff_lzw",
+        "dpi": [
+          600.0,
+          600.0
+        ]
+      },
+      "source_csv": {
+        "name": "Figure3_source.csv",
+        "bytes": 2041,
+        "sha256": "bd3b9d405e8462ba33462c33a15c25aa1a4b43bbd5d9cc75d520f80978bc54e0"
+      }
+    }
+  },
+  "key_values": {
+    "wz_crashes_2000_2024": 18884,
+    "wz_fatalities_2000_2024": 21092,
+    "all_crashes_2000_2024": 881056,
+    "all_fatalities_2000_2024": 965736,
+    "annual_series": {
+      "year": [
+        2000,
+        2001,
+        2002,
+        2003,
+        2004,
+        2005,
+        2006,
+        2007,
+        2008,
+        2009,
+        2010,
+        2011,
+        2012,
+        2013,
+        2014,
+        2015,
+        2016,
+        2017,
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "wz_crashes": [
+        914,
+        877,
+        1035,
+        982,
+        931,
+        937,
+        895,
+        732,
+        662,
+        589,
+        521,
+        533,
+        555,
+        536,
+        607,
+        657,
+        687,
+        720,
+        672,
+        765,
+        780,
+        878,
+        833,
+        823,
+        763
+      ],
+      "wz_fatalities": [
+        1026,
+        989,
+        1186,
+        1095,
+        1063,
+        1058,
+        1004,
+        831,
+        716,
+        680,
+        586,
+        590,
+        617,
+        593,
+        669,
+        717,
+        781,
+        809,
+        756,
+        845,
+        863,
+        961,
+        903,
+        904,
+        850
+      ],
+      "wz_share_crashes_pct": [
+        2.4356,
+        2.3163,
+        2.6889,
+        2.5522,
+        2.4217,
+        2.3871,
+        2.3158,
+        1.9554,
+        1.9373,
+        1.9085,
+        1.7197,
+        1.7846,
+        1.79,
+        1.7747,
+        2.0196,
+        2.0192,
+        1.9771,
+        2.0833,
+        1.9812,
+        2.2845,
+        2.1706,
+        2.2069,
+        2.113,
+        2.179,
+        2.1021
+      ],
+      "type4_share_crashes_pct": [
+        4.7,
+        7.87,
+        5.51,
+        6.42,
+        10.63,
+        8.96,
+        12.18,
+        11.48,
+        12.69,
+        12.22,
+        15.16,
+        19.51,
+        18.2,
+        19.96,
+        22.73,
+        19.63,
+        24.75,
+        29.58,
+        28.42,
+        36.08,
+        36.92,
+        41.69,
+        34.81,
+        29.89,
+        32.9
+      ]
+    },
+    "five_year_shares_pct": {
+      "2000_2004": {
+        "type1": 82.89,
+        "type2": 8.71,
+        "type3": 1.41,
+        "type4": 6.98
+      },
+      "2005_2009": {
+        "type1": 77.01,
+        "type2": 9.96,
+        "type3": 1.68,
+        "type4": 11.35
+      },
+      "2010_2014": {
+        "type1": 68.28,
+        "type2": 10.61,
+        "type3": 1.89,
+        "type4": 19.22
+      },
+      "2015_2019": {
+        "type1": 63.41,
+        "type2": 7.2,
+        "type3": 1.43,
+        "type4": 27.96
+      },
+      "2020_2024": {
+        "type1": 56.86,
+        "type2": 6.4,
+        "type3": 1.4,
+        "type4": 35.34
+      }
+    },
+    "five_year_type4_share_pct": [
+      6.98,
+      11.35,
+      19.22,
+      27.96,
+      35.34
+    ],
+    "five_year_type1_share_pct": [
+      82.89,
+      77.01,
+      68.28,
+      63.41,
+      56.86
+    ],
+    "construction_share_all_2000_2024_pct": [
+      84.79,
+      58.32
+    ],
+    "construction_share_known_2000_2024_pct": [
+      88.98,
+      86.91
+    ],
+    "type4_share_2000_2024_pct": [
+      4.7,
+      32.9
+    ],
+    "person_period_shares_pct": {
+      "2000_2004": {
+        "driver": 60.78,
+        "passenger": 25.73,
+        "pedestrian": 11.91,
+        "bicyclist": 0.97,
+        "other": 0.6157865273371897,
+        "total_deaths": 5359
+      },
+      "2010_2014": {
+        "driver": 62.06,
+        "passenger": 20.13,
+        "pedestrian": 15.88,
+        "bicyclist": 1.08,
+        "other": 0.851063829787234,
+        "total_deaths": 3055
+      },
+      "2020_2024": {
+        "driver": 63.24,
+        "passenger": 17.09,
+        "pedestrian": 17.72,
+        "bicyclist": 1.21,
+        "other": 0.7364427583128765,
+        "total_deaths": 4481
+      }
+    },
+    "states_2020_2024_n": 38,
+    "state_share_median": 22.73,
+    "state_share_min_max": [
+      0.0,
+      97.5
+    ],
+    "state_shares": [
+      {
+        "state": "VA",
+        "wz_crashes": 80,
+        "type4_crashes": 78,
+        "share_pct": 97.5
+      },
+      {
+        "state": "OH",
+        "wz_crashes": 96,
+        "type4_crashes": 91,
+        "share_pct": 94.79
+      },
+      {
+        "state": "MD",
+        "wz_crashes": 43,
+        "type4_crashes": 40,
+        "share_pct": 93.02
+      },
+      {
+        "state": "FL",
+        "wz_crashes": 290,
+        "type4_crashes": 262,
+        "share_pct": 90.34
+      },
+      {
+        "state": "AR",
+        "wz_crashes": 68,
+        "type4_crashes": 61,
+        "share_pct": 89.71
+      },
+      {
+        "state": "SC",
+        "wz_crashes": 47,
+        "type4_crashes": 41,
+        "share_pct": 87.23
+      },
+      {
+        "state": "WI",
+        "wz_crashes": 53,
+        "type4_crashes": 45,
+        "share_pct": 84.91
+      },
+      {
+        "state": "NV",
+        "wz_crashes": 51,
+        "type4_crashes": 43,
+        "share_pct": 84.31
+      },
+      {
+        "state": "NE",
+        "wz_crashes": 30,
+        "type4_crashes": 25,
+        "share_pct": 83.33
+      },
+      {
+        "state": "OK",
+        "wz_crashes": 103,
+        "type4_crashes": 65,
+        "share_pct": 63.11
+      },
+      {
+        "state": "CA",
+        "wz_crashes": 470,
+        "type4_crashes": 239,
+        "share_pct": 50.85
+      },
+      {
+        "state": "WV",
+        "wz_crashes": 26,
+        "type4_crashes": 13,
+        "share_pct": 50.0
+      },
+      {
+        "state": "ID",
+        "wz_crashes": 21,
+        "type4_crashes": 10,
+        "share_pct": 47.62
+      },
+      {
+        "state": "MO",
+        "wz_crashes": 110,
+        "type4_crashes": 50,
+        "share_pct": 45.45
+      },
+      {
+        "state": "UT",
+        "wz_crashes": 31,
+        "type4_crashes": 14,
+        "share_pct": 45.16
+      },
+      {
+        "state": "MA",
+        "wz_crashes": 27,
+        "type4_crashes": 11,
+        "share_pct": 40.74
+      },
+      {
+        "state": "MI",
+        "wz_crashes": 98,
+        "type4_crashes": 34,
+        "share_pct": 34.69
+      },
+      {
+        "state": "CT",
+        "wz_crashes": 21,
+        "type4_crashes": 6,
+        "share_pct": 28.57
+      },
+      {
+        "state": "NY",
+        "wz_crashes": 33,
+        "type4_crashes": 8,
+        "share_pct": 24.24
+      },
+      {
+        "state": "LA",
+        "wz_crashes": 66,
+        "type4_crashes": 14,
+        "share_pct": 21.21
+      },
+      {
+        "state": "MN",
+        "wz_crashes": 45,
+        "type4_crashes": 8,
+        "share_pct": 17.78
+      },
+      {
+        "state": "AZ",
+        "wz_crashes": 130,
+        "type4_crashes": 22,
+        "share_pct": 16.92
+      },
+      {
+        "state": "TX",
+        "wz_crashes": 910,
+        "type4_crashes": 139,
+        "share_pct": 15.27
+      },
+      {
+        "state": "GA",
+        "wz_crashes": 144,
+        "type4_crashes": 21,
+        "share_pct": 14.58
+      },
+      {
+        "state": "TN",
+        "wz_crashes": 103,
+        "type4_crashes": 14,
+        "share_pct": 13.59
+      },
+      {
+        "state": "NJ",
+        "wz_crashes": 41,
+        "type4_crashes": 4,
+        "share_pct": 9.76
+      },
+      {
+        "state": "IL",
+        "wz_crashes": 113,
+        "type4_crashes": 10,
+        "share_pct": 8.85
+      },
+      {
+        "state": "AL",
+        "wz_crashes": 84,
+        "type4_crashes": 6,
+        "share_pct": 7.14
+      },
+      {
+        "state": "NM",
+        "wz_crashes": 45,
+        "type4_crashes": 3,
+        "share_pct": 6.67
+      },
+      {
+        "state": "WA",
+        "wz_crashes": 31,
+        "type4_crashes": 2,
+        "share_pct": 6.45
+      },
+      {
+        "state": "NC",
+        "wz_crashes": 147,
+        "type4_crashes": 8,
+        "share_pct": 5.44
+      },
+      {
+        "state": "PA",
+        "wz_crashes": 75,
+        "type4_crashes": 4,
+        "share_pct": 5.33
+      },
+      {
+        "state": "KY",
+        "wz_crashes": 50,
+        "type4_crashes": 2,
+        "share_pct": 4.0
+      },
+      {
+        "state": "OR",
+        "wz_crashes": 40,
+        "type4_crashes": 1,
+        "share_pct": 2.5
+      },
+      {
+        "state": "CO",
+        "wz_crashes": 67,
+        "type4_crashes": 0,
+        "share_pct": 0.0
+      },
+      {
+        "state": "IA",
+        "wz_crashes": 29,
+        "type4_crashes": 0,
+        "share_pct": 0.0
+      },
+      {
+        "state": "IN",
+        "wz_crashes": 118,
+        "type4_crashes": 0,
+        "share_pct": 0.0
+      },
+      {
+        "state": "KS",
+        "wz_crashes": 26,
+        "type4_crashes": 0,
+        "share_pct": 0.0
+      }
+    ]
+  }
+}

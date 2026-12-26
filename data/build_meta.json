@@ -1,0 +1,271 @@
+{
+ "years": [
+  2000,
+  2001,
+  2002,
+  2003,
+  2004,
+  2005,
+  2006,
+  2007,
+  2008,
+  2009,
+  2010,
+  2011,
+  2012,
+  2013,
+  2014,
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024
+ ],
+ "input_files": 25,
+ "total_bytes": 486160019,
+ "files": [
+  {
+   "file": "FARS2000NationalCSV.zip",
+   "bytes": 7543965,
+   "sha256": "daf5cd5a883118c44a0b197ea706f8381c67e6286a35d644476fa428346d67f3"
+  },
+  {
+   "file": "FARS2001NationalCSV.zip",
+   "bytes": 7874356,
+   "sha256": "c9941820b5badf68ef70bc84e33d4ab810ac21f705b34ec599b88286d648dd61"
+  },
+  {
+   "file": "FARS2002NationalCSV.zip",
+   "bytes": 8000205,
+   "sha256": "93ff09c7c36d703b39bd76c1cabe4a2b3afaa56e0d964ce4fdbb25362b388b16"
+  },
+  {
+   "file": "FARS2003NationalCSV.zip",
+   "bytes": 8021667,
+   "sha256": "8938be605548310a0acc6362feb4a1d7f4a00434e2812bdeae788b9b55be8836"
+  },
+  {
+   "file": "FARS2004NationalCSV.zip",
+   "bytes": 8294672,
+   "sha256": "04ac171a224b246de273f985827342ea4d3f56caffcaf66d3e0dcc0166f33b5b"
+  },
+  {
+   "file": "FARS2005NationalCSV.zip",
+   "bytes": 8510520,
+   "sha256": "3eba25e830d0a522faf6a334a43e9eb2c4822e8a54670d92e8fa729b5ecdfb71"
+  },
+  {
+   "file": "FARS2006NationalCSV.zip",
+   "bytes": 14853729,
+   "sha256": "b11b5347c3a19abbc48ae205da252c14b0e56c21360c22fbd8eeb8bc0f670be3"
+  },
+  {
+   "file": "FARS2007NationalCSV.zip",
+   "bytes": 14659832,
+   "sha256": "22bdfc00dd6720b01aaa976d60ceb2372c4af62b49860bbc6fd95341585dc020"
+  },
+  {
+   "file": "FARS2008NationalCSV.zip",
+   "bytes": 13306442,
+   "sha256": "4106f0cd8f5fdaf20e8063263e50b7f5f4373ede1ba3962ae22b4f92e7812fcc"
+  },
+  {
+   "file": "FARS2009NationalCSV.zip",
+   "bytes": 12223408,
+   "sha256": "eaa349e8107f79856340c65036b3ef665f5aa01faa18b6b429a7953a245a58cf"
+  },
+  {
+   "file": "FARS2010NationalCSV.zip",
+   "bytes": 14184978,
+   "sha256": "4f86c198d48c4cc26e836b63fa9029b74980a5a436d85c5e26474ff51c613312"
+  },
+  {
+   "file": "FARS2011NationalCSV.zip",
+   "bytes": 14616200,
+   "sha256": "7c73e6e20e1ff3f174362688a7255ead541f315066c85c0bea6d4549d5d0befb"
+  },
+  {
+   "file": "FARS2012NationalCSV.zip",
+   "bytes": 15674962,
+   "sha256": "ff6f575de1a6157b1911188e1346f899f000860e4449b64fa3e81d44da11a702"
+  },
+  {
+   "file": "FARS2013NationalCSV.zip",
+   "bytes": 16563919,
+   "sha256": "9c34182ff203b2dfc09afd1c8a54133ddac000ec16eee70cd7b810aa5e998b65"
+  },
+  {
+   "file": "FARS2014NationalCSV.zip",
+   "bytes": 16699420,
+   "sha256": "9789f29ee8d23b1d3a1f474d54f76fee51a9238fd90e19c71beb82636b472380"
+  },
+  {
+   "file": "FARS2015NationalCSV.zip",
+   "bytes": 29908134,
+   "sha256": "45f3aa0f03723c4d74c5f4b084530dd458c50354bcc5f9a8d165d36e24b12209"
+  },
+  {
+   "file": "FARS2016NationalCSV.zip",
+   "bytes": 26804304,
+   "sha256": "44a452a25cb064bf680d4851ff3ad63d7e2d13704a58a1b287b4e02a7cebff0f"
+  },
+  {
+   "file": "FARS2017NationalCSV.zip",
+   "bytes": 26826649,
+   "sha256": "1a886757b7bf611c883cc9039e0f3cf1915142dcb0e31fcbaa14c96aab2385c4"
+  },
+  {
+   "file": "FARS2018NationalCSV.zip",
+   "bytes": 26874597,
+   "sha256": "bd0c5473e3f0eaf44c3236000225e5ca90070884684d1b69036062b2ddbdaf2e"
+  },
+  {
+   "file": "FARS2019NationalCSV.zip",
+   "bytes": 26974033,
+   "sha256": "0974abb92cfb04fa022631a838a3f46555025f2b011ee78ecad15bcf86c60f31"
+  },
+  {
+   "file": "FARS2020NationalCSV.zip",
+   "bytes": 31016385,
+   "sha256": "b2806902b3da9b45c632499f82e1c74fd108238ae7f67e108ebf40360ee4c9c3"
+  },
+  {
+   "file": "FARS2021NationalCSV.zip",
+   "bytes": 35190858,
+   "sha256": "743c19a13884614430d295289e655c5ad32b0a025a11e5b2149dfb57acae389b"
+  },
+  {
+   "file": "FARS2022NationalCSV.zip",
+   "bytes": 34689724,
+   "sha256": "989448d7a2f3964264c96a3cdb220f6c413c782a33eb759781f520c5acb5f744"
+  },
+  {
+   "file": "FARS2023NationalCSV.zip",
+   "bytes": 34174899,
+   "sha256": "edde841eb493e55751961b36bac2d1ce8750f601cb8e6e183a525723bb62bab0"
+  },
+  {
+   "file": "FARS2024NationalCSV.zip",
+   "bytes": 32672161,
+   "sha256": "5112727a8c0dc91ffee27ca05bddb073934f2d192ce4fae997da767dccdbe04f"
+  }
+ ],
+ "row_counts": {
+  "national_year_panel": 25,
+  "state_year_panel": 1198,
+  "person_type_year_panel": 150,
+  "geography_2015_2024_panel": 240
+ },
+ "state_name_mapping_2015_2024": {
+  "1": "Alabama",
+  "2": "Alaska",
+  "4": "Arizona",
+  "5": "Arkansas",
+  "6": "California",
+  "8": "Colorado",
+  "9": "Connecticut",
+  "10": "Delaware",
+  "11": "District of Columbia",
+  "12": "Florida",
+  "13": "Georgia",
+  "15": "Hawaii",
+  "16": "Idaho",
+  "17": "Illinois",
+  "18": "Indiana",
+  "19": "Iowa",
+  "20": "Kansas",
+  "21": "Kentucky",
+  "22": "Louisiana",
+  "23": "Maine",
+  "24": "Maryland",
+  "25": "Massachusetts",
+  "26": "Michigan",
+  "27": "Minnesota",
+  "28": "Mississippi",
+  "29": "Missouri",
+  "30": "Montana",
+  "31": "Nebraska",
+  "32": "Nevada",
+  "33": "New Hampshire",
+  "34": "New Jersey",
+  "35": "New Mexico",
+  "36": "New York",
+  "37": "North Carolina",
+  "38": "North Dakota",
+  "39": "Ohio",
+  "40": "Oklahoma",
+  "41": "Oregon",
+  "42": "Pennsylvania",
+  "44": "Rhode Island",
+  "45": "South Carolina",
+  "46": "South Dakota",
+  "47": "Tennessee",
+  "48": "Texas",
+  "49": "Utah",
+  "50": "Vermont",
+  "51": "Virginia",
+  "53": "Washington",
+  "54": "West Virginia",
+  "55": "Wisconsin",
+  "56": "Wyoming"
+ },
+ "fips_used": {
+  "1": "AL",
+  "2": "AK",
+  "4": "AZ",
+  "5": "AR",
+  "6": "CA",
+  "8": "CO",
+  "9": "CT",
+  "10": "DE",
+  "11": "DC",
+  "12": "FL",
+  "13": "GA",
+  "15": "HI",
+  "16": "ID",
+  "17": "IL",
+  "18": "IN",
+  "19": "IA",
+  "20": "KS",
+  "21": "KY",
+  "22": "LA",
+  "23": "ME",
+  "24": "MD",
+  "25": "MA",
+  "26": "MI",
+  "27": "MN",
+  "28": "MS",
+  "29": "MO",
+  "30": "MT",
+  "31": "NE",
+  "32": "NV",
+  "33": "NH",
+  "34": "NJ",
+  "35": "NM",
+  "36": "NY",
+  "37": "NC",
+  "38": "ND",
+  "39": "OH",
+  "40": "OK",
+  "41": "OR",
+  "42": "PA",
+  "44": "RI",
+  "45": "SC",
+  "46": "SD",
+  "47": "TN",
+  "48": "TX",
+  "49": "UT",
+  "50": "VT",
+  "51": "VA",
+  "53": "WA",
+  "54": "WV",
+  "55": "WI",
+  "56": "WY",
+  "72": "PR"
+ }
+}

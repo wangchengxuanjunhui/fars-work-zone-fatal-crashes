@@ -1,0 +1,1444 @@
+{
+ "script": "_src/round017_radar/verify_stage2.py",
+ "source": "independent recomputation from FARS 2000-2024 zip",
+ "summary": {
+  "total": 239,
+  "failed": 0
+ },
+ "assertions": [
+  {
+   "name": "year_2000_wz_crashes",
+   "expected": 914,
+   "actual": 914,
+   "pass": true
+  },
+  {
+   "name": "year_2000_wz_fatalities",
+   "expected": 1026,
+   "actual": 1026,
+   "pass": true
+  },
+  {
+   "name": "year_2000_type4_share",
+   "expected": 4.7,
+   "actual": 4.7,
+   "pass": true
+  },
+  {
+   "name": "year_2000_single_share",
+   "expected": 50.33,
+   "actual": 50.33,
+   "pass": true
+  },
+  {
+   "name": "year_2000_type_sum",
+   "expected": 914,
+   "actual": 914,
+   "pass": true
+  },
+  {
+   "name": "year_2000_fatal_sum",
+   "expected": 1026,
+   "actual": 1026,
+   "pass": true
+  },
+  {
+   "name": "year_2000_person_sum",
+   "expected": 1026,
+   "actual": 1026,
+   "pass": true
+  },
+  {
+   "name": "year_2001_wz_crashes",
+   "expected": 877,
+   "actual": 877,
+   "pass": true
+  },
+  {
+   "name": "year_2001_wz_fatalities",
+   "expected": 989,
+   "actual": 989,
+   "pass": true
+  },
+  {
+   "name": "year_2001_type4_share",
+   "expected": 7.87,
+   "actual": 7.87,
+   "pass": true
+  },
+  {
+   "name": "year_2001_single_share",
+   "expected": 50.51,
+   "actual": 50.51,
+   "pass": true
+  },
+  {
+   "name": "year_2001_type_sum",
+   "expected": 877,
+   "actual": 877,
+   "pass": true
+  },
+  {
+   "name": "year_2001_fatal_sum",
+   "expected": 989,
+   "actual": 989,
+   "pass": true
+  },
+  {
+   "name": "year_2001_person_sum",
+   "expected": 989,
+   "actual": 989,
+   "pass": true
+  },
+  {
+   "name": "year_2002_wz_crashes",
+   "expected": 1035,
+   "actual": 1035,
+   "pass": true
+  },
+  {
+   "name": "year_2002_wz_fatalities",
+   "expected": 1186,
+   "actual": 1186,
+   "pass": true
+  },
+  {
+   "name": "year_2002_type4_share",
+   "expected": 5.51,
+   "actual": 5.51,
+   "pass": true
+  },
+  {
+   "name": "year_2002_single_share",
+   "expected": 53.72,
+   "actual": 53.72,
+   "pass": true
+  },
+  {
+   "name": "year_2002_type_sum",
+   "expected": 1035,
+   "actual": 1035,
+   "pass": true
+  },
+  {
+   "name": "year_2002_fatal_sum",
+   "expected": 1186,
+   "actual": 1186,
+   "pass": true
+  },
+  {
+   "name": "year_2002_person_sum",
+   "expected": 1186,
+   "actual": 1186,
+   "pass": true
+  },
+  {
+   "name": "year_2003_wz_crashes",
+   "expected": 982,
+   "actual": 982,
+   "pass": true
+  },
+  {
+   "name": "year_2003_wz_fatalities",
+   "expected": 1095,
+   "actual": 1095,
+   "pass": true
+  },
+  {
+   "name": "year_2003_type4_share",
+   "expected": 6.42,
+   "actual": 6.42,
+   "pass": true
+  },
+  {
+   "name": "year_2003_single_share",
+   "expected": 52.34,
+   "actual": 52.34,
+   "pass": true
+  },
+  {
+   "name": "year_2003_type_sum",
+   "expected": 982,
+   "actual": 982,
+   "pass": true
+  },
+  {
+   "name": "year_2003_fatal_sum",
+   "expected": 1095,
+   "actual": 1095,
+   "pass": true
+  },
+  {
+   "name": "year_2003_person_sum",
+   "expected": 1095,
+   "actual": 1095,
+   "pass": true
+  },
+  {
+   "name": "year_2004_wz_crashes",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "year_2004_wz_fatalities",
+   "expected": 1063,
+   "actual": 1063,
+   "pass": true
+  },
+  {
+   "name": "year_2004_type4_share",
+   "expected": 10.63,
+   "actual": 10.63,
+   "pass": true
+  },
+  {
+   "name": "year_2004_single_share",
+   "expected": 47.91,
+   "actual": 47.91,
+   "pass": true
+  },
+  {
+   "name": "year_2004_type_sum",
+   "expected": 931,
+   "actual": 931,
+   "pass": true
+  },
+  {
+   "name": "year_2004_fatal_sum",
+   "expected": 1063,
+   "actual": 1063,
+   "pass": true
+  },
+  {
+   "name": "year_2004_person_sum",
+   "expected": 1063,
+   "actual": 1063,
+   "pass": true
+  },
+  {
+   "name": "year_2005_wz_crashes",
+   "expected": 937,
+   "actual": 937,
+   "pass": true
+  },
+  {
+   "name": "year_2005_wz_fatalities",
+   "expected": 1058,
+   "actual": 1058,
+   "pass": true
+  },
+  {
+   "name": "year_2005_type4_share",
+   "expected": 8.96,
+   "actual": 8.96,
+   "pass": true
+  },
+  {
+   "name": "year_2005_single_share",
+   "expected": 49.31,
+   "actual": 49.31,
+   "pass": true
+  },
+  {
+   "name": "year_2005_type_sum",
+   "expected": 937,
+   "actual": 937,
+   "pass": true
+  },
+  {
+   "name": "year_2005_fatal_sum",
+   "expected": 1058,
+   "actual": 1058,
+   "pass": true
+  },
+  {
+   "name": "year_2005_person_sum",
+   "expected": 1058,
+   "actual": 1058,
+   "pass": true
+  },
+  {
+   "name": "year_2006_wz_crashes",
+   "expected": 895,
+   "actual": 895,
+   "pass": true
+  },
+  {
+   "name": "year_2006_wz_fatalities",
+   "expected": 1004,
+   "actual": 1004,
+   "pass": true
+  },
+  {
+   "name": "year_2006_type4_share",
+   "expected": 12.18,
+   "actual": 12.18,
+   "pass": true
+  },
+  {
+   "name": "year_2006_single_share",
+   "expected": 49.5,
+   "actual": 49.5,
+   "pass": true
+  },
+  {
+   "name": "year_2006_type_sum",
+   "expected": 895,
+   "actual": 895,
+   "pass": true
+  },
+  {
+   "name": "year_2006_fatal_sum",
+   "expected": 1004,
+   "actual": 1004,
+   "pass": true
+  },
+  {
+   "name": "year_2006_person_sum",
+   "expected": 1004,
+   "actual": 1004,
+   "pass": true
+  },
+  {
+   "name": "year_2007_wz_crashes",
+   "expected": 732,
+   "actual": 732,
+   "pass": true
+  },
+  {
+   "name": "year_2007_wz_fatalities",
+   "expected": 831,
+   "actual": 831,
+   "pass": true
+  },
+  {
+   "name": "year_2007_type4_share",
+   "expected": 11.48,
+   "actual": 11.48,
+   "pass": true
+  },
+  {
+   "name": "year_2007_single_share",
+   "expected": 49.86,
+   "actual": 49.86,
+   "pass": true
+  },
+  {
+   "name": "year_2007_type_sum",
+   "expected": 732,
+   "actual": 732,
+   "pass": true
+  },
+  {
+   "name": "year_2007_fatal_sum",
+   "expected": 831,
+   "actual": 831,
+   "pass": true
+  },
+  {
+   "name": "year_2007_person_sum",
+   "expected": 831,
+   "actual": 831,
+   "pass": true
+  },
+  {
+   "name": "year_2008_wz_crashes",
+   "expected": 662,
+   "actual": 662,
+   "pass": true
+  },
+  {
+   "name": "year_2008_wz_fatalities",
+   "expected": 716,
+   "actual": 716,
+   "pass": true
+  },
+  {
+   "name": "year_2008_type4_share",
+   "expected": 12.69,
+   "actual": 12.69,
+   "pass": true
+  },
+  {
+   "name": "year_2008_single_share",
+   "expected": 51.66,
+   "actual": 51.66,
+   "pass": true
+  },
+  {
+   "name": "year_2008_type_sum",
+   "expected": 662,
+   "actual": 662,
+   "pass": true
+  },
+  {
+   "name": "year_2008_fatal_sum",
+   "expected": 716,
+   "actual": 716,
+   "pass": true
+  },
+  {
+   "name": "year_2008_person_sum",
+   "expected": 716,
+   "actual": 716,
+   "pass": true
+  },
+  {
+   "name": "year_2009_wz_crashes",
+   "expected": 589,
+   "actual": 589,
+   "pass": true
+  },
+  {
+   "name": "year_2009_wz_fatalities",
+   "expected": 680,
+   "actual": 680,
+   "pass": true
+  },
+  {
+   "name": "year_2009_type4_share",
+   "expected": 12.22,
+   "actual": 12.22,
+   "pass": true
+  },
+  {
+   "name": "year_2009_single_share",
+   "expected": 50.93,
+   "actual": 50.93,
+   "pass": true
+  },
+  {
+   "name": "year_2009_type_sum",
+   "expected": 589,
+   "actual": 589,
+   "pass": true
+  },
+  {
+   "name": "year_2009_fatal_sum",
+   "expected": 680,
+   "actual": 680,
+   "pass": true
+  },
+  {
+   "name": "year_2009_person_sum",
+   "expected": 680,
+   "actual": 680,
+   "pass": true
+  },
+  {
+   "name": "year_2010_wz_crashes",
+   "expected": 521,
+   "actual": 521,
+   "pass": true
+  },
+  {
+   "name": "year_2010_wz_fatalities",
+   "expected": 586,
+   "actual": 586,
+   "pass": true
+  },
+  {
+   "name": "year_2010_type4_share",
+   "expected": 15.16,
+   "actual": 15.16,
+   "pass": true
+  },
+  {
+   "name": "year_2010_single_share",
+   "expected": 50.67,
+   "actual": 50.67,
+   "pass": true
+  },
+  {
+   "name": "year_2010_type_sum",
+   "expected": 521,
+   "actual": 521,
+   "pass": true
+  },
+  {
+   "name": "year_2010_fatal_sum",
+   "expected": 586,
+   "actual": 586,
+   "pass": true
+  },
+  {
+   "name": "year_2010_person_sum",
+   "expected": 586,
+   "actual": 586,
+   "pass": true
+  },
+  {
+   "name": "year_2011_wz_crashes",
+   "expected": 533,
+   "actual": 533,
+   "pass": true
+  },
+  {
+   "name": "year_2011_wz_fatalities",
+   "expected": 590,
+   "actual": 590,
+   "pass": true
+  },
+  {
+   "name": "year_2011_type4_share",
+   "expected": 19.51,
+   "actual": 19.51,
+   "pass": true
+  },
+  {
+   "name": "year_2011_single_share",
+   "expected": 53.1,
+   "actual": 53.1,
+   "pass": true
+  },
+  {
+   "name": "year_2011_type_sum",
+   "expected": 533,
+   "actual": 533,
+   "pass": true
+  },
+  {
+   "name": "year_2011_fatal_sum",
+   "expected": 590,
+   "actual": 590,
+   "pass": true
+  },
+  {
+   "name": "year_2011_person_sum",
+   "expected": 590,
+   "actual": 590,
+   "pass": true
+  },
+  {
+   "name": "year_2012_wz_crashes",
+   "expected": 555,
+   "actual": 555,
+   "pass": true
+  },
+  {
+   "name": "year_2012_wz_fatalities",
+   "expected": 617,
+   "actual": 617,
+   "pass": true
+  },
+  {
+   "name": "year_2012_type4_share",
+   "expected": 18.2,
+   "actual": 18.2,
+   "pass": true
+  },
+  {
+   "name": "year_2012_single_share",
+   "expected": 48.65,
+   "actual": 48.65,
+   "pass": true
+  },
+  {
+   "name": "year_2012_type_sum",
+   "expected": 555,
+   "actual": 555,
+   "pass": true
+  },
+  {
+   "name": "year_2012_fatal_sum",
+   "expected": 617,
+   "actual": 617,
+   "pass": true
+  },
+  {
+   "name": "year_2012_person_sum",
+   "expected": 617,
+   "actual": 617,
+   "pass": true
+  },
+  {
+   "name": "year_2013_wz_crashes",
+   "expected": 536,
+   "actual": 536,
+   "pass": true
+  },
+  {
+   "name": "year_2013_wz_fatalities",
+   "expected": 593,
+   "actual": 593,
+   "pass": true
+  },
+  {
+   "name": "year_2013_type4_share",
+   "expected": 19.96,
+   "actual": 19.96,
+   "pass": true
+  },
+  {
+   "name": "year_2013_single_share",
+   "expected": 51.68,
+   "actual": 51.68,
+   "pass": true
+  },
+  {
+   "name": "year_2013_type_sum",
+   "expected": 536,
+   "actual": 536,
+   "pass": true
+  },
+  {
+   "name": "year_2013_fatal_sum",
+   "expected": 593,
+   "actual": 593,
+   "pass": true
+  },
+  {
+   "name": "year_2013_person_sum",
+   "expected": 593,
+   "actual": 593,
+   "pass": true
+  },
+  {
+   "name": "year_2014_wz_crashes",
+   "expected": 607,
+   "actual": 607,
+   "pass": true
+  },
+  {
+   "name": "year_2014_wz_fatalities",
+   "expected": 669,
+   "actual": 669,
+   "pass": true
+  },
+  {
+   "name": "year_2014_type4_share",
+   "expected": 22.73,
+   "actual": 22.73,
+   "pass": true
+  },
+  {
+   "name": "year_2014_single_share",
+   "expected": 48.11,
+   "actual": 48.11,
+   "pass": true
+  },
+  {
+   "name": "year_2014_type_sum",
+   "expected": 607,
+   "actual": 607,
+   "pass": true
+  },
+  {
+   "name": "year_2014_fatal_sum",
+   "expected": 669,
+   "actual": 669,
+   "pass": true
+  },
+  {
+   "name": "year_2014_person_sum",
+   "expected": 669,
+   "actual": 669,
+   "pass": true
+  },
+  {
+   "name": "year_2015_wz_crashes",
+   "expected": 657,
+   "actual": 657,
+   "pass": true
+  },
+  {
+   "name": "year_2015_wz_fatalities",
+   "expected": 717,
+   "actual": 717,
+   "pass": true
+  },
+  {
+   "name": "year_2015_type4_share",
+   "expected": 19.63,
+   "actual": 19.63,
+   "pass": true
+  },
+  {
+   "name": "year_2015_single_share",
+   "expected": 46.88,
+   "actual": 46.88,
+   "pass": true
+  },
+  {
+   "name": "year_2015_type_sum",
+   "expected": 657,
+   "actual": 657,
+   "pass": true
+  },
+  {
+   "name": "year_2015_fatal_sum",
+   "expected": 717,
+   "actual": 717,
+   "pass": true
+  },
+  {
+   "name": "year_2015_person_sum",
+   "expected": 717,
+   "actual": 717,
+   "pass": true
+  },
+  {
+   "name": "year_2016_wz_crashes",
+   "expected": 687,
+   "actual": 687,
+   "pass": true
+  },
+  {
+   "name": "year_2016_wz_fatalities",
+   "expected": 781,
+   "actual": 781,
+   "pass": true
+  },
+  {
+   "name": "year_2016_type4_share",
+   "expected": 24.75,
+   "actual": 24.75,
+   "pass": true
+  },
+  {
+   "name": "year_2016_single_share",
+   "expected": 48.18,
+   "actual": 48.18,
+   "pass": true
+  },
+  {
+   "name": "year_2016_type_sum",
+   "expected": 687,
+   "actual": 687,
+   "pass": true
+  },
+  {
+   "name": "year_2016_fatal_sum",
+   "expected": 781,
+   "actual": 781,
+   "pass": true
+  },
+  {
+   "name": "year_2016_person_sum",
+   "expected": 781,
+   "actual": 781,
+   "pass": true
+  },
+  {
+   "name": "year_2017_wz_crashes",
+   "expected": 720,
+   "actual": 720,
+   "pass": true
+  },
+  {
+   "name": "year_2017_wz_fatalities",
+   "expected": 809,
+   "actual": 809,
+   "pass": true
+  },
+  {
+   "name": "year_2017_type4_share",
+   "expected": 29.58,
+   "actual": 29.58,
+   "pass": true
+  },
+  {
+   "name": "year_2017_single_share",
+   "expected": 46.39,
+   "actual": 46.39,
+   "pass": true
+  },
+  {
+   "name": "year_2017_type_sum",
+   "expected": 720,
+   "actual": 720,
+   "pass": true
+  },
+  {
+   "name": "year_2017_fatal_sum",
+   "expected": 809,
+   "actual": 809,
+   "pass": true
+  },
+  {
+   "name": "year_2017_person_sum",
+   "expected": 809,
+   "actual": 809,
+   "pass": true
+  },
+  {
+   "name": "year_2018_wz_crashes",
+   "expected": 672,
+   "actual": 672,
+   "pass": true
+  },
+  {
+   "name": "year_2018_wz_fatalities",
+   "expected": 756,
+   "actual": 756,
+   "pass": true
+  },
+  {
+   "name": "year_2018_type4_share",
+   "expected": 28.42,
+   "actual": 28.42,
+   "pass": true
+  },
+  {
+   "name": "year_2018_single_share",
+   "expected": 48.36,
+   "actual": 48.36,
+   "pass": true
+  },
+  {
+   "name": "year_2018_type_sum",
+   "expected": 672,
+   "actual": 672,
+   "pass": true
+  },
+  {
+   "name": "year_2018_fatal_sum",
+   "expected": 756,
+   "actual": 756,
+   "pass": true
+  },
+  {
+   "name": "year_2018_person_sum",
+   "expected": 756,
+   "actual": 756,
+   "pass": true
+  },
+  {
+   "name": "year_2019_wz_crashes",
+   "expected": 765,
+   "actual": 765,
+   "pass": true
+  },
+  {
+   "name": "year_2019_wz_fatalities",
+   "expected": 845,
+   "actual": 845,
+   "pass": true
+  },
+  {
+   "name": "year_2019_type4_share",
+   "expected": 36.08,
+   "actual": 36.08,
+   "pass": true
+  },
+  {
+   "name": "year_2019_single_share",
+   "expected": 47.06,
+   "actual": 47.06,
+   "pass": true
+  },
+  {
+   "name": "year_2019_type_sum",
+   "expected": 765,
+   "actual": 765,
+   "pass": true
+  },
+  {
+   "name": "year_2019_fatal_sum",
+   "expected": 845,
+   "actual": 845,
+   "pass": true
+  },
+  {
+   "name": "year_2019_person_sum",
+   "expected": 845,
+   "actual": 845,
+   "pass": true
+  },
+  {
+   "name": "year_2020_wz_crashes",
+   "expected": 780,
+   "actual": 780,
+   "pass": true
+  },
+  {
+   "name": "year_2020_wz_fatalities",
+   "expected": 863,
+   "actual": 863,
+   "pass": true
+  },
+  {
+   "name": "year_2020_type4_share",
+   "expected": 36.92,
+   "actual": 36.92,
+   "pass": true
+  },
+  {
+   "name": "year_2020_single_share",
+   "expected": 51.79,
+   "actual": 51.79,
+   "pass": true
+  },
+  {
+   "name": "year_2020_type_sum",
+   "expected": 780,
+   "actual": 780,
+   "pass": true
+  },
+  {
+   "name": "year_2020_fatal_sum",
+   "expected": 863,
+   "actual": 863,
+   "pass": true
+  },
+  {
+   "name": "year_2020_person_sum",
+   "expected": 863,
+   "actual": 863,
+   "pass": true
+  },
+  {
+   "name": "year_2021_wz_crashes",
+   "expected": 878,
+   "actual": 878,
+   "pass": true
+  },
+  {
+   "name": "year_2021_wz_fatalities",
+   "expected": 961,
+   "actual": 961,
+   "pass": true
+  },
+  {
+   "name": "year_2021_type4_share",
+   "expected": 41.69,
+   "actual": 41.69,
+   "pass": true
+  },
+  {
+   "name": "year_2021_single_share",
+   "expected": 45.67,
+   "actual": 45.67,
+   "pass": true
+  },
+  {
+   "name": "year_2021_type_sum",
+   "expected": 878,
+   "actual": 878,
+   "pass": true
+  },
+  {
+   "name": "year_2021_fatal_sum",
+   "expected": 961,
+   "actual": 961,
+   "pass": true
+  },
+  {
+   "name": "year_2021_person_sum",
+   "expected": 961,
+   "actual": 961,
+   "pass": true
+  },
+  {
+   "name": "year_2022_wz_crashes",
+   "expected": 833,
+   "actual": 833,
+   "pass": true
+  },
+  {
+   "name": "year_2022_wz_fatalities",
+   "expected": 903,
+   "actual": 903,
+   "pass": true
+  },
+  {
+   "name": "year_2022_type4_share",
+   "expected": 34.81,
+   "actual": 34.81,
+   "pass": true
+  },
+  {
+   "name": "year_2022_single_share",
+   "expected": 46.82,
+   "actual": 46.82,
+   "pass": true
+  },
+  {
+   "name": "year_2022_type_sum",
+   "expected": 833,
+   "actual": 833,
+   "pass": true
+  },
+  {
+   "name": "year_2022_fatal_sum",
+   "expected": 903,
+   "actual": 903,
+   "pass": true
+  },
+  {
+   "name": "year_2022_person_sum",
+   "expected": 903,
+   "actual": 903,
+   "pass": true
+  },
+  {
+   "name": "year_2023_wz_crashes",
+   "expected": 823,
+   "actual": 823,
+   "pass": true
+  },
+  {
+   "name": "year_2023_wz_fatalities",
+   "expected": 904,
+   "actual": 904,
+   "pass": true
+  },
+  {
+   "name": "year_2023_type4_share",
+   "expected": 29.89,
+   "actual": 29.89,
+   "pass": true
+  },
+  {
+   "name": "year_2023_single_share",
+   "expected": 44.47,
+   "actual": 44.47,
+   "pass": true
+  },
+  {
+   "name": "year_2023_type_sum",
+   "expected": 823,
+   "actual": 823,
+   "pass": true
+  },
+  {
+   "name": "year_2023_fatal_sum",
+   "expected": 904,
+   "actual": 904,
+   "pass": true
+  },
+  {
+   "name": "year_2023_person_sum",
+   "expected": 904,
+   "actual": 904,
+   "pass": true
+  },
+  {
+   "name": "year_2024_wz_crashes",
+   "expected": 763,
+   "actual": 763,
+   "pass": true
+  },
+  {
+   "name": "year_2024_wz_fatalities",
+   "expected": 850,
+   "actual": 850,
+   "pass": true
+  },
+  {
+   "name": "year_2024_type4_share",
+   "expected": 32.9,
+   "actual": 32.9,
+   "pass": true
+  },
+  {
+   "name": "year_2024_single_share",
+   "expected": 48.23,
+   "actual": 48.23,
+   "pass": true
+  },
+  {
+   "name": "year_2024_type_sum",
+   "expected": 763,
+   "actual": 763,
+   "pass": true
+  },
+  {
+   "name": "year_2024_fatal_sum",
+   "expected": 850,
+   "actual": 850,
+   "pass": true
+  },
+  {
+   "name": "year_2024_person_sum",
+   "expected": 850,
+   "actual": 850,
+   "pass": true
+  },
+  {
+   "name": "total_all_crashes_881056",
+   "expected": 881056,
+   "actual": 881056,
+   "pass": true
+  },
+  {
+   "name": "total_all_fatalities_965736",
+   "expected": 965736,
+   "actual": 965736,
+   "pass": true
+  },
+  {
+   "name": "total_wz_crashes_18884",
+   "expected": 18884,
+   "actual": 18884,
+   "pass": true
+  },
+  {
+   "name": "total_wz_fatalities_21092",
+   "expected": 21092,
+   "actual": 21092,
+   "pass": true
+  },
+  {
+   "name": "type1_13283",
+   "expected": 13283,
+   "actual": 13283,
+   "pass": true
+  },
+  {
+   "name": "type2_1598",
+   "expected": 1598,
+   "actual": 1598,
+   "pass": true
+  },
+  {
+   "name": "type3_290",
+   "expected": 290,
+   "actual": 290,
+   "pass": true
+  },
+  {
+   "name": "type4_3713",
+   "expected": 3713,
+   "actual": 3713,
+   "pass": true
+  },
+  {
+   "name": "type1_fatal_14932",
+   "expected": 14932,
+   "actual": 14932,
+   "pass": true
+  },
+  {
+   "name": "type2_fatal_1775",
+   "expected": 1775,
+   "actual": 1775,
+   "pass": true
+  },
+  {
+   "name": "type3_fatal_317",
+   "expected": 317,
+   "actual": 317,
+   "pass": true
+  },
+  {
+   "name": "type4_fatal_4068",
+   "expected": 4068,
+   "actual": 4068,
+   "pass": true
+  },
+  {
+   "name": "single_25y_9304",
+   "expected": 9304,
+   "actual": 9304,
+   "pass": true
+  },
+  {
+   "name": "single_25y_share_49.27",
+   "expected": 49.27,
+   "actual": 49.27,
+   "pass": true
+  },
+  {
+   "name": "pedestrian_25y_3105",
+   "expected": 3105,
+   "actual": 3105,
+   "pass": true
+  },
+  {
+   "name": "driver_25y_13116",
+   "expected": 13116,
+   "actual": 13116,
+   "pass": true
+  },
+  {
+   "name": "passenger_25y_4467",
+   "expected": 4467,
+   "actual": 4467,
+   "pass": true
+  },
+  {
+   "name": "bicyclist_25y_227",
+   "expected": 227,
+   "actual": 227,
+   "pass": true
+  },
+  {
+   "name": "peds_field_25y_4019",
+   "expected": 4019,
+   "actual": 4019,
+   "pass": true
+  },
+  {
+   "name": "missing_wz_code_53",
+   "expected": 53,
+   "actual": 53,
+   "pass": true
+  },
+  {
+   "name": "peds_2024_192",
+   "expected": 192,
+   "actual": 192,
+   "pass": true
+  },
+  {
+   "name": "person_2024_total_850",
+   "expected": 850,
+   "actual": 850,
+   "pass": true
+  },
+  {
+   "name": "person_2024_ped_156",
+   "expected": 156,
+   "actual": 156,
+   "pass": true
+  },
+  {
+   "name": "person_2024_driver_523",
+   "expected": 523,
+   "actual": 523,
+   "pass": true
+  },
+  {
+   "name": "person_2024_passenger_150",
+   "expected": 150,
+   "actual": 150,
+   "pass": true
+  },
+  {
+   "name": "person_2024_bicyclist_13",
+   "expected": 13,
+   "actual": 13,
+   "pass": true
+  },
+  {
+   "name": "type_fatal_2024_c1_500",
+   "expected": 500,
+   "actual": 500,
+   "pass": true
+  },
+  {
+   "name": "type_fatal_2024_c2_61",
+   "expected": 61,
+   "actual": 61,
+   "pass": true
+  },
+  {
+   "name": "type_fatal_2024_c3_17",
+   "expected": 17,
+   "actual": 17,
+   "pass": true
+  },
+  {
+   "name": "type_fatal_2024_c4_272",
+   "expected": 272,
+   "actual": 272,
+   "pass": true
+  },
+  {
+   "name": "type1_change_2000_2024_-42.58",
+   "expected": -42.58,
+   "actual": -42.58,
+   "pass": true
+  },
+  {
+   "name": "type4_change_2000_2024_483.72",
+   "expected": 483.72,
+   "actual": 483.72,
+   "pass": true
+  },
+  {
+   "name": "growth_2010_2024_wz_46.45",
+   "expected": 46.45,
+   "actual": 46.45,
+   "pass": true
+  },
+  {
+   "name": "growth_2010_2024_all_19.81",
+   "expected": 19.81,
+   "actual": 19.81,
+   "pass": true
+  },
+  {
+   "name": "growth_2010_2024_fatal_45.05",
+   "expected": 45.05,
+   "actual": 45.05,
+   "pass": true
+  },
+  {
+   "name": "state_CA_2000_2004_share4",
+   "expected": 3.33,
+   "actual": 3.33,
+   "pass": true
+  },
+  {
+   "name": "state_CA_2020_2024_share4",
+   "expected": 50.85,
+   "actual": 50.85,
+   "pass": true
+  },
+  {
+   "name": "state_FL_2020_2024_share4",
+   "expected": 90.34,
+   "actual": 90.34,
+   "pass": true
+  },
+  {
+   "name": "state_TX_2020_2024_share4",
+   "expected": 15.27,
+   "actual": 15.27,
+   "pass": true
+  },
+  {
+   "name": "state_VA_2020_2024_share4",
+   "expected": 97.5,
+   "actual": 97.5,
+   "pass": true
+  },
+  {
+   "name": "state_OH_2020_2024_share4",
+   "expected": 94.79,
+   "actual": 94.79,
+   "pass": true
+  },
+  {
+   "name": "state_AR_2020_2024_share4",
+   "expected": 89.71,
+   "actual": 89.71,
+   "pass": true
+  },
+  {
+   "name": "delta_type4_total_1110",
+   "expected": 1110,
+   "actual": 1110,
+   "pass": true
+  },
+  {
+   "name": "delta_type4_top3_556",
+   "expected": 556,
+   "actual": 556,
+   "pass": true
+  },
+  {
+   "name": "delta_type4_positive_states_36",
+   "expected": 36,
+   "actual": 36,
+   "pass": true
+  },
+  {
+   "name": "results_top3_share_pct_50.09",
+   "expected": 50.09,
+   "actual": 50.09,
+   "pass": true
+  },
+  {
+   "name": "results_low_states_n_13",
+   "expected": 13,
+   "actual": 13,
+   "pass": true
+  },
+  {
+   "name": "results_jumps_48",
+   "expected": 48,
+   "actual": 48,
+   "pass": true
+  },
+  {
+   "name": "results_jump_states_18",
+   "expected": 18,
+   "actual": 18,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2024 wz crashes",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2024 wz deaths",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2024 type deaths construction/maintenance/utility/unknown",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2024 person deaths driver/passenger/pedestrian/bicyclist/other",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2010-2024 wz crash growth pct",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2010-2024 all fatal crash growth pct",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_2024 interstate/freeway/expressway share pct",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_peak death year/value",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_low death year/value",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_since 2010 death change pct",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_match_since 2021 death change pct",
+   "expected": true,
+   "actual": true,
+   "pass": true
+  },
+  {
+   "name": "ext_2024_wz_763",
+   "expected": 763,
+   "actual": 763,
+   "pass": true
+  },
+  {
+   "name": "ext_2024_fatal_850",
+   "expected": 850,
+   "actual": 850,
+   "pass": true
+  },
+  {
+   "name": "ext_peak_2002_1186",
+   "expected": 1186,
+   "actual": 1186,
+   "pass": true
+  },
+  {
+   "name": "ext_low_2010_586",
+   "expected": 586,
+   "actual": 586,
+   "pass": true
+  }
+ ]
+}
